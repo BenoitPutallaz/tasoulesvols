@@ -36,6 +36,31 @@ async function beacon(b,cell){
   cell.textContent=age>30?`Mesure trop ancienne (${age} min)`:`${dirName(m['w-dir'])} ${Math.round(m['w-avg'])} km/h, max ${Math.round(m['w-max'])}, il y a ${age} min`;
  }catch{cell.textContent='Voir sur Winds.mobi'}
 }
+function altitude(x,i){
+ const t=el('table',null,'alt');
+ for(const[l,m]of[[600,4200],[700,3000],[800,2000],[850,1500]]){
+  const v=x[`wind_speed_${l}hPa`][i],d=x[`wind_direction_${l}hPa`][i];if(!Number.isFinite(v)||!Number.isFinite(d))continue;
+  const tr=el('tr'),bar=el('progress'),c=el('td'),arrow=sv('svg',{viewBox:'0 0 20 20',class:'arrow'});bar.max=60;bar.value=Math.min(v,60);c.append(bar);
+  arrow.append(sv('path',{d:'M10 18L4 4L10 7L16 4Z',transform:`rotate(${d} 10 10)`}));
+  const a=el('td');a.append(arrow,` ${dirName(d)}`);tr.append(el('td',`${m} m`),a,c,el('td',`${Math.round(v)} km/h`));t.append(tr);
+ }
+ return t;
+}
+const AREAS={valais:[['Monthey',46.254,6.954],['Martigny',46.102,7.073],['Sion',46.232,7.36]],romandie:[['Lausanne',46.52,6.633],['Fribourg',46.807,7.162],['Genève',46.205,6.144]]};
+let regionToken=0,region=null;
+async function loadRegion(){
+ const token=++regionToken,pts=AREAS[$('area').value];region=null;$('regional').textContent='Chargement…';
+ try{const data=await meteo(pts.map(p=>p[1]),pts.map(p=>p[2]),['temperature_2m','cloud_cover','precipitation_probability','wind_speed_10m','wind_direction_10m','wind_gusts_10m',...[850,800,700,600].flatMap(l=>[`wind_speed_${l}hPa`,`wind_direction_${l}hPa`])]);
+  if(token!==regionToken)return;region={pts,data};showRegion()}catch{if(token===regionToken)$('regional').textContent='Météo générale indisponible.'}
+}
+function showRegion(){
+ if(!region)return;const i=day*24+hour;
+ $('regional').replaceChildren(...region.pts.map(([name],n)=>{
+  const x=region.data[n].hourly,d=el('details'),s=el('summary');
+  s.append(el('b',name),` ${Math.round(x.temperature_2m[i])} °C, vent ${dirName(x.wind_direction_10m[i])} ${Math.round(x.wind_speed_10m[i])} km/h (rafales ${Math.round(x.wind_gusts_10m[i])}), nuages ${x.cloud_cover[i]} %, pluie ${x.precipitation_probability[i]} %`);
+  d.append(s,altitude(x,i));d.open=n===0;return d;
+ }));
+}
 function detail(site,n){
  const box=el('div');
  for(let d=0;d<3;d++){const row=el('div',null,'slots');for(let h=9;h<=19;h+=2){const b=el('button',h+' h',rate(n,d,h).c);b.title=['Aujourd’hui','Demain','Après-demain'][d];b.onclick=()=>{day=d;hour=h;render()};row.append(b)}box.append(el('small',dayName(d)),row)}
@@ -43,7 +68,7 @@ function detail(site,n){
  const add=(k,v)=>{const tr=el('tr'),td=el('td');td.append(v);tr.append(el('td',k),td);t.append(tr)};
  if(w.s!=null){add('Vent à 10 m',`${Math.round(w.s)} km/h, rafales ${Math.round(w.gu)}`);add('Pluie',w.rain+' mm')}
  const x=wx?.[n]?.hourly,i=day*24+hour;
- for(const l of[850,800,700,600]){const v=x?.[`wind_speed_${l}hPa`][i],d=x?.[`wind_direction_${l}hPa`][i];if(Number.isFinite(v)&&Number.isFinite(d))add(`Vent vers ${({850:1500,800:2000,700:3000,600:4200})[l]} m`,`${dirName(d)} ${Math.round(v)} km/h`)}
+ if(x){add('Température',`${Math.round(x.temperature_2m[i])} °C`);add('Nuages',`${x.cloud_cover[i]} %`);add('Risque de pluie',`${x.precipitation_probability[i]} %`);box.append(el('b',`Vent en altitude à ${hour} h`),altitude(x,i))}
  if(site.alt)add('Altitude',site.alt+' m');if(site.danger)add('Attention',site.danger);if(site.source)add('Source',link('Fiche d’origine',site.source));add('Orientation',site.orientation);add('Difficulté',site.difficulty);add('Accès',`${site.access}. ${site.period}`);
  box.append(t,el('b',site.balises.length?'Balises en direct':'Aucune balise associée'));
  const bt=el('table');for(const b of site.balises){const tr=el('tr'),a=el('td'),c=el('td','Lecture…');a.append(link(`${b.name} (${b.alt} m)`,'https://winds.mobi/stations/'+encodeURIComponent(b.id)));tr.append(a,c);bt.append(tr);beacon(b,c)}
@@ -52,6 +77,7 @@ function detail(site,n){
 }
 const dayName=d=>{const t=wx?.[0]?.hourly.time[d*24];return t?new Date(t).toLocaleDateString('fr-CH',{weekday:'short',day:'numeric',month:'numeric'}):['J','J+1','J+2'][d]};
 function render(){
+ showRegion();
  $('hour').value=hour;$('hourOut').textContent=hour+' h';
  $('days').replaceChildren(...[0,1,2].map(d=>{const b=el('button',dayName(d),d===day?'on':'');b.onclick=()=>{day=d;render()};return b}));
  const max=+$('max').value,c=$('canton').value;
@@ -69,7 +95,7 @@ function render(){
  $('map').replaceChildren(...rows.flatMap(({s,n,w})=>{const x=20+(s.lon-6.81)/0.31*280,y=188-(s.lat-46.17)/0.27*176;const dot=sv('circle',{cx:x,cy:y,r:7,class:w.c});dot.onclick=()=>{open=n;render();$('s'+n).scrollIntoView()};dot.append(sv('title',{},s.name));return[dot]}));
 }
 async function load(){
- try{const vars=['wind_speed_10m','wind_direction_10m','wind_gusts_10m','precipitation',...[850,800,700,600].flatMap(l=>[`wind_speed_${l}hPa`,`wind_direction_${l}hPa`])];
+ try{const vars=['wind_speed_10m','wind_direction_10m','wind_gusts_10m','precipitation','precipitation_probability','temperature_2m','cloud_cover',...[850,800,700,600].flatMap(l=>[`wind_speed_${l}hPa`,`wind_direction_${l}hPa`])];
   const data=await meteo(sites.map(s=>s.lat),sites.map(s=>s.lon),vars);
   if(data.length!==sites.length)throw Error('réponse incomplète');
   wx=data;loaded=Date.now();$('status').textContent='Prévisions Open-Meteo chargées à '+new Date().toLocaleTimeString('fr-CH',{hour:'2-digit',minute:'2-digit'});
@@ -96,8 +122,10 @@ $('theme').onclick=()=>{const m=store.get('theme')||'auto';store.set('theme',{au
 dark.addEventListener('change',theme);theme();
 $('hour').oninput=e=>{hour=+e.target.value;render()};
 $('max').onchange=$('canton').onchange=render;
+$('area').onchange=loadRegion;
 $('go').onclick=()=>route();
 $('gps').onclick=()=>navigator.geolocation.getCurrentPosition(p=>route([p.coords.longitude,p.coords.latitude]),()=>$('routeMsg').textContent='Position refusée. Saisis une ville.');
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-loaded>18e5)load()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-loaded>18e5){load();loadRegion()}});
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
+loadRegion();
 get('data.json').then(d=>{sites=d.filter(s=>s.lat);$('pending').replaceChildren(...d.filter(s=>!s.lat).map(s=>{const p=el('p',s.name+(s.alt?`, ${s.alt} m `:' '));p.append(link('voir la source',s.source));return p}));render();load()}).catch(()=>$('status').textContent='Fichier data.json illisible.');

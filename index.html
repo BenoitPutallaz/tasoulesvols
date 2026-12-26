@@ -11,7 +11,8 @@
 <nav id="days"></nav>
 <label class="hour">Heure du vol <output id="hourOut"></output><input id="hour" type="range" min="8" max="20"></label>
 <p id="status" role="status">Chargement des prévisions…</p>
-<p id="pressure"></p>
+<section class="box"><h2>Météo générale</h2><select id="area" aria-label="Région"><option value="valais">Valais et Chablais</option><option value="romandie">Suisse romande</option></select><div id="regional">Chargement…</div><p id="pressure"></p>
+<p class="links"><a href="https://www.meteosuisse.admin.ch/" target="_blank" rel="noopener">Bulletin et animations MétéoSuisse</a></p></section><h2>Décollages</h2>
 <details><summary>Trier par trajet en voiture</summary>
 <div class="row"><input id="from" placeholder="Ville ou code postal" value="Monthey" maxlength="60"><select id="max"><option value="30">30 min</option><option value="60">1 h</option><option value="120">2 h</option><option value="0" selected>Sans limite</option></select></div>
 <div class="row"><button id="go">Calculer</button><button id="gps">Depuis ma position</button></div><p id="routeMsg"></p></details>
