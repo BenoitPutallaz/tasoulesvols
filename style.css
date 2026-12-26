@@ -1,0 +1,16 @@
+:root{--bg:#e9f1fc;--card:#fff;--ink:#10233f;--mute:#546783;--blue:#14418f;--g:#12874a;--y:#d97800;--r:#cc2f45;--n:#8494aa;color-scheme:light}
+:root[data-theme=dark]{--bg:#0a1730;--card:#142544;--ink:#eef4ff;--mute:#a9bbd8;--blue:#8fb6ff;--g:#4fd68c;--y:#ffb23f;--r:#ff7386;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 ui-rounded,system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+header,main{max-width:620px;margin:auto;padding:12px 14px}header{display:flex;justify-content:space-between;gap:10px;align-items:center}h1{font-size:1.35rem;margin:0;color:var(--blue)}
+button,select,input{font:inherit;min-height:44px;border-radius:12px;border:1px solid var(--n);background:var(--card);color:var(--ink);padding:6px 12px}
+.row,nav{display:flex;gap:8px;margin:8px 0}.row>*,nav>*{flex:1;min-width:0}nav button.on{background:var(--blue);color:var(--bg);font-weight:700}
+.hour{display:block;font-weight:700}.hour input{width:100%;padding:0}#status,.note,#routeMsg,#pressure,small{color:var(--mute);font-size:.85rem}
+#map{width:100%;background:var(--card);border-radius:18px;margin-bottom:10px}#map text{fill:var(--ink);font-size:8px}
+.g{--c:var(--g)}.y{--c:var(--y)}.r{--c:var(--r)}.n{--c:var(--n)}#map circle{fill:var(--c);cursor:pointer}
+.site{background:var(--card);border-radius:18px;margin:10px 0;border-left:8px solid var(--c);padding:4px 12px}
+.site>summary{display:flex;gap:12px;align-items:center;padding:8px 0;list-style:none;cursor:pointer}.site>summary>div{flex:1;min-width:0}
+.site b{display:block}.verdict{color:var(--c);font-weight:800}
+.rose{width:68px;height:68px;flex:none}.rose circle{fill:none;stroke:var(--n)}.rose path{fill:var(--g);opacity:.35}.rose line,.rose polygon{stroke:var(--c);fill:var(--c);stroke-width:4}.rose text{fill:var(--mute);font-size:11px}
+.slots{display:flex;gap:3px;overflow-x:auto}.slots button{flex:1 0 40px;padding:2px;border-bottom:6px solid var(--c);font-size:.8rem}
+table{width:100%;border-collapse:collapse;font-size:.9rem}td{padding:4px 0;border-bottom:1px solid var(--n)}
+a{color:var(--blue)}.links{display:flex;flex-wrap:wrap;gap:6px 16px}.links a{padding:6px 0}

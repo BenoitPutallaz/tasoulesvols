@@ -1,0 +1,721 @@
+[
+ {
+  "name": "Les Pétis",
+  "canton": "Valais",
+  "lat": 46.195,
+  "lon": 6.869722,
+  "orientation": "O",
+  "access": "Route de Champoussin",
+  "difficulty": "Facile",
+  "period": "Annuel",
+  "secteur": [
+   270,
+   270
+  ],
+  "balises": [
+   {
+    "name": "Les Pétis",
+    "id": "pioupiou-1375",
+    "alt": 1503
+   },
+   {
+    "name": "Planachaux",
+    "id": "windspots-CHVS02",
+    "alt": 1943
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   },
+   {
+    "name": "Pointe des Mossettes",
+    "id": "slf-ILI1",
+    "alt": 2276
+   }
+  ],
+  "alt": null,
+  "danger": "",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf"
+ },
+ {
+  "name": "Planachaux, Croix de Culet",
+  "canton": "Valais",
+  "lat": 46.176389,
+  "lon": 6.84,
+  "orientation": "S",
+  "access": "Téléphérique ou route",
+  "difficulty": "Facile à moyen",
+  "period": "Annuel",
+  "secteur": [
+   180,
+   180
+  ],
+  "balises": [
+   {
+    "name": "Planachaux",
+    "id": "windspots-CHVS02",
+    "alt": 1943
+   },
+   {
+    "name": "Les Pétis",
+    "id": "pioupiou-1375",
+    "alt": 1503
+   },
+   {
+    "name": "Pointe des Mossettes",
+    "id": "slf-ILI1",
+    "alt": 2276
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   }
+  ],
+  "alt": 1930,
+  "danger": "Orientation selon la FSVL (Sud). Paragliding365 indique plutôt Sud-Ouest.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf"
+ },
+ {
+  "name": "Planachaux, Marcheuson",
+  "canton": "Valais",
+  "lat": 46.176389,
+  "lon": 6.84,
+  "orientation": "N",
+  "access": "Depuis Planachaux",
+  "difficulty": "À évaluer",
+  "period": "À vérifier",
+  "secteur": [
+   0,
+   0
+  ],
+  "balises": [
+   {
+    "name": "Planachaux",
+    "id": "windspots-CHVS02",
+    "alt": 1943
+   },
+   {
+    "name": "Les Pétis",
+    "id": "pioupiou-1375",
+    "alt": 1503
+   },
+   {
+    "name": "Pointe des Mossettes",
+    "id": "slf-ILI1",
+    "alt": 2276
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   }
+  ],
+  "alt": null,
+  "danger": "Position provisoire : celle de la Croix de Culet. Coordonnées et altitude du décollage à confirmer."
+ },
+ {
+  "name": "Aig. d.Champeys",
+  "canton": "Valais",
+  "lat": 46.204167,
+  "lon": 6.846667,
+  "orientation": "S-SO",
+  "access": "Télésiège",
+  "difficulty": "Facile à moyen",
+  "period": "Selon horaires du télésiège",
+  "secteur": [
+   180,
+   225
+  ],
+  "balises": [
+   {
+    "name": "Les Pétis",
+    "id": "pioupiou-1375",
+    "alt": 1503
+   },
+   {
+    "name": "Planachaux",
+    "id": "windspots-CHVS02",
+    "alt": 1943
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   },
+   {
+    "name": "Pointe des Mossettes",
+    "id": "slf-ILI1",
+    "alt": 2276
+   }
+  ],
+  "alt": 2040,
+  "danger": "Câble de télésiège (à confirmer sur place).",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf"
+ },
+ {
+  "name": "Signal de Soi",
+  "canton": "Valais",
+  "lat": 46.186944,
+  "lon": 6.916389,
+  "orientation": "S-SO",
+  "access": "Route de Soi",
+  "difficulty": "Facile",
+  "period": "Été-automne",
+  "secteur": [
+   180,
+   225
+  ],
+  "balises": [
+   {
+    "name": "Signal de Soi",
+    "id": "pioupiou-1562",
+    "alt": 2050
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   },
+   {
+    "name": "Planachaux",
+    "id": "windspots-CHVS02",
+    "alt": 1943
+   }
+  ],
+  "alt": 2045,
+  "danger": "",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf"
+ },
+ {
+  "name": "Chanso",
+  "canton": "Valais",
+  "lat": 46.249722,
+  "lon": 6.903889,
+  "orientation": "E à SO (via SE et S)",
+  "access": "Route de Chanso",
+  "difficulty": "Moyen",
+  "period": "Printemps-automne",
+  "secteur": [
+   90,
+   225
+  ],
+  "balises": [
+   {
+    "name": "Signal de Soi",
+    "id": "pioupiou-1562",
+    "alt": 2050
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   },
+   {
+    "name": "Les Pétis",
+    "id": "pioupiou-1375",
+    "alt": 1503
+   }
+  ],
+  "alt": 1700,
+  "danger": "",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf"
+ },
+ {
+  "name": "Des Giettes",
+  "canton": "Valais",
+  "lat": 46.216389,
+  "lon": 6.955,
+  "orientation": "N-NE",
+  "access": "Route du Milieu",
+  "difficulty": "Facile",
+  "period": "Printemps-automne",
+  "secteur": [
+   0,
+   45
+  ],
+  "balises": [
+   {
+    "name": "Signal de Soi",
+    "id": "pioupiou-1562",
+    "alt": 2050
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   },
+   {
+    "name": "Les Pétis",
+    "id": "pioupiou-1375",
+    "alt": 1503
+   }
+  ],
+  "alt": 1500,
+  "danger": "",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf"
+ },
+ {
+  "name": "Les Verneys",
+  "canton": "Vaud",
+  "lat": 46.246944,
+  "lon": 7.046667,
+  "orientation": "O",
+  "access": "Route des Verneys",
+  "difficulty": "Facile",
+  "period": "Annuel",
+  "secteur": [
+   270,
+   270
+  ],
+  "balises": [
+   {
+    "name": "Col de Bretaye",
+    "id": "slf-CHA3",
+    "alt": 1780
+   },
+   {
+    "name": "CVL Leysin Kuklos",
+    "id": "holfuy-1978",
+    "alt": 2030
+   },
+   {
+    "name": "Curnaux",
+    "id": "windball-wb-17",
+    "alt": 1154
+   }
+  ],
+  "alt": 1180,
+  "danger": "",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf"
+ },
+ {
+  "name": "Les Curnaux",
+  "canton": "Vaud",
+  "lat": 46.296667,
+  "lon": 7.023889,
+  "orientation": "O-SO",
+  "access": "Route de Villars",
+  "difficulty": "Moyen",
+  "period": "Annuel",
+  "secteur": [
+   225,
+   270
+  ],
+  "balises": [
+   {
+    "name": "Curnaux",
+    "id": "windball-wb-17",
+    "alt": 1154
+   },
+   {
+    "name": "CVL - Chamossaire",
+    "id": "holfuy-716",
+    "alt": 2113
+   },
+   {
+    "name": "Col de Bretaye",
+    "id": "slf-CHA3",
+    "alt": 1780
+   },
+   {
+    "name": "CVL Leysin Kuklos",
+    "id": "holfuy-1978",
+    "alt": 2030
+   }
+  ],
+  "alt": 1150,
+  "danger": "Turbulences si vent de vallée. Peu de pente, arbres.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf"
+ },
+ {
+  "name": "Chamossaire",
+  "canton": "Vaud",
+  "lat": 46.323889,
+  "lon": 7.064444,
+  "orientation": "S-SE",
+  "access": "Télécabine du Roc d’Orsay",
+  "difficulty": "Moyen",
+  "period": "Ouverture télécabine",
+  "secteur": [
+   135,
+   180
+  ],
+  "balises": [
+   {
+    "name": "CVL - Chamossaire",
+    "id": "holfuy-716",
+    "alt": 2113
+   },
+   {
+    "name": "Col de Bretaye",
+    "id": "slf-CHA3",
+    "alt": 1780
+   },
+   {
+    "name": "CVL Leysin Kuklos",
+    "id": "holfuy-1978",
+    "alt": 2030
+   },
+   {
+    "name": "Curnaux",
+    "id": "windball-wb-17",
+    "alt": 1154
+   }
+  ],
+  "alt": 2000,
+  "danger": "Exposé aux vents météo. Rotors par vent de SO à NE.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf"
+ },
+ {
+  "name": "Col des Bouquetins",
+  "canton": "Vaud",
+  "lat": 46.321111,
+  "lon": 7.069167,
+  "orientation": "S-SO",
+  "access": "Télécabine ou route de Bretaye",
+  "difficulty": "Facile",
+  "period": "Annuel",
+  "secteur": [
+   180,
+   225
+  ],
+  "balises": [
+   {
+    "name": "CVL - Chamossaire",
+    "id": "holfuy-716",
+    "alt": 2113
+   },
+   {
+    "name": "Col de Bretaye",
+    "id": "slf-CHA3",
+    "alt": 1780
+   },
+   {
+    "name": "CVL Leysin Kuklos",
+    "id": "holfuy-1978",
+    "alt": 2030
+   },
+   {
+    "name": "Curnaux",
+    "id": "windball-wb-17",
+    "alt": 1154
+   }
+  ],
+  "alt": 1900,
+  "danger": "Beaucoup de pente. Autorisation requise pour l’accès en véhicule.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf"
+ },
+ {
+  "name": "Les Chaux",
+  "canton": "Vaud",
+  "lat": 46.295,
+  "lon": 7.106389,
+  "orientation": "S",
+  "access": "Télécabine ou route des Chaux",
+  "difficulty": "Moyen",
+  "period": "Hors saison de ski",
+  "secteur": [
+   180,
+   180
+  ],
+  "balises": [
+   {
+    "name": "CVL - Chamossaire",
+    "id": "holfuy-716",
+    "alt": 2113
+   },
+   {
+    "name": "Col de Bretaye",
+    "id": "slf-CHA3",
+    "alt": 1780
+   },
+   {
+    "name": "CVL Leysin Kuklos",
+    "id": "holfuy-1978",
+    "alt": 2030
+   },
+   {
+    "name": "Curnaux",
+    "id": "windball-wb-17",
+    "alt": 1154
+   }
+  ],
+  "alt": 1750,
+  "danger": "Peu de pente.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf"
+ },
+ {
+  "name": "Torgon Mayen",
+  "canton": "Valais",
+  "lat": 46.314183,
+  "lon": 6.882892,
+  "alt": 880,
+  "orientation": "SE",
+  "secteur": [
+   135,
+   135
+  ],
+  "access": "Sous le hameau de Mayen, parcage interdit au hameau",
+  "difficulty": "Forte pente, bon dégagement",
+  "period": "Toute l’année",
+  "danger": "Turbulences par vent d’ouest.",
+  "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
+  "balises": []
+ },
+ {
+  "name": "Torgon Virage",
+  "canton": "Valais",
+  "lat": 46.319504,
+  "lon": 6.879823,
+  "alt": 1020,
+  "orientation": "E à SE",
+  "secteur": [
+   90,
+   135
+  ],
+  "access": "Au bord de la route cantonale",
+  "difficulty": "Forte pente, couloir court avec arbres",
+  "period": "Toute l’année",
+  "danger": "Danger par vent de N et NO, ou vent fort. Interdit avec du bétail. Terrain privé de l’école le Cormoran.",
+  "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
+  "balises": []
+ },
+ {
+  "name": "Torgon Frassette",
+  "canton": "Valais",
+  "lat": 46.320645,
+  "lon": 6.867828,
+  "alt": 1325,
+  "orientation": "E à SE",
+  "secteur": [
+   90,
+   135
+  ],
+  "access": "Uniquement par la navette de l’école le Cormoran",
+  "difficulty": "Bonne pente",
+  "period": "Toute l’année",
+  "danger": "Vent d’est de plus de 20 km/h, vent d’ouest, thermiques forts.",
+  "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
+  "balises": []
+ },
+ {
+  "name": "Torgon La Jorette",
+  "canton": "Valais",
+  "lat": 46.314213,
+  "lon": 6.867871,
+  "alt": 1630,
+  "orientation": "NE",
+  "secteur": [
+   45,
+   45
+  ],
+  "access": "À pied ; le télésiège ne fonctionnerait plus",
+  "difficulty": "Forte pente, déconseillé aux débutants",
+  "period": "Hiver",
+  "danger": "Accès à vérifier avec l’école le Cormoran.",
+  "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
+  "balises": []
+ },
+ {
+  "name": "Chalavornaire Nord",
+  "canton": "Valais",
+  "lat": 46.36546,
+  "lon": 6.855905,
+  "alt": 1111,
+  "orientation": "N",
+  "secteur": [
+   0,
+   0
+  ],
+  "access": "Route non publique, accès à pied",
+  "difficulty": "À évaluer",
+  "period": "À vérifier",
+  "danger": "Coordonnées du sommet, orientation tirée du nom du décollage. Alpage privé ; attention au foehn et à l’air froid du Grammont.",
+  "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
+  "balises": []
+ },
+ {
+  "name": "Chalavornaire Sud",
+  "canton": "Valais",
+  "lat": 46.36546,
+  "lon": 6.855905,
+  "alt": 1111,
+  "orientation": "S",
+  "secteur": [
+   180,
+   180
+  ],
+  "access": "Route non publique, accès à pied",
+  "difficulty": "À évaluer",
+  "period": "À vérifier",
+  "danger": "Coordonnées du sommet, orientation tirée du nom du décollage. Alpage privé ; attention au foehn et à l’air froid du Grammont.",
+  "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
+  "balises": []
+ },
+ {
+  "name": "Grammont",
+  "alt": 2147,
+  "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
+ },
+ {
+  "name": "Alamon",
+  "alt": 1848,
+  "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
+ },
+ {
+  "name": "Le Folly",
+  "alt": 1520,
+  "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
+ },
+ {
+  "name": "Prafandaz",
+  "alt": 1673,
+  "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
+ },
+ {
+  "name": "Sonchaux SO",
+  "canton": "Vaud",
+  "lat": 46.417908,
+  "lon": 6.951131,
+  "alt": 1394,
+  "orientation": "SO",
+  "secteur": [
+   225,
+   225
+  ],
+  "access": "Voiture ou à pied",
+  "difficulty": "À évaluer",
+  "period": "À vérifier",
+  "danger": "Route réservée aux véhicules autorisés près du décollage. Zone interdite près de l’hôpital à l’atterrissage.",
+  "source": "https://service.dhv.de/db2/details.php?item=1765&qi=glp_details",
+  "balises": [
+   {
+    "name": "Sonchaux",
+    "id": "holfuy-690",
+    "alt": 1400
+   }
+  ]
+ },
+ {
+  "name": "Sonchaux Nord",
+  "canton": "Vaud",
+  "lat": 46.413892,
+  "lon": 6.948306,
+  "alt": 1420,
+  "orientation": "NO à N",
+  "secteur": [
+   315,
+   360
+  ],
+  "access": "Voiture ou à pied",
+  "difficulty": "Pilotes confirmés",
+  "period": "À vérifier",
+  "danger": "Trouée raide dans la forêt. Coordonnées générales du site.",
+  "source": "https://parapentiste.ch/sonchaux/",
+  "balises": [
+   {
+    "name": "Sonchaux",
+    "id": "holfuy-690",
+    "alt": 1400
+   }
+  ]
+ },
+ {
+  "name": "Rochers de Naye",
+  "canton": "Vaud",
+  "lat": 46.431572,
+  "lon": 6.978,
+  "alt": 1980,
+  "orientation": "NE ou S",
+  "secteur": [
+   [
+    45,
+    45
+   ],
+   [
+    180,
+    180
+   ]
+  ],
+  "access": "Train à crémaillère puis à pied",
+  "difficulty": "Moyen",
+  "period": "À vérifier",
+  "danger": "Turbulences en survolant la crête.",
+  "source": "https://www.paragliding365.com/index-p-flightarea_print_6157.html",
+  "balises": []
+ },
+ {
+  "name": "La Berneuse",
+  "canton": "Vaud",
+  "lat": 46.359203,
+  "lon": 7.002464,
+  "alt": 2036,
+  "orientation": "E, S, O",
+  "secteur": [
+   90,
+   270
+  ],
+  "access": "Télécabine de Leysin",
+  "difficulty": "Variable selon l’aire",
+  "period": "À vérifier",
+  "danger": "Plusieurs aires. Consulter le DABS (zone militaire de l’Hongrin).",
+  "source": "https://service.dhv.de/db2/details.php?qi=glp_details&popup=1&item=1626",
+  "balises": [
+   {
+    "name": "Leysin Kuklos",
+    "id": "holfuy-1978",
+    "alt": 2030
+   }
+  ]
+ },
+ {
+  "name": "Pointe des Mossettes",
+  "canton": "Valais",
+  "lat": 46.191044,
+  "lon": 6.816244,
+  "alt": 2270,
+  "orientation": "Non renseignée",
+  "secteur": null,
+  "access": "Remontées depuis Les Crosets",
+  "difficulty": "Difficile",
+  "period": "À vérifier",
+  "danger": "Aire courte. Orientation à confirmer.",
+  "source": "https://www.paragliding365.com/index-p-flightarea_print_6514.html",
+  "balises": [
+   {
+    "name": "Mossettes",
+    "id": "slf-ILI1",
+    "alt": 2276
+   }
+  ]
+ },
+ {
+  "name": "Croix de l’Aiguille",
+  "canton": "Valais",
+  "lat": 46.196231,
+  "lon": 6.860878,
+  "alt": 1860,
+  "orientation": "Non renseignée",
+  "secteur": null,
+  "access": "Depuis Les Crosets, environ 30 min à pied",
+  "difficulty": "Difficile",
+  "period": "À vérifier",
+  "danger": "Orientation à confirmer.",
+  "source": "https://www.paragliding365.com/index-p-flightarea_print_6514.html",
+  "balises": []
+ },
+ {
+  "name": "Chindonne (orientation annoncée N à NE)",
+  "source": "https://www.deltarom.ch/site"
+ },
+ {
+  "name": "La Croix de Javerne (Bex)",
+  "source": "https://www.alpesvaudoises.ch/en/Z241/paragliding-alpes-vaudoises"
+ },
+ {
+  "name": "Pré-Fleuri (Bex)",
+  "source": "https://www.alpesvaudoises.ch/en/Z241/paragliding-alpes-vaudoises"
+ }
+]

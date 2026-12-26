@@ -1,0 +1,24 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.open-meteo.com https://winds.mobi https://nominatim.openstreetmap.org https://router.project-osrm.org; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>T’as où les vols, mon Ben?</title>
+<link rel="stylesheet" href="style.css"><link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png"><meta name="apple-mobile-web-app-capable" content="yes">
+</head><body>
+<header><h1>T’as où les vols, mon Ben?</h1><button id="theme"></button></header>
+<main>
+<nav id="days"></nav>
+<label class="hour">Heure du vol <output id="hourOut"></output><input id="hour" type="range" min="8" max="20"></label>
+<p id="status" role="status">Chargement des prévisions…</p>
+<p id="pressure"></p>
+<details><summary>Trier par trajet en voiture</summary>
+<div class="row"><input id="from" placeholder="Ville ou code postal" value="Monthey" maxlength="60"><select id="max"><option value="30">30 min</option><option value="60">1 h</option><option value="120">2 h</option><option value="0" selected>Sans limite</option></select></div>
+<div class="row"><button id="go">Calculer</button><button id="gps">Depuis ma position</button></div><p id="routeMsg"></p></details>
+<div class="row"><select id="canton"><option value="">Tous les cantons</option><option>Valais</option><option>Vaud</option></select></div>
+<svg id="map" viewBox="0 0 320 200" role="img" aria-label="Schéma de position des décollages"></svg>
+<div id="list"></div>
+<details><summary>Sites à confirmer (sans météo ni couleur)</summary><div id="pending"></div></details>
+<p class="note">Les couleurs comparent une prévision de modèle à 10 m avec l’orientation du décollage. Seuils provisoires. Ce n’est pas une autorisation de voler : vérifie balises, bulletin MétéoSuisse, DABS et conditions sur place.</p>
+<p class="links"><a href="https://www.meteosuisse.admin.ch/" rel="noopener">MétéoSuisse</a><a href="https://soaringmeteo.org/" rel="noopener">SoaringMeteo</a><a href="https://bluelift.ch/" rel="noopener">BlueLift</a><a href="https://paraglidable.com/" rel="noopener">Paraglidable</a><a href="https://www.skybriefing.com/" rel="noopener">DABS</a><a href="https://open-meteo.com/" rel="noopener">Données Open-Meteo</a></p>
+</main><script src="app.js"></script></body></html>
