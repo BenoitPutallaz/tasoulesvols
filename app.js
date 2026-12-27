@@ -50,32 +50,47 @@ const AREAS={valais:[['Monthey',46.254,6.954],['Martigny',46.102,7.073],['Sion',
 let regionToken=0,region=null;
 async function loadRegion(){
  const token=++regionToken,pts=AREAS[$('area').value];region=null;$('regional').textContent='Chargement…';
- try{const data=await meteo(pts.map(p=>p[1]),pts.map(p=>p[2]),['temperature_2m','cloud_cover','precipitation_probability','wind_speed_10m','wind_direction_10m','wind_gusts_10m',...[850,800,700,600].flatMap(l=>[`wind_speed_${l}hPa`,`wind_direction_${l}hPa`])]);
+ try{const data=await meteo(pts.map(p=>p[1]),pts.map(p=>p[2]),['temperature_2m','cloud_cover','weather_code','boundary_layer_height','cape','precipitation_probability','wind_speed_10m','wind_direction_10m','wind_gusts_10m',...[850,800,700,600].flatMap(l=>[`wind_speed_${l}hPa`,`wind_direction_${l}hPa`])]);
   if(token!==regionToken)return;region={pts,data};showRegion()}catch{if(token===regionToken)$('regional').textContent='Météo générale indisponible.'}
 }
+const icon=c=>c==null?'·':c===0?'☀️':c<3?'⛅':c===3?'☁️':c<50?'🌫️':c<70?'🌧️':c<80?'❄️':c<85?'🌦️':c<87?'🌨️':'⛈️';
+function strip(x,d,hours){const r=el('div',null,'wx');for(const h of hours){const i=d*24+h,c=el('div',null,h===hour&&d===day?'on':'');c.append(el('small',h+' h'),el('span',icon(x.weather_code[i])),el('b',Math.round(x.temperature_2m[i])+'°'),el('small',Math.round(x.wind_speed_10m[i])+' km/h'));r.append(c)}return r}
 function showRegion(){
- if(!region)return;const i=day*24+hour;
- $('regional').replaceChildren(...region.pts.map(([name],n)=>{
-  const x=region.data[n].hourly,d=el('details'),s=el('summary');
-  s.append(el('b',name),` ${Math.round(x.temperature_2m[i])} °C, vent ${dirName(x.wind_direction_10m[i])} ${Math.round(x.wind_speed_10m[i])} km/h (rafales ${Math.round(x.wind_gusts_10m[i])}), nuages ${x.cloud_cover[i]} %, pluie ${x.precipitation_probability[i]} %`);
-  d.append(s,altitude(x,i));d.open=n===0;return d;
- }));
+ if(!region)return;
+ $('regional').replaceChildren(...region.pts.map(([name],n)=>{const x=region.data[n].hourly,d=el('details'),s=el('summary');s.append(el('b',name));d.append(s);for(let k=0;k<3;k++)d.append(el('small',dayName(k)),strip(x,k,[9,12,15,18]));d.append(el('b',`Vent en altitude à ${hour} h`),altitude(x,day*24+hour));d.open=n===0;return d}));
+}
+let press=null,sub='Météo';
+function drawFoehn(){
+ if(!press)return;const v=press,y=p=>70-Math.max(-12,Math.min(12,p))*5,s=sv('svg',{viewBox:'0 0 300 140',class:'foehn'});
+ s.append(sv('rect',{x:0,y:y(12),width:300,height:y(4)-y(12),class:'bise'}),sv('rect',{x:0,y:y(-4),width:300,height:y(-12)-y(-4),class:'sud'}),sv('line',{x1:0,y1:70,x2:300,y2:70,class:'axe'}),sv('polyline',{points:v.map((p,i)=>`${i*300/71},${y(p)}`).join(' ')}));
+ const i=day*24+hour;s.append(sv('circle',{cx:i*300/71,cy:y(v[i]),r:4}),sv('text',{x:4,y:14},'Bise / nord (+4 hPa et plus)'),sv('text',{x:4,y:134},'Foehn du sud (−4 hPa et moins)'));
+ for(const d of[0,1,2])s.append(sv('text',{x:d*100+40,y:82},dayName(d)));
+ $('pressure').replaceChildren(el('b','Diagramme foehn : pression Zurich moins Lugano'),s,el('span',`À ${hour} h : ${v[i].toFixed(1)} hPa. Une valeur faible n’exclut ni foehn ni bise.`));
 }
 function detail(site,n){
- const box=el('div');
- for(let d=0;d<3;d++){const row=el('div',null,'slots');for(let h=9;h<=19;h+=2){const b=el('button',h+' h',rate(n,d,h).c);b.title=['Aujourd’hui','Demain','Après-demain'][d];b.onclick=()=>{day=d;hour=h;render()};row.append(b)}box.append(el('small',dayName(d)),row)}
- const w=rate(n,day,hour),t=el('table');
- const add=(k,v)=>{const tr=el('tr'),td=el('td');td.append(v);tr.append(el('td',k),td);t.append(tr)};
- if(w.s!=null){add('Vent à 10 m',`${Math.round(w.s)} km/h, rafales ${Math.round(w.gu)}`);add('Pluie',w.rain+' mm')}
- const x=wx?.[n]?.hourly,i=day*24+hour;
- if(x){add('Température',`${Math.round(x.temperature_2m[i])} °C`);add('Nuages',`${x.cloud_cover[i]} %`);add('Risque de pluie',`${x.precipitation_probability[i]} %`);box.append(el('b',`Vent en altitude à ${hour} h`),altitude(x,i))}
- if(site.alt)add('Altitude',site.alt+' m');if(site.danger)add('Attention',site.danger);if(site.source)add('Source',link('Fiche d’origine',site.source));add('Orientation',site.orientation);add('Difficulté',site.difficulty);add('Accès',`${site.access}. ${site.period}`);
- box.append(t,el('b',site.balises.length?'Balises en direct':'Aucune balise associée'));
- const bt=el('table');for(const b of site.balises){const tr=el('tr'),a=el('td'),c=el('td','Lecture…');a.append(link(`${b.name} (${b.alt} m)`,'https://winds.mobi/stations/'+encodeURIComponent(b.id)));tr.append(a,c);bt.append(tr);beacon(b,c)}
- const l=el('p',null,'links');l.append(link('Thermiques',`https://meteo-parapente.com/v5/#/${site.lat},${site.lon},12`),link('Carte du site',`https://www.openstreetmap.org/?mlat=${site.lat}&mlon=${site.lon}#map=14/${site.lat}/${site.lon}`),link('Y aller',`https://www.google.com/maps/dir/?api=1&destination=${site.lat},${site.lon}`),link('Thermiques kk7','https://thermal.kk7.ch/'),link('XContest','https://www.xcontest.org/'));
- box.append(bt,l);if(site.mine){const x=el('button','Supprimer ce déco');x.onclick=()=>{saveMine(mine().filter(m=>m.name!==site.name));location.reload()};box.append(x)}return box;
+ const box=el('div'),bar=el('div',null,'sub'),body=el('div');const x=wx?.[n]?.hourly,i=day*24+hour,w=rate(n,day,hour);
+ const lines=rows=>{const tb=el('table');for(const[k,v]of rows){if(!v)continue;const tr=el('tr'),td=el('td');td.append(v);tr.append(el('td',k),td);tb.append(tr)}return tb};
+ const links=(...a)=>{const p=el('p',null,'links');p.append(...a.map(([k,u])=>link(k,u)));return p};
+ const pages={
+  'Météo':()=>x?[strip(x,day,[8,10,12,14,16,18,20]),lines([['Nuages',x.cloud_cover[i]+' %'],['Risque de pluie',x.precipitation_probability[i]+' %'],['Vent à 10 m',w.s!=null&&`${dirName(w.dir)} ${Math.round(w.s)} km/h`],['Rafales',w.gu!=null&&Math.round(w.gu)+' km/h']])]:[el('p','Prévision indisponible.')],
+  'Vent':()=>{const bt=el('table');for(const b of site.balises){const tr=el('tr'),a=el('td'),c=el('td','Lecture…');a.append(link(b.name,'https://winds.mobi/stations/'+encodeURIComponent(b.id)));tr.append(a,c);bt.append(tr);beacon(b,c)}return[x?altitude(x,i):el('p','Indisponible.'),el('b',site.balises.length?'Balises en direct':'Aucune balise associée'),bt]},
+  'Thermiques':()=>[lines([['Couche convective (modèle)',Number.isFinite(x?.boundary_layer_height[i])&&Math.round(x.boundary_layer_height[i])+' m au-dessus du sol'],['Énergie orageuse (CAPE)',Number.isFinite(x?.cape[i])&&Math.round(x.cape[i])+' J/kg']]),el('small','Indication du modèle, ce n’est pas un plafond garanti.'),links(['Meteo-Parapente',`https://meteo-parapente.com/v5/#/${site.lat},${site.lon},12`],['Carte thermique kk7','https://thermal.kk7.ch/'],['SoaringMeteo','https://soaringmeteo.org/'])],
+  'Dangers':()=>[lines([['Sur ce site',site.danger||'Aucune remarque relevée : cela ne veut pas dire sans danger.'],['Pluie',w.rain>0.1&&'Prévue à cette heure'],['Vent en altitude',w.up>30&&`${Math.round(w.up)} km/h vers 2000 m`]]),el('small','Câbles, foehn et espace aérien : à contrôler avant chaque vol.'),links(['DABS','https://www.skybriefing.com/'],['BlueLift','https://bluelift.ch/'])],
+  'Infos':()=>{const out=[lines([['Altitude',site.alt&&site.alt+' m'],['Orientation',site.orientation],['Vérification',site.verif],['Coordonnées',`${site.lat}, ${site.lon}`],['Accès',site.access],['Difficulté',site.difficulty],['Saison',site.period],['Source',site.source&&link('Fiche d’origine',site.source)]]),links(['Y aller',`https://www.google.com/maps/dir/?api=1&destination=${site.lat},${site.lon}`])];if(site.mine){const b=el('button','Supprimer ce déco');b.onclick=()=>{saveMine(mine().filter(m=>m.name!==site.name));location.reload()};out.push(b)}return out},
+  'Cross':()=>[el('p',site.cross||'Pas encore de parcours établi à partir de vols réels pour ce décollage.'),links(['Vols XContest autour de ce déco',`https://www.xcontest.org/world/en/flights-search/?list%5Bsort%5D=pts&filter%5Bpoint%5D=${site.lon}+${site.lat}&filter%5Bradius%5D=500`])]
+ };
+ const open_=k=>{sub=k;body.replaceChildren(...pages[k]());for(const b of bar.children)b.className=b.textContent===k?'on':''};
+ for(const k in pages){const b=el('button',k);b.onclick=()=>open_(k);bar.append(b)}
+ box.append(bar,body);open_(sub);return box;
 }
 const dayName=d=>{const t=wx?.[0]?.hourly.time[d*24];return t?new Date(t).toLocaleDateString('fr-CH',{weekday:'short',day:'numeric',month:'numeric'}):['J','J+1','J+2'][d]};
+const merc=(lat,lon)=>{const k=256*2**11,r=lat*Math.PI/180;return[(lon+180)/360*k,(1-Math.log(Math.tan(r)+1/Math.cos(r))/Math.PI)/2*k]};
+function drawMap(rows){
+ const[x0,y0]=merc(46.45,6.79),[x1,y1]=merc(46.15,7.13),nodes=[];
+ for(let x=Math.floor(x0/256);x<=Math.floor(x1/256);x++)for(let y=Math.floor(y0/256);y<=Math.floor(y1/256);y++)nodes.push(sv('image',{href:`https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.pixelkarte-farbe/default/current/3857/11/${x}/${y}.jpeg`,x:x*256-x0,y:y*256-y0,width:256,height:256}));
+ for(const{s,n,w}of rows){const[x,y]=merc(s.lat,s.lon),dot=sv('circle',{cx:x-x0,cy:y-y0,r:10,class:w.c});dot.append(sv('title',{},s.name));dot.onclick=()=>{show('vols');open=n;render();$('s'+n).scrollIntoView()};nodes.push(dot)}
+ $('map').setAttribute('viewBox',`0 0 ${x1-x0} ${y1-y0}`);$('map').replaceChildren(...nodes);
+}
 function render(){
  showRegion();
  $('hour').value=hour;$('hourOut').textContent=hour+' h';
@@ -93,19 +108,16 @@ function render(){
  }));
  const good=rows.filter(r=>r.w.c==='g');$('hero').textContent=!wx?'Prévisions indisponibles':good.length?`${good.length} déco${good.length>1?'s':''} au vent compatible à ${hour} h`:`Aucun déco au vert à ${hour} h`;
  if(!rows.length)$('list').append(el('p','Aucun décollage avec ces filtres. Augmente le temps de trajet.'));
- $('map').replaceChildren(...rows.flatMap(({s,n,w})=>{const x=20+(s.lon-6.81)/0.31*280,y=188-(s.lat-46.17)/0.27*176;const dot=sv('circle',{cx:x,cy:y,r:7,class:w.c});dot.onclick=()=>{show('vols');open=n;render();$('s'+n).scrollIntoView()};dot.append(sv('title',{},s.name));return[dot]}));
+ drawMap(rows);drawFoehn();
 }
 async function load(){
- try{const vars=['wind_speed_10m','wind_direction_10m','wind_gusts_10m','precipitation','precipitation_probability','temperature_2m','cloud_cover',...[850,800,700,600].flatMap(l=>[`wind_speed_${l}hPa`,`wind_direction_${l}hPa`])];
+ try{const vars=['wind_speed_10m','wind_direction_10m','wind_gusts_10m','precipitation','precipitation_probability','temperature_2m','cloud_cover','weather_code','boundary_layer_height','cape',...[850,800,700,600].flatMap(l=>[`wind_speed_${l}hPa`,`wind_direction_${l}hPa`])];
   const data=await meteo(sites.map(s=>s.lat),sites.map(s=>s.lon),vars);
   if(data.length!==sites.length)throw Error('réponse incomplète');
   wx=data;loaded=Date.now();$('status').textContent='Prévisions Open-Meteo chargées à '+new Date().toLocaleTimeString('fr-CH',{hour:'2-digit',minute:'2-digit'});
  }catch(e){wx=null;$('status').textContent='Prévisions indisponibles. Vérifie la connexion puis rouvre l’application.'}
  render();
- try{const[z,l]=await meteo('47.3769,46.0037','8.5417,8.9511','pressure_msl');
-  const show=()=>{const v=z.hourly.pressure_msl[day*24+hour]-l.hourly.pressure_msl[day*24+hour];$('pressure').textContent=`Pression Zurich moins Lugano : ${v.toFixed(1)} hPa. `+(v<=-4?'Risque de foehn à vérifier.':v>=4?'Bise ou flux du nord à vérifier.':'Cela n’exclut ni foehn ni bise.')};
-  show();document.addEventListener('click',show);$('hour').addEventListener('input',show);
- }catch{$('pressure').textContent='Gradient de pression indisponible.'}
+ try{const[z,l]=await meteo('47.3769,46.0037','8.5417,8.9511','pressure_msl');press=z.hourly.pressure_msl.map((p,i)=>p-l.hourly.pressure_msl[i]);drawFoehn()}catch{$('pressure').textContent='Diagramme foehn indisponible.'}
 }
 async function route(origin){
  $('routeMsg').textContent='Calcul des trajets…';
