@@ -1,0 +1,38 @@
+[
+ {
+  "name": "Jean-Luc airport",
+  "lat": 46.185,
+  "lon": 6.887222,
+  "note": "Limite au sud à vérifier sur le panneau."
+ },
+ {
+  "name": "Monthey Patinoire",
+  "lat": 46.263333,
+  "lon": 6.960278,
+  "note": "Longitude corrigée d’une erreur du panneau (8° au lieu de 6°)."
+ },
+ {
+  "name": "Monthey Ilettes",
+  "lat": 46.248333,
+  "lon": 6.965,
+  "note": ""
+ },
+ {
+  "name": "La Croisette",
+  "lat": 46.242222,
+  "lon": 7.027778,
+  "note": ""
+ },
+ {
+  "name": "Villy",
+  "lat": 46.276944,
+  "lon": 6.993889,
+  "note": ""
+ },
+ {
+  "name": "Dimension 3",
+  "lat": 46.274722,
+  "lon": 6.999444,
+  "note": ""
+ }
+]

@@ -37,7 +37,22 @@
   "alt": null,
   "danger": "",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau)."
+  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau).",
+  "webcam": "https://en.portesdusoleil.com/webcams/webcam-val-dilliez-les-crosets-champoussin",
+  "ecoles": [
+   [
+    "Val d’Illiair",
+    "https://valdilliair.com/"
+   ],
+   [
+    "Parafly Champoussin",
+    "https://www.parafly.ch/"
+   ],
+   [
+    "Fly Away",
+    "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
+   ]
+  ]
  },
  {
   "name": "Planachaux, Croix de Culet",
@@ -77,7 +92,22 @@
   "alt": 1930,
   "danger": "Orientation selon la FSVL (Sud). Paragliding365 indique plutôt Sud-Ouest.",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau)."
+  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau).",
+  "webcam": "https://en.portesdusoleil.com/webcams/webcam-champery",
+  "ecoles": [
+   [
+    "Val d’Illiair",
+    "https://valdilliair.com/"
+   ],
+   [
+    "Parafly Champoussin",
+    "https://www.parafly.ch/"
+   ],
+   [
+    "Fly Away",
+    "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
+   ]
+  ]
  },
  {
   "name": "Planachaux, Marcheuson",
@@ -115,21 +145,36 @@
    }
   ],
   "alt": null,
-  "danger": "Position provisoire : celle de la Croix de Culet. Coordonnées et altitude du décollage à confirmer.",
-  "verif": "Nord : indiqué par un pilote local, sans source écrite."
+  "danger": "",
+  "verif": "Confirmé par un pilote local.",
+  "webcam": "https://en.portesdusoleil.com/webcams/webcam-champery",
+  "ecoles": [
+   [
+    "Val d’Illiair",
+    "https://valdilliair.com/"
+   ],
+   [
+    "Parafly Champoussin",
+    "https://www.parafly.ch/"
+   ],
+   [
+    "Fly Away",
+    "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
+   ]
+  ]
  },
  {
   "name": "Aig. d.Champeys",
   "canton": "Valais",
   "lat": 46.204167,
   "lon": 6.846667,
-  "orientation": "S-SSO",
+  "orientation": "E à NO (par le sud)",
   "access": "Télésiège",
   "difficulty": "Facile à moyen",
   "period": "Selon horaires du télésiège",
   "secteur": [
-   180,
-   202
+   90,
+   315
   ],
   "balises": [
    {
@@ -154,12 +199,27 @@
    }
   ],
   "alt": 2040,
-  "danger": "Câble de télésiège (à confirmer sur place).",
+  "danger": "Câble de télésiège (à confirmer sur place). Le panneau FSVL indiquait S-SSO seulement.",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau)."
+  "verif": "Confirmé par un pilote local.",
+  "webcam": "https://en.portesdusoleil.com/webcams/webcam-champery",
+  "ecoles": [
+   [
+    "Val d’Illiair",
+    "https://valdilliair.com/"
+   ],
+   [
+    "Parafly Champoussin",
+    "https://www.parafly.ch/"
+   ],
+   [
+    "Fly Away",
+    "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
+   ]
+  ]
  },
  {
-  "name": "Signal de Soi",
+  "name": "Signal de Soi, Sud",
   "canton": "Valais",
   "lat": 46.186944,
   "lon": 6.916389,
@@ -191,7 +251,71 @@
   "alt": 2045,
   "danger": "",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau)."
+  "verif": "Confirmé par un pilote local.",
+  "webcam": "https://en.portesdusoleil.com/webcams/webcam-val-dilliez-les-crosets-champoussin",
+  "ecoles": [
+   [
+    "Val d’Illiair",
+    "https://valdilliair.com/"
+   ],
+   [
+    "Parafly Champoussin",
+    "https://www.parafly.ch/"
+   ],
+   [
+    "Fly Away",
+    "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
+   ]
+  ]
+ },
+ {
+  "name": "Signal de Soi, Nord",
+  "canton": "Valais",
+  "lat": 46.186944,
+  "lon": 6.916389,
+  "orientation": "N",
+  "access": "Voir Signal de Soi",
+  "difficulty": "Facile",
+  "period": "Été-automne",
+  "secteur": [
+   0,
+   0
+  ],
+  "balises": [
+   {
+    "name": "Signal de Soi",
+    "id": "pioupiou-1562",
+    "alt": 2050
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   },
+   {
+    "name": "Planachaux",
+    "id": "windspots-CHVS02",
+    "alt": 1943
+   }
+  ],
+  "alt": 2045,
+  "danger": "",
+  "verif": "Confirmé par un pilote local.",
+  "webcam": "https://en.portesdusoleil.com/webcams/webcam-val-dilliez-les-crosets-champoussin",
+  "ecoles": [
+   [
+    "Val d’Illiair",
+    "https://valdilliair.com/"
+   ],
+   [
+    "Parafly Champoussin",
+    "https://www.parafly.ch/"
+   ],
+   [
+    "Fly Away",
+    "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
+   ]
+  ]
  },
  {
   "name": "Chanso",
@@ -226,7 +350,13 @@
   "alt": 1700,
   "danger": "",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau)."
+  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau).",
+  "ecoles": [
+   [
+    "Le Gypaète",
+    "https://www.gypaete-parapente.ch/"
+   ]
+  ]
  },
  {
   "name": "Des Giettes",
@@ -261,7 +391,13 @@
   "alt": 1500,
   "danger": "",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau)."
+  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau).",
+  "ecoles": [
+   [
+    "Le Gypaète",
+    "https://www.gypaete-parapente.ch/"
+   ]
+  ]
  },
  {
   "name": "Les Verneys",
@@ -296,7 +432,29 @@
   "alt": 1180,
   "danger": "",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf",
-  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau)."
+  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau).",
+  "ecoles": [
+   [
+    "Le Gypaète",
+    "https://www.gypaete-parapente.ch/"
+   ],
+   [
+    "Club Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
+   ],
+   [
+    "Airlibre",
+    "https://airlibre.ooo"
+   ],
+   [
+    "Dimension 3",
+    "https://www.dimension-3.ch/"
+   ],
+   [
+    "Chablevasion",
+    "https://chablevasion.ch/"
+   ]
+  ]
  },
  {
   "name": "Les Curnaux",
@@ -336,10 +494,33 @@
   "alt": 1150,
   "danger": "Turbulences si vent de vallée. Peu de pente, arbres.",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf",
-  "verif": "Une seule source (voir Infos), à confirmer sur place."
+  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "webcam": "https://www.alpesvaudoises.ch/en/Z48",
+  "ecoles": [
+   [
+    "Le Gypaète",
+    "https://www.gypaete-parapente.ch/"
+   ],
+   [
+    "Club Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
+   ],
+   [
+    "Airlibre",
+    "https://airlibre.ooo"
+   ],
+   [
+    "Dimension 3",
+    "https://www.dimension-3.ch/"
+   ],
+   [
+    "Chablevasion",
+    "https://chablevasion.ch/"
+   ]
+  ]
  },
  {
-  "name": "Grand Chamossaire (remplacé)",
+  "name": "Grand Chamossaire",
   "canton": "Vaud",
   "lat": 46.323889,
   "lon": 7.064444,
@@ -347,7 +528,10 @@
   "access": "Télécabine du Roc d’Orsay",
   "difficulty": "Moyen",
   "period": "Ouverture télécabine",
-  "secteur": null,
+  "secteur": [
+   135,
+   180
+  ],
   "balises": [
    {
     "name": "CVL - Chamossaire",
@@ -371,9 +555,28 @@
    }
   ],
   "alt": 2000,
-  "danger": "NE PLUS UTILISER SANS VÉRIFIER : le club indique des barrières au milieu du décollage et son remplacement par Les Myrtilles.",
+  "danger": "Le club signale des barrières au milieu du décollage : vérifier sur place. Exposé aux vents météo.",
   "source": "https://chablais-vl.ch/deco-myrtilles/",
-  "verif": "Non établie."
+  "verif": "Orientation FSVL ; décollage non abandonné selon un pilote local.",
+  "webcam": "https://www.alpesvaudoises.ch/en/Z48",
+  "ecoles": [
+   [
+    "Club Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
+   ],
+   [
+    "Airlibre",
+    "https://airlibre.ooo"
+   ],
+   [
+    "Dimension 3",
+    "https://www.dimension-3.ch/"
+   ],
+   [
+    "Chablevasion",
+    "https://chablevasion.ch/"
+   ]
+  ]
  },
  {
   "name": "Col des Bouquetins",
@@ -413,7 +616,26 @@
   "alt": 1900,
   "danger": "Beaucoup de pente. Autorisation requise pour l’accès en véhicule.",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf",
-  "verif": "Une seule source (voir Infos), à confirmer sur place."
+  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "webcam": "https://www.alpesvaudoises.ch/en/Z48",
+  "ecoles": [
+   [
+    "Club Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
+   ],
+   [
+    "Airlibre",
+    "https://airlibre.ooo"
+   ],
+   [
+    "Dimension 3",
+    "https://www.dimension-3.ch/"
+   ],
+   [
+    "Chablevasion",
+    "https://chablevasion.ch/"
+   ]
+  ]
  },
  {
   "name": "Les Chaux",
@@ -453,7 +675,26 @@
   "alt": 1750,
   "danger": "Peu de pente.",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf",
-  "verif": "Une seule source (voir Infos), à confirmer sur place."
+  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "webcam": "https://www.alpesvaudoises.ch/en/Z48",
+  "ecoles": [
+   [
+    "Club Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
+   ],
+   [
+    "Airlibre",
+    "https://airlibre.ooo"
+   ],
+   [
+    "Dimension 3",
+    "https://www.dimension-3.ch/"
+   ],
+   [
+    "Chablevasion",
+    "https://chablevasion.ch/"
+   ]
+  ]
  },
  {
   "name": "Torgon Mayen",
@@ -472,7 +713,14 @@
   "danger": "Turbulences par vent d’ouest.",
   "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
   "balises": [],
-  "verif": "Une seule source (voir Infos), à confirmer sur place."
+  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "webcam": "https://en.portesdusoleil.com/webcams/webcam-torgon",
+  "ecoles": [
+   [
+    "Le Cormoran",
+    "https://www.cormoran.ch/"
+   ]
+  ]
  },
  {
   "name": "Torgon Virage",
@@ -488,10 +736,18 @@
   "access": "Au bord de la route cantonale",
   "difficulty": "Forte pente, couloir court avec arbres",
   "period": "Toute l’année",
-  "danger": "Danger par vent de N et NO, ou vent fort. Interdit avec du bétail. Terrain privé de l’école le Cormoran.",
+  "danger": "Danger par vent de N et NO, ou vent fort. Interdit avec du bétail. Terrain privé de l’école le Cormoran. S’il y a du bétail, utiliser le terrain voisin.",
   "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
   "balises": [],
-  "verif": "Une seule source (voir Infos), à confirmer sur place."
+  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "webcam": "https://en.portesdusoleil.com/webcams/webcam-torgon",
+  "ecoles": [
+   [
+    "Le Cormoran",
+    "https://www.cormoran.ch/"
+   ]
+  ],
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
  },
  {
   "name": "Torgon Frassette",
@@ -510,7 +766,14 @@
   "danger": "Vent d’est de plus de 20 km/h, vent d’ouest, thermiques forts.",
   "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
   "balises": [],
-  "verif": "Une seule source (voir Infos), à confirmer sur place."
+  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "webcam": "https://en.portesdusoleil.com/webcams/webcam-torgon",
+  "ecoles": [
+   [
+    "Le Cormoran",
+    "https://www.cormoran.ch/"
+   ]
+  ]
  },
  {
   "name": "Torgon La Jorette",
@@ -529,7 +792,14 @@
   "danger": "Accès à vérifier avec l’école le Cormoran.",
   "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
   "balises": [],
-  "verif": "Une seule source (voir Infos), à confirmer sur place."
+  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "webcam": "https://en.portesdusoleil.com/webcams/webcam-torgon",
+  "ecoles": [
+   [
+    "Le Cormoran",
+    "https://www.cormoran.ch/"
+   ]
+  ]
  },
  {
   "name": "Chalavornaire Nord",
@@ -542,13 +812,20 @@
    0,
    0
   ],
-  "access": "Route non publique, accès à pied",
+  "access": "Route non publique, interdite aux véhicules à moteur",
   "difficulty": "À évaluer",
   "period": "À vérifier",
-  "danger": "Coordonnées du sommet, orientation tirée du nom du décollage. Alpage privé ; attention au foehn et à l’air froid du Grammont.",
+  "danger": "Remettre la clôture électrique au bas du décollage. Atterrissages possibles au Bouveret.",
   "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
   "balises": [],
-  "verif": "Déduite du nom : à confirmer."
+  "verif": "Décollage nord décrit par Paragliding Map.",
+  "ecoles": [
+   [
+    "Le Cormoran",
+    "https://www.cormoran.ch/"
+   ]
+  ],
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
  },
  {
   "name": "Chalavornaire Sud",
@@ -561,37 +838,54 @@
    180,
    180
   ],
-  "access": "Route non publique, accès à pied",
+  "access": "À pied ; route non publique, interdite aux véhicules à moteur",
   "difficulty": "À évaluer",
   "period": "À vérifier",
-  "danger": "Coordonnées du sommet, orientation tirée du nom du décollage. Alpage privé ; attention au foehn et à l’air froid du Grammont.",
+  "danger": "Ne pas être dans le rouleau du nord. Ne pas confondre un vent de face avec l’air froid du Grammont en fin de journée ou le foehn. Saluer les exploitants et se renseigner sur les règles de l’alpage.",
   "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
   "balises": [],
-  "verif": "Déduite du nom : à confirmer."
+  "verif": "Décollage sud décrit par Paragliding Map.",
+  "ecoles": [
+   [
+    "Le Cormoran",
+    "https://www.cormoran.ch/"
+   ]
+  ],
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
  },
  {
   "name": "Grammont",
   "alt": 2147,
   "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "verif": "Non établie."
+  "verif": "Non établie.",
+  "ecoles": [],
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
+  "note": "Décollage annoncé possible à 360°, thermique du sud le matin."
  },
  {
   "name": "Alamon",
   "alt": 1848,
   "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "verif": "Non établie."
+  "verif": "Non établie.",
+  "ecoles": [],
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
+  "note": "Ne pas décoller par foehn."
  },
  {
   "name": "Le Folly",
   "alt": 1520,
   "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "verif": "Non établie."
+  "verif": "Non établie.",
+  "ecoles": []
  },
  {
   "name": "Prafandaz",
   "alt": 1673,
   "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "verif": "Non établie."
+  "verif": "Non établie.",
+  "ecoles": [],
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
+  "note": "Décollage sud-ouest non officiel, à utiliser avec précaution (chalet dans l’axe)."
  },
  {
   "name": "Sonchaux SO",
@@ -599,15 +893,15 @@
   "lat": 46.417908,
   "lon": 6.951131,
   "alt": 1394,
-  "orientation": "SO",
+  "orientation": "O à S",
   "secteur": [
-   225,
-   225
+   180,
+   270
   ],
-  "access": "Voiture ou à pied",
-  "difficulty": "À évaluer",
+  "access": "Navettes depuis Rennaz (club, écoles), ou voiture jusqu’à l’auberge puis 10 min à pied",
+  "difficulty": "Décollages ouest et sud faciles",
   "period": "À vérifier",
-  "danger": "Route réservée aux véhicules autorisés près du décollage. Zone interdite près de l’hôpital à l’atterrissage.",
+  "danger": "Route réservée aux véhicules autorisés. Par vent fort, attention au vent de crête.",
   "source": "https://service.dhv.de/db2/details.php?item=1765&qi=glp_details",
   "balises": [
    {
@@ -616,7 +910,18 @@
     "alt": 1400
    }
   ],
-  "verif": "Une seule source (voir Infos), à confirmer sur place."
+  "verif": "Ouest et sud selon Paragliding Map.",
+  "ecoles": [
+   [
+    "Fly Riviera",
+    "https://flyriviera.ch/vols-tarifs/"
+   ],
+   [
+    "Club RNVL",
+    "https://www.rnvl.ch/sites-de-vol/decollage-de-sonchaux"
+   ]
+  ],
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
  },
  {
   "name": "Sonchaux Nord",
@@ -632,7 +937,7 @@
   "access": "Voiture ou à pied",
   "difficulty": "Pilotes confirmés",
   "period": "À vérifier",
-  "danger": "Trouée raide dans la forêt. Coordonnées générales du site.",
+  "danger": "Petite aire au sommet d’une pente raide entourée d’arbres. Pour vent faible à moyen.",
   "source": "https://parapentiste.ch/sonchaux/",
   "balises": [
    {
@@ -641,7 +946,18 @@
     "alt": 1400
    }
   ],
-  "verif": "Une seule source (voir Infos), à confirmer sur place."
+  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "ecoles": [
+   [
+    "Fly Riviera",
+    "https://flyriviera.ch/vols-tarifs/"
+   ],
+   [
+    "Club RNVL",
+    "https://www.rnvl.ch/sites-de-vol/decollage-de-sonchaux"
+   ]
+  ],
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
  },
  {
   "name": "Rochers de Naye",
@@ -660,13 +976,24 @@
     180
    ]
   ],
-  "access": "Train à crémaillère puis à pied",
+  "access": "Train à crémaillère depuis Montreux puis à pied",
   "difficulty": "Moyen",
   "period": "À vérifier",
-  "danger": "Turbulences en survolant la crête.",
+  "danger": "Turbulences en survolant la crête ; virer à droite après le décollage de la terrasse. Matin calme ou sud faible ; difficile par vent de nord ou d’ouest.",
   "source": "https://www.paragliding365.com/index-p-flightarea_print_6157.html",
   "balises": [],
-  "verif": "Une seule source (voir Infos), à confirmer sur place."
+  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "ecoles": [
+   [
+    "Fly Riviera",
+    "https://flyriviera.ch/vols-tarifs/"
+   ],
+   [
+    "Club RNVL",
+    "https://www.rnvl.ch/sites-de-vol/decollage-de-sonchaux"
+   ]
+  ],
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
  },
  {
   "name": "La Berneuse",
@@ -682,7 +1009,7 @@
   "access": "Télécabine de Leysin",
   "difficulty": "Variable selon l’aire",
   "period": "À vérifier",
-  "danger": "Plusieurs aires. Consulter le DABS (zone militaire de l’Hongrin).",
+  "danger": "Six zones de décollage selon le vent. Zone militaire de l’Hongrin : consulter le DABS.",
   "source": "https://service.dhv.de/db2/details.php?qi=glp_details&popup=1&item=1626",
   "balises": [
    {
@@ -691,7 +1018,15 @@
     "alt": 2030
    }
   ],
-  "verif": "Une seule source (voir Infos), à confirmer sur place."
+  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "webcam": "https://www.alpesvaudoises.ch/en/Z48",
+  "ecoles": [
+   [
+    "Le Gypaète",
+    "https://www.gypaete-parapente.ch/"
+   ]
+  ],
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
  },
  {
   "name": "Pointe des Mossettes",
@@ -699,8 +1034,11 @@
   "lat": 46.191044,
   "lon": 6.816244,
   "alt": 2270,
-  "orientation": "Non renseignée",
-  "secteur": null,
+  "orientation": "S à presque NO",
+  "secteur": [
+   180,
+   293
+  ],
   "access": "Remontées depuis Les Crosets",
   "difficulty": "Difficile",
   "period": "À vérifier",
@@ -713,7 +1051,22 @@
     "alt": 2276
    }
   ],
-  "verif": "Non établie."
+  "verif": "Confirmé par un pilote local.",
+  "webcam": "https://en.portesdusoleil.com/webcams/webcam-val-dilliez-les-crosets-champoussin",
+  "ecoles": [
+   [
+    "Val d’Illiair",
+    "https://valdilliair.com/"
+   ],
+   [
+    "Parafly Champoussin",
+    "https://www.parafly.ch/"
+   ],
+   [
+    "Fly Away",
+    "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
+   ]
+  ]
  },
  {
   "name": "Croix de l’Aiguille",
@@ -721,20 +1074,39 @@
   "lat": 46.196231,
   "lon": 6.860878,
   "alt": 1860,
-  "orientation": "Non renseignée",
-  "secteur": null,
+  "orientation": "NE à S (par l’est)",
+  "secteur": [
+   45,
+   180
+  ],
   "access": "Depuis Les Crosets, environ 30 min à pied",
   "difficulty": "Difficile",
   "period": "À vérifier",
-  "danger": "Orientation à confirmer.",
+  "danger": "",
   "source": "https://www.paragliding365.com/index-p-flightarea_print_6514.html",
   "balises": [],
-  "verif": "Non établie."
+  "verif": "Confirmé par un pilote local.",
+  "webcam": "https://en.portesdusoleil.com/webcams/webcam-val-dilliez-les-crosets-champoussin",
+  "ecoles": [
+   [
+    "Val d’Illiair",
+    "https://valdilliair.com/"
+   ],
+   [
+    "Parafly Champoussin",
+    "https://www.parafly.ch/"
+   ],
+   [
+    "Fly Away",
+    "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
+   ]
+  ]
  },
  {
   "name": "Chindonne (orientation annoncée N à NE)",
   "source": "https://www.deltarom.ch/site",
-  "verif": "Non établie."
+  "verif": "Non établie.",
+  "ecoles": []
  },
  {
   "name": "Les Myrtilles",
@@ -754,7 +1126,26 @@
   "source": "https://chablais-vl.ch/deco-myrtilles/",
   "balises": [],
   "verif": "Une seule source (voir Infos), à confirmer sur place.",
-  "cross": "Défi local du club : le « tour du bocal » (Meillerets, Culan, Miroir d’Argentine), prolongeable vers Bex puis Ollon. Distance non vérifiée."
+  "cross": "Défi local du club : le « tour du bocal » (Meillerets, Culan, Miroir d’Argentine), prolongeable vers Bex puis Ollon. Distance non vérifiée.",
+  "webcam": "https://www.alpesvaudoises.ch/en/Z48",
+  "ecoles": [
+   [
+    "Club Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
+   ],
+   [
+    "Airlibre",
+    "https://airlibre.ooo"
+   ],
+   [
+    "Dimension 3",
+    "https://www.dimension-3.ch/"
+   ],
+   [
+    "Chablevasion",
+    "https://chablevasion.ch/"
+   ]
+  ]
  },
  {
   "name": "La Croix de Javerne",
@@ -773,7 +1164,25 @@
   "danger": "Rando-vol. Position approximative (carte du club).",
   "source": "https://chablais-vl.ch/deco-croix-de-javerne/",
   "balises": [],
-  "verif": "Une seule source (voir Infos), à confirmer sur place."
+  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "ecoles": [
+   [
+    "Club Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
+   ],
+   [
+    "Airlibre",
+    "https://airlibre.ooo"
+   ],
+   [
+    "Dimension 3",
+    "https://www.dimension-3.ch/"
+   ],
+   [
+    "Chablevasion",
+    "https://chablevasion.ch/"
+   ]
+  ]
  },
  {
   "name": "Pré-Fleuri",
@@ -792,6 +1201,24 @@
   "danger": "Aérologie de haute montagne. Position approximative (carte du club).",
   "source": "https://chablais-vl.ch/deco-pre-fleuri/",
   "balises": [],
-  "verif": "Une seule source (voir Infos), à confirmer sur place."
+  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "ecoles": [
+   [
+    "Club Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
+   ],
+   [
+    "Airlibre",
+    "https://airlibre.ooo"
+   ],
+   [
+    "Dimension 3",
+    "https://www.dimension-3.ch/"
+   ],
+   [
+    "Chablevasion",
+    "https://chablevasion.ch/"
+   ]
+  ]
  }
 ]

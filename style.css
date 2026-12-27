@@ -21,3 +21,11 @@ a{color:var(--blue)}.links{display:flex;flex-wrap:wrap;gap:8px 18px}
 .sub{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.sub button{flex:1 0 30%;border-radius:22px}.sub .on{background:var(--blue);color:var(--bg)}
 .wx{display:flex;gap:4px;overflow-x:auto}.wx div{flex:1 0 48px;text-align:center;border-radius:12px;background:var(--bg);padding:4px}.wx div.on{outline:2px solid var(--blue)}.wx span{display:block;font-size:1.6rem}.wx b,.wx small{display:block;font-size:.8rem}
 .foehn{display:block;width:100%}.foehn .bise{fill:#d9780033}.foehn .sud{fill:#cc2f4533}.foehn .axe{stroke:var(--n)}.foehn polyline{fill:none;stroke:var(--blue);stroke-width:2.5}.foehn circle{fill:var(--ink)}.foehn text{fill:var(--ink);font-size:9px}
+.rose path.o{fill:var(--y);opacity:.55}.rose path.v{fill:var(--g);opacity:.75}
+.mapbox{position:relative;margin:10px -12px}#map{display:block;width:100%;aspect-ratio:4/5;touch-action:none;border-radius:22px;background:var(--card);cursor:grab;user-select:none}
+.tools{position:absolute;top:10px;right:10px;display:flex;flex-direction:column;align-items:flex-end;gap:8px}.tools button{min-width:44px;font-weight:800;border:0;box-shadow:0 3px 10px #0006}
+#map .pin circle{fill:var(--c);stroke:#fff;stroke-width:2.5}#map .pin path{fill:#fff}#map .pin .dot{fill:#fff;stroke:none}#map .pin text{font-size:12px;font-weight:700;text-anchor:middle;fill:#fff;stroke:#000;stroke-width:3;paint-order:stroke}
+.pick{display:flex;gap:12px;align-items:center;border-left:8px solid var(--c)}.pick b{display:block}.pick button{display:block;margin-top:6px}
+#flags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.chip{background:var(--card);border-radius:20px;padding:4px 12px;font-size:.85rem}.chip.bad{background:var(--r);color:var(--bg);font-weight:700}
+#podium button{display:block;width:100%;text-align:left;margin:6px 0;font-weight:700;border:0;background:var(--bg)}
+#map .pin text{dominant-baseline:auto}#map .land rect{fill:var(--blue);stroke:#fff;stroke-width:2}#map .land text{fill:var(--bg);font-weight:800;font-size:13px;text-anchor:middle}
