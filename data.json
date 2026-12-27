@@ -58,7 +58,8 @@
     "Dents du Midi Vol Libre",
     "https://dmvl.ch/"
    ]
-  ]
+  ],
+  "photo": "photo-les-petis.jpg"
  },
  {
   "name": "Planachaux, Croix de Culet",
@@ -119,7 +120,8 @@
     "Dents du Midi Vol Libre",
     "https://dmvl.ch/"
    ]
-  ]
+  ],
+  "photo": "photo-planachaux-croix-de-culet.jpg"
  },
  {
   "name": "Planachaux, Marcheuson",
@@ -179,7 +181,8 @@
     "Dents du Midi Vol Libre",
     "https://dmvl.ch/"
    ]
-  ]
+  ],
+  "photo": "photo-planachaux-marcheuson.jpg"
  },
  {
   "name": "Aig. d.Champeys",
@@ -240,7 +243,8 @@
     "Dents du Midi Vol Libre",
     "https://dmvl.ch/"
    ]
-  ]
+  ],
+  "photo": "photo-aig-d-champeys.jpg"
  },
  {
   "name": "Signal de Soi, Sud",
@@ -296,7 +300,8 @@
     "Dents du Midi Vol Libre",
     "https://dmvl.ch/"
    ]
-  ]
+  ],
+  "photo": "photo-signal-de-soi-sud.jpg"
  },
  {
   "name": "Signal de Soi, Nord",
@@ -351,7 +356,8 @@
     "Dents du Midi Vol Libre",
     "https://dmvl.ch/"
    ]
-  ]
+  ],
+  "photo": "photo-signal-de-soi-nord.jpg"
  },
  {
   "name": "Chanso",
@@ -398,7 +404,8 @@
     "Dents du Midi Vol Libre",
     "https://dmvl.ch/"
    ]
-  ]
+  ],
+  "photo": "photo-chanso.jpg"
  },
  {
   "name": "Des Giettes",
@@ -445,7 +452,8 @@
     "Vol Libre Monthey",
     "https://volibremonthey.ch/mot-du-president"
    ]
-  ]
+  ],
+  "photo": "photo-des-giettes.jpg"
  },
  {
   "name": "Chindonne",
@@ -492,7 +500,8 @@
     "Vol Libre Monthey",
     "https://volibremonthey.ch/mot-du-president"
    ]
-  ]
+  ],
+  "photo": "photo-chindonne.jpg"
  },
  {
   "name": "Les Verneys",
@@ -555,7 +564,8 @@
     "Chablais Vol Libre",
     "https://chablais-vl.ch/sites-de-vol/"
    ]
-  ]
+  ],
+  "photo": "photo-les-verneys.jpg"
  },
  {
   "name": "Les Curnaux",
@@ -620,7 +630,8 @@
     "Chablais Vol Libre",
     "https://chablais-vl.ch/sites-de-vol/"
    ]
-  ]
+  ],
+  "photo": "photo-les-curnaux.jpg"
  },
  {
   "name": "Grand Chamossaire",
@@ -681,7 +692,8 @@
     "Chablais Vol Libre",
     "https://chablais-vl.ch/sites-de-vol/"
    ]
-  ]
+  ],
+  "photo": "photo-grand-chamossaire.jpg"
  },
  {
   "name": "Col des Bouquetins",
@@ -742,7 +754,8 @@
     "Chablais Vol Libre",
     "https://chablais-vl.ch/sites-de-vol/"
    ]
-  ]
+  ],
+  "photo": "photo-col-des-bouquetins.jpg"
  },
  {
   "name": "Les Chaux",
@@ -803,7 +816,8 @@
     "Chablais Vol Libre",
     "https://chablais-vl.ch/sites-de-vol/"
    ]
-  ]
+  ],
+  "photo": "photo-les-chaux.jpg"
  },
  {
   "name": "Torgon Mayen",
@@ -830,7 +844,8 @@
     "https://www.cormoran.ch/"
    ]
   ],
-  "clubs": []
+  "clubs": [],
+  "photo": "photo-torgon-mayen.jpg"
  },
  {
   "name": "Torgon Virage",
@@ -858,7 +873,8 @@
    ]
   ],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "clubs": []
+  "clubs": [],
+  "photo": "photo-torgon-virage.jpg"
  },
  {
   "name": "Torgon Frassette",
@@ -885,7 +901,8 @@
     "https://www.cormoran.ch/"
    ]
   ],
-  "clubs": []
+  "clubs": [],
+  "photo": "photo-torgon-frassette.jpg"
  },
  {
   "name": "Torgon La Jorette",
@@ -912,7 +929,8 @@
     "https://www.cormoran.ch/"
    ]
   ],
-  "clubs": []
+  "clubs": [],
+  "photo": "photo-torgon-la-jorette.jpg"
  },
  {
   "name": "Chalavornaire Nord",
@@ -939,7 +957,8 @@
    ]
   ],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "clubs": []
+  "clubs": [],
+  "photo": "photo-chalavornaire-nord.jpg"
  },
  {
   "name": "Chalavornaire Sud",
@@ -966,17 +985,8 @@
    ]
   ],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "clubs": []
- },
- {
-  "name": "Grammont",
-  "alt": 2147,
-  "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "verif": "Non établie.",
-  "ecoles": [],
-  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "note": "Décollage annoncé possible à 360°, thermique du sud le matin.",
-  "clubs": []
+  "clubs": [],
+  "photo": "photo-chalavornaire-sud.jpg"
  },
  {
   "name": "Alamon",
@@ -986,14 +996,6 @@
   "ecoles": [],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
   "note": "Ne pas décoller par foehn.",
-  "clubs": []
- },
- {
-  "name": "Le Folly",
-  "alt": 1520,
-  "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "verif": "Non établie.",
-  "ecoles": [],
   "clubs": []
  },
  {
@@ -1042,7 +1044,8 @@
     "Club RNVL",
     "https://www.rnvl.ch/sites-de-vol/decollage-de-sonchaux"
    ]
-  ]
+  ],
+  "photo": "photo-sonchaux-so.jpg"
  },
  {
   "name": "Sonchaux Nord",
@@ -1080,7 +1083,8 @@
     "Club RNVL",
     "https://www.rnvl.ch/sites-de-vol/decollage-de-sonchaux"
    ]
-  ]
+  ],
+  "photo": "photo-sonchaux-nord.jpg"
  },
  {
   "name": "Rochers de Naye",
@@ -1118,7 +1122,8 @@
     "Club RNVL",
     "https://www.rnvl.ch/sites-de-vol/decollage-de-sonchaux"
    ]
-  ]
+  ],
+  "photo": "photo-rochers-de-naye.jpg"
  },
  {
   "name": "La Berneuse",
@@ -1152,7 +1157,8 @@
    ]
   ],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "clubs": []
+  "clubs": [],
+  "photo": "photo-la-berneuse.jpg"
  },
  {
   "name": "Pointe des Mossettes",
@@ -1198,7 +1204,8 @@
     "Dents du Midi Vol Libre",
     "https://dmvl.ch/"
    ]
-  ]
+  ],
+  "photo": "photo-pointe-des-mossettes.jpg"
  },
  {
   "name": "Croix de l’Aiguille",
@@ -1238,7 +1245,8 @@
     "Dents du Midi Vol Libre",
     "https://dmvl.ch/"
    ]
-  ]
+  ],
+  "photo": "photo-croix-de-laiguille.jpg"
  },
  {
   "name": "Les Myrtilles",
@@ -1279,7 +1287,8 @@
     "Chablais Vol Libre",
     "https://chablais-vl.ch/sites-de-vol/"
    ]
-  ]
+  ],
+  "photo": "photo-les-myrtilles.jpg"
  },
  {
   "name": "La Croix de Javerne",
@@ -1318,7 +1327,8 @@
     "Chablais Vol Libre",
     "https://chablais-vl.ch/sites-de-vol/"
    ]
-  ]
+  ],
+  "photo": "photo-la-croix-de-javerne.jpg"
  },
  {
   "name": "Pré-Fleuri",
@@ -1357,6 +1367,51 @@
     "Chablais Vol Libre",
     "https://chablais-vl.ch/sites-de-vol/"
    ]
-  ]
+  ],
+  "photo": "photo-pre-fleuri.jpg"
+ },
+ {
+  "name": "Le Folly",
+  "canton": "Vaud",
+  "lat": 46.479114,
+  "lon": 6.950822,
+  "alt": 1520,
+  "orientation": "SO",
+  "secteur": [
+   225,
+   225
+  ],
+  "access": "En voiture jusqu’au hameau de Villard, puis à pied",
+  "difficulty": "Non renseignée",
+  "period": "À vérifier",
+  "danger": "Position approximative : celle du sommet, pas du décollage.",
+  "verif": "Orientation validée par un pilote local.",
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-le-folly.jpg"
+ },
+ {
+  "name": "Grammont",
+  "canton": "Valais",
+  "lat": 46.3573,
+  "lon": 6.8218,
+  "alt": 2165,
+  "orientation": "E à O par le sud",
+  "secteur": [
+   90,
+   270
+  ],
+  "access": "Depuis Le Flon (Vouvry) à pied, environ 2 h 30 à 3 h",
+  "difficulty": "Non renseignée",
+  "period": "À vérifier",
+  "danger": "Raide pente herbeuse. Décollage de rando-vol.",
+  "verif": "Orientation validée par un pilote local.",
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-grammont.jpg"
  }
 ]

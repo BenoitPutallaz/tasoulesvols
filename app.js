@@ -82,7 +82,7 @@ function detail(site,n){
  };
  const open_=k=>{sub=k;body.replaceChildren(...pages[k]());for(const b of bar.children)b.className=b.textContent===k?'on':''};
  for(const k in pages){const b=el('button',k);b.onclick=()=>open_(k);bar.append(b)}
- box.append(bar,body);open_(sub);return box;
+ if(site.photo){const im=el('img',null,'photo');im.alt='Décollage '+site.name;im.onerror=()=>im.remove();im.src=site.photo;box.append(im)}box.append(bar,body);open_(sub);return box;
 }
 const dayName=d=>{const t=wx?.[0]?.hourly.time[d*24];return t?new Date(t).toLocaleDateString('fr-CH',{weekday:'short',day:'numeric',month:'numeric'}):['J','J+1','J+2'][d]};
 const merc=(lat,lon)=>{const k=256*2**11,r=lat*Math.PI/180;return[(lon+180)/360*k,(1-Math.log(Math.tan(r)+1/Math.cos(r))/Math.PI)/2*k]};
@@ -130,7 +130,7 @@ function extras(rows){
  if(wx){const hs=wx.flatMap(x=>[...Array(11).keys()].map(k=>[x.hourly,day*24+9+k])),gust=Math.round(Math.max(...hs.map(([x,i])=>x.wind_gusts_10m[i]||0))),storm=hs.some(([x,i])=>x.weather_code[i]>=95||x.cape[i]>800);chip(`${gust>35?'⚠️ ':''}Rafales max ${gust} km/h`,gust>35);chip(storm?'⚠️ Risque d’orage':'Orage : pas de signal',storm)}
  $('flags').replaceChildren(...chips);
 }
-function report(site){const text=`Erreur sur « ${site.name} » (${site.orientation}, ${site.lat}, ${site.lon}) : `;if(navigator.share)navigator.share({text}).catch(()=>{});else navigator.clipboard?.writeText(text)}
+function report(site){navigator.clipboard?.writeText(site.name).catch(()=>{});window.open('https://docs.google.com/forms/d/e/1FAIpQLScduIg-ETAESc3Kwr-l3sdwAioIXwE57GRptwopPKmcl2sm1w/viewform','_blank','noopener')}
 function render(){
  showRegion();
  $('hour').value=hour;$('hourOut').textContent=hour+' h';
