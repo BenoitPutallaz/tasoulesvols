@@ -52,6 +52,12 @@
     "Fly Away",
     "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
    ]
+  ],
+  "clubs": [
+   [
+    "Dents du Midi Vol Libre",
+    "https://dmvl.ch/"
+   ]
   ]
  },
  {
@@ -107,6 +113,12 @@
     "Fly Away",
     "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
    ]
+  ],
+  "clubs": [
+   [
+    "Dents du Midi Vol Libre",
+    "https://dmvl.ch/"
+   ]
   ]
  },
  {
@@ -160,6 +172,12 @@
    [
     "Fly Away",
     "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
+   ]
+  ],
+  "clubs": [
+   [
+    "Dents du Midi Vol Libre",
+    "https://dmvl.ch/"
    ]
   ]
  },
@@ -216,6 +234,12 @@
     "Fly Away",
     "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
    ]
+  ],
+  "clubs": [
+   [
+    "Dents du Midi Vol Libre",
+    "https://dmvl.ch/"
+   ]
   ]
  },
  {
@@ -266,6 +290,12 @@
     "Fly Away",
     "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
    ]
+  ],
+  "clubs": [
+   [
+    "Dents du Midi Vol Libre",
+    "https://dmvl.ch/"
+   ]
   ]
  },
  {
@@ -315,6 +345,12 @@
     "Fly Away",
     "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
    ]
+  ],
+  "clubs": [
+   [
+    "Dents du Midi Vol Libre",
+    "https://dmvl.ch/"
+   ]
   ]
  },
  {
@@ -356,6 +392,12 @@
     "Le Gypaète",
     "https://www.gypaete-parapente.ch/"
    ]
+  ],
+  "clubs": [
+   [
+    "Dents du Midi Vol Libre",
+    "https://dmvl.ch/"
+   ]
   ]
  },
  {
@@ -396,6 +438,59 @@
    [
     "Le Gypaète",
     "https://www.gypaete-parapente.ch/"
+   ]
+  ],
+  "clubs": [
+   [
+    "Vol Libre Monthey",
+    "https://volibremonthey.ch/mot-du-president"
+   ]
+  ]
+ },
+ {
+  "name": "Chindonne",
+  "canton": "Valais",
+  "lat": 46.2145,
+  "lon": 6.95233,
+  "alt": 1600,
+  "orientation": "N à NE",
+  "secteur": [
+   0,
+   45
+  ],
+  "access": "Secteur de l’auberge de Chindonne, au-dessus des Giettes",
+  "difficulty": "Non renseignée",
+  "period": "À vérifier",
+  "danger": "Position et altitude approximatives (celles de l’auberge).",
+  "verif": "Orientation confirmée par un pilote local.",
+  "source": "http://www.refuges.info/point/4047/gite-d-etape/auberge-de-Chindonne/",
+  "balises": [
+   {
+    "name": "Signal de Soi",
+    "id": "pioupiou-1562",
+    "alt": 2050
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   },
+   {
+    "name": "Les Pétis",
+    "id": "pioupiou-1375",
+    "alt": 1503
+   }
+  ],
+  "ecoles": [
+   [
+    "Le Gypaète",
+    "https://www.gypaete-parapente.ch/"
+   ]
+  ],
+  "clubs": [
+   [
+    "Vol Libre Monthey",
+    "https://volibremonthey.ch/mot-du-president"
    ]
   ]
  },
@@ -439,10 +534,6 @@
     "https://www.gypaete-parapente.ch/"
    ],
    [
-    "Club Chablais Vol Libre",
-    "https://chablais-vl.ch/sites-de-vol/"
-   ],
-   [
     "Airlibre",
     "https://airlibre.ooo"
    ],
@@ -453,6 +544,16 @@
    [
     "Chablevasion",
     "https://chablevasion.ch/"
+   ]
+  ],
+  "clubs": [
+   [
+    "Dents du Midi Vol Libre",
+    "https://dmvl.ch/"
+   ],
+   [
+    "Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
    ]
   ]
  },
@@ -502,10 +603,6 @@
     "https://www.gypaete-parapente.ch/"
    ],
    [
-    "Club Chablais Vol Libre",
-    "https://chablais-vl.ch/sites-de-vol/"
-   ],
-   [
     "Airlibre",
     "https://airlibre.ooo"
    ],
@@ -516,6 +613,12 @@
    [
     "Chablevasion",
     "https://chablevasion.ch/"
+   ]
+  ],
+  "clubs": [
+   [
+    "Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
    ]
   ]
  },
@@ -561,10 +664,6 @@
   "webcam": "https://www.alpesvaudoises.ch/en/Z48",
   "ecoles": [
    [
-    "Club Chablais Vol Libre",
-    "https://chablais-vl.ch/sites-de-vol/"
-   ],
-   [
     "Airlibre",
     "https://airlibre.ooo"
    ],
@@ -575,6 +674,12 @@
    [
     "Chablevasion",
     "https://chablevasion.ch/"
+   ]
+  ],
+  "clubs": [
+   [
+    "Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
    ]
   ]
  },
@@ -620,10 +725,6 @@
   "webcam": "https://www.alpesvaudoises.ch/en/Z48",
   "ecoles": [
    [
-    "Club Chablais Vol Libre",
-    "https://chablais-vl.ch/sites-de-vol/"
-   ],
-   [
     "Airlibre",
     "https://airlibre.ooo"
    ],
@@ -634,6 +735,12 @@
    [
     "Chablevasion",
     "https://chablevasion.ch/"
+   ]
+  ],
+  "clubs": [
+   [
+    "Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
    ]
   ]
  },
@@ -679,10 +786,6 @@
   "webcam": "https://www.alpesvaudoises.ch/en/Z48",
   "ecoles": [
    [
-    "Club Chablais Vol Libre",
-    "https://chablais-vl.ch/sites-de-vol/"
-   ],
-   [
     "Airlibre",
     "https://airlibre.ooo"
    ],
@@ -693,6 +796,12 @@
    [
     "Chablevasion",
     "https://chablevasion.ch/"
+   ]
+  ],
+  "clubs": [
+   [
+    "Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
    ]
   ]
  },
@@ -720,7 +829,8 @@
     "Le Cormoran",
     "https://www.cormoran.ch/"
    ]
-  ]
+  ],
+  "clubs": []
  },
  {
   "name": "Torgon Virage",
@@ -747,7 +857,8 @@
     "https://www.cormoran.ch/"
    ]
   ],
-  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
+  "clubs": []
  },
  {
   "name": "Torgon Frassette",
@@ -773,7 +884,8 @@
     "Le Cormoran",
     "https://www.cormoran.ch/"
    ]
-  ]
+  ],
+  "clubs": []
  },
  {
   "name": "Torgon La Jorette",
@@ -799,7 +911,8 @@
     "Le Cormoran",
     "https://www.cormoran.ch/"
    ]
-  ]
+  ],
+  "clubs": []
  },
  {
   "name": "Chalavornaire Nord",
@@ -825,7 +938,8 @@
     "https://www.cormoran.ch/"
    ]
   ],
-  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
+  "clubs": []
  },
  {
   "name": "Chalavornaire Sud",
@@ -851,7 +965,8 @@
     "https://www.cormoran.ch/"
    ]
   ],
-  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
+  "clubs": []
  },
  {
   "name": "Grammont",
@@ -860,7 +975,8 @@
   "verif": "Non établie.",
   "ecoles": [],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "note": "Décollage annoncé possible à 360°, thermique du sud le matin."
+  "note": "Décollage annoncé possible à 360°, thermique du sud le matin.",
+  "clubs": []
  },
  {
   "name": "Alamon",
@@ -869,14 +985,16 @@
   "verif": "Non établie.",
   "ecoles": [],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "note": "Ne pas décoller par foehn."
+  "note": "Ne pas décoller par foehn.",
+  "clubs": []
  },
  {
   "name": "Le Folly",
   "alt": 1520,
   "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
   "verif": "Non établie.",
-  "ecoles": []
+  "ecoles": [],
+  "clubs": []
  },
  {
   "name": "Prafandaz",
@@ -885,7 +1003,8 @@
   "verif": "Non établie.",
   "ecoles": [],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "note": "Décollage sud-ouest non officiel, à utiliser avec précaution (chalet dans l’axe)."
+  "note": "Décollage sud-ouest non officiel, à utiliser avec précaution (chalet dans l’axe).",
+  "clubs": []
  },
  {
   "name": "Sonchaux SO",
@@ -915,13 +1034,15 @@
    [
     "Fly Riviera",
     "https://flyriviera.ch/vols-tarifs/"
-   ],
+   ]
+  ],
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
+  "clubs": [
    [
     "Club RNVL",
     "https://www.rnvl.ch/sites-de-vol/decollage-de-sonchaux"
    ]
-  ],
-  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
+  ]
  },
  {
   "name": "Sonchaux Nord",
@@ -951,13 +1072,15 @@
    [
     "Fly Riviera",
     "https://flyriviera.ch/vols-tarifs/"
-   ],
+   ]
+  ],
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
+  "clubs": [
    [
     "Club RNVL",
     "https://www.rnvl.ch/sites-de-vol/decollage-de-sonchaux"
    ]
-  ],
-  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
+  ]
  },
  {
   "name": "Rochers de Naye",
@@ -987,13 +1110,15 @@
    [
     "Fly Riviera",
     "https://flyriviera.ch/vols-tarifs/"
-   ],
+   ]
+  ],
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
+  "clubs": [
    [
     "Club RNVL",
     "https://www.rnvl.ch/sites-de-vol/decollage-de-sonchaux"
    ]
-  ],
-  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
+  ]
  },
  {
   "name": "La Berneuse",
@@ -1026,7 +1151,8 @@
     "https://www.gypaete-parapente.ch/"
    ]
   ],
-  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve"
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
+  "clubs": []
  },
  {
   "name": "Pointe des Mossettes",
@@ -1066,6 +1192,12 @@
     "Fly Away",
     "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
    ]
+  ],
+  "clubs": [
+   [
+    "Dents du Midi Vol Libre",
+    "https://dmvl.ch/"
+   ]
   ]
  },
  {
@@ -1100,13 +1232,13 @@
     "Fly Away",
     "https://www.regiondentsdumidi.ch/fr/541760-fly-away-sport-et-loisirs-5136/"
    ]
+  ],
+  "clubs": [
+   [
+    "Dents du Midi Vol Libre",
+    "https://dmvl.ch/"
+   ]
   ]
- },
- {
-  "name": "Chindonne (orientation annoncée N à NE)",
-  "source": "https://www.deltarom.ch/site",
-  "verif": "Non établie.",
-  "ecoles": []
  },
  {
   "name": "Les Myrtilles",
@@ -1130,10 +1262,6 @@
   "webcam": "https://www.alpesvaudoises.ch/en/Z48",
   "ecoles": [
    [
-    "Club Chablais Vol Libre",
-    "https://chablais-vl.ch/sites-de-vol/"
-   ],
-   [
     "Airlibre",
     "https://airlibre.ooo"
    ],
@@ -1144,6 +1272,12 @@
    [
     "Chablevasion",
     "https://chablevasion.ch/"
+   ]
+  ],
+  "clubs": [
+   [
+    "Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
    ]
   ]
  },
@@ -1167,10 +1301,6 @@
   "verif": "Une seule source (voir Infos), à confirmer sur place.",
   "ecoles": [
    [
-    "Club Chablais Vol Libre",
-    "https://chablais-vl.ch/sites-de-vol/"
-   ],
-   [
     "Airlibre",
     "https://airlibre.ooo"
    ],
@@ -1181,6 +1311,12 @@
    [
     "Chablevasion",
     "https://chablevasion.ch/"
+   ]
+  ],
+  "clubs": [
+   [
+    "Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
    ]
   ]
  },
@@ -1204,10 +1340,6 @@
   "verif": "Une seule source (voir Infos), à confirmer sur place.",
   "ecoles": [
    [
-    "Club Chablais Vol Libre",
-    "https://chablais-vl.ch/sites-de-vol/"
-   ],
-   [
     "Airlibre",
     "https://airlibre.ooo"
    ],
@@ -1218,6 +1350,12 @@
    [
     "Chablevasion",
     "https://chablevasion.ch/"
+   ]
+  ],
+  "clubs": [
+   [
+    "Chablais Vol Libre",
+    "https://chablais-vl.ch/sites-de-vol/"
    ]
   ]
  }
