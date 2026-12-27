@@ -6,20 +6,20 @@
 <link rel="stylesheet" href="style.css"><link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon.png"><meta name="apple-mobile-web-app-capable" content="yes">
 </head><body>
-<header><h1>T’as où les vols, mon Ben?</h1><button id="theme"></button></header>
+<header><button id="theme"></button><h1>T’as où les vols, mon Ben?</h1><p id="hero">Lecture du ciel…</p></header>
 <main>
-<nav id="days"></nav>
-<label class="hour">Heure du vol <output id="hourOut"></output><input id="hour" type="range" min="8" max="20"></label>
+<div class="box control"><nav id="days"></nav><label class="hour">Heure du vol <output id="hourOut"></output><input id="hour" type="range" min="8" max="20"></label></div>
 <p id="status" role="status">Chargement des prévisions…</p>
-<section class="box"><h2>Météo générale</h2><select id="area" aria-label="Région"><option value="valais">Valais et Chablais</option><option value="romandie">Suisse romande</option></select><div id="regional">Chargement…</div><p id="pressure"></p>
-<p class="links"><a href="https://www.meteosuisse.admin.ch/" target="_blank" rel="noopener">Bulletin et animations MétéoSuisse</a></p></section><h2>Décollages</h2>
-<details><summary>Trier par trajet en voiture</summary>
-<div class="row"><input id="from" placeholder="Ville ou code postal" value="Monthey" maxlength="60"><select id="max"><option value="30">30 min</option><option value="60">1 h</option><option value="120">2 h</option><option value="0" selected>Sans limite</option></select></div>
-<div class="row"><button id="go">Calculer</button><button id="gps">Depuis ma position</button></div><p id="routeMsg"></p></details>
-<div class="row"><select id="canton"><option value="">Tous les cantons</option><option>Valais</option><option>Vaud</option></select></div>
-<svg id="map" viewBox="0 0 320 200" role="img" aria-label="Schéma de position des décollages"></svg>
-<div id="list"></div>
-<details><summary>Sites à confirmer (sans météo ni couleur)</summary><div id="pending"></div></details>
-<p class="note">Les couleurs comparent une prévision de modèle à 10 m avec l’orientation du décollage. Seuils provisoires. Ce n’est pas une autorisation de voler : vérifie balises, bulletin MétéoSuisse, DABS et conditions sur place.</p>
-<p class="links"><a href="https://www.meteosuisse.admin.ch/" rel="noopener">MétéoSuisse</a><a href="https://soaringmeteo.org/" rel="noopener">SoaringMeteo</a><a href="https://bluelift.ch/" rel="noopener">BlueLift</a><a href="https://paraglidable.com/" rel="noopener">Paraglidable</a><a href="https://www.skybriefing.com/" rel="noopener">DABS</a><a href="https://open-meteo.com/" rel="noopener">Données Open-Meteo</a></p>
-</main><script src="app.js"></script></body></html>
+<section data-tab="vols">
+<details class="box"><summary>Filtrer : trajet et canton</summary><div class="row"><input id="from" placeholder="Ville ou code postal" value="Monthey" maxlength="60"><select id="max"><option value="30">30 min</option><option value="60">1 h</option><option value="120">2 h</option><option value="0" selected>Sans limite</option></select></div>
+<div class="row"><button id="go">Calculer</button><button id="gps">Ma position</button></div><p id="routeMsg"></p><select id="canton"><option value="">Tous les sites</option><option>Valais</option><option>Vaud</option><option>Mes sites</option></select></details>
+<div id="list"></div></section>
+<section data-tab="meteo" hidden><div class="box"><select id="area" aria-label="Région"><option value="valais">Valais et Chablais</option><option value="romandie">Suisse romande</option></select><div id="regional">Chargement…</div><p id="pressure"></p></div></section>
+<section data-tab="carte" hidden><svg id="map" viewBox="0 0 320 200" role="img" aria-label="Schéma des décollages"></svg><p class="note">Touche un point pour ouvrir sa fiche. Schéma, pas une carte de navigation.</p></section>
+<section data-tab="plus" hidden><div class="box"><h2>Ajouter mon déco</h2><input id="mName" placeholder="Nom" maxlength="40"><div class="row"><input id="mLat" inputmode="decimal" placeholder="Latitude 46.25"><input id="mLon" inputmode="decimal" placeholder="Longitude 6.95"></div><div class="row"><input id="mAlt" inputmode="numeric" placeholder="Altitude m"><select id="mDir" aria-label="Orientation"><option value="0">N</option><option value="45">NE</option><option value="90">E</option><option value="135">SE</option><option value="180">S</option><option value="225">SO</option><option value="270">O</option><option value="315">NO</option></select></div><button id="mAdd">Enregistrer sur ce téléphone</button><p id="mMsg"></p></div>
+<div class="box"><h2>Sources</h2><p class="links"><a href="https://www.meteosuisse.admin.ch/" target="_blank" rel="noopener">MétéoSuisse</a><a href="https://winds.mobi/" target="_blank" rel="noopener">Winds.mobi</a><a href="https://meteo-parapente.com/" target="_blank" rel="noopener">Meteo-Parapente</a><a href="https://soaringmeteo.org/" target="_blank" rel="noopener">SoaringMeteo</a><a href="https://paraglidable.com/" target="_blank" rel="noopener">Paraglidable</a><a href="https://bluelift.ch/" target="_blank" rel="noopener">BlueLift</a><a href="https://www.skybriefing.com/" target="_blank" rel="noopener">DABS</a><a href="https://thermal.kk7.ch/" target="_blank" rel="noopener">Thermiques kk7</a><a href="https://www.xcontest.org/" target="_blank" rel="noopener">XContest</a><a href="https://chablais-vl.ch/sites-de-vol/" target="_blank" rel="noopener">Chablais Vol Libre</a><a href="https://www.burnair.ch/" target="_blank" rel="noopener">burnair</a></p></div>
+<details class="box"><summary>Sites à confirmer</summary><div id="pending"></div></details></section>
+<p class="note">Les couleurs comparent un modèle météo (Open-Meteo) à l’orientation du décollage. Seuils provisoires, ce n’est pas une autorisation de voler.</p>
+</main>
+<nav id="tabs"><button data-go="vols" class="on">Vols</button><button data-go="meteo">Météo</button><button data-go="carte">Carte</button><button data-go="plus">Plus</button></nav>
+<script src="app.js"></script></body></html>

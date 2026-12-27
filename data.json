@@ -330,7 +330,7 @@
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf"
  },
  {
-  "name": "Chamossaire",
+  "name": "Grand Chamossaire (remplacé)",
   "canton": "Vaud",
   "lat": 46.323889,
   "lon": 7.064444,
@@ -338,10 +338,7 @@
   "access": "Télécabine du Roc d’Orsay",
   "difficulty": "Moyen",
   "period": "Ouverture télécabine",
-  "secteur": [
-   135,
-   180
-  ],
+  "secteur": null,
   "balises": [
    {
     "name": "CVL - Chamossaire",
@@ -365,8 +362,8 @@
    }
   ],
   "alt": 2000,
-  "danger": "Exposé aux vents météo. Rotors par vent de SO à NE.",
-  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf"
+  "danger": "NE PLUS UTILISER SANS VÉRIFIER : le club indique des barrières au milieu du décollage et son remplacement par Les Myrtilles.",
+  "source": "https://chablais-vl.ch/deco-myrtilles/"
  },
  {
   "name": "Col des Bouquetins",
@@ -711,11 +708,57 @@
   "source": "https://www.deltarom.ch/site"
  },
  {
-  "name": "La Croix de Javerne (Bex)",
-  "source": "https://www.alpesvaudoises.ch/en/Z241/paragliding-alpes-vaudoises"
+  "name": "Les Myrtilles",
+  "canton": "Vaud",
+  "lat": 46.323727,
+  "lon": 7.064007,
+  "alt": 1910,
+  "orientation": "S",
+  "secteur": [
+   180,
+   180
+  ],
+  "access": "Télécabine du Roc d’Orsay puis 3 à 5 min à pied",
+  "difficulty": "En cours d’aménagement",
+  "period": "Voir le club",
+  "danger": "Site de montagne : évaluer la météo du jour. Position approximative (carte du club).",
+  "source": "https://chablais-vl.ch/deco-myrtilles/",
+  "balises": []
  },
  {
-  "name": "Pré-Fleuri (Bex)",
-  "source": "https://www.alpesvaudoises.ch/en/Z241/paragliding-alpes-vaudoises"
+  "name": "La Croix de Javerne",
+  "canton": "Vaud",
+  "lat": 46.227807,
+  "lon": 7.050966,
+  "alt": 2097,
+  "orientation": "S à SO",
+  "secteur": [
+   180,
+   225
+  ],
+  "access": "À pied",
+  "difficulty": "Prairie raide avec falaise",
+  "period": "Voir le club",
+  "danger": "Rando-vol. Position approximative (carte du club).",
+  "source": "https://chablais-vl.ch/deco-croix-de-javerne/",
+  "balises": []
+ },
+ {
+  "name": "Pré-Fleuri",
+  "canton": "Vaud",
+  "lat": 46.234214,
+  "lon": 7.075901,
+  "alt": 2482,
+  "orientation": "SO",
+  "secteur": [
+   225,
+   225
+  ],
+  "access": "À pied depuis Pont de Nant",
+  "difficulty": "Haute montagne",
+  "period": "Voir le club",
+  "danger": "Aérologie de haute montagne. Position approximative (carte du club).",
+  "source": "https://chablais-vl.ch/deco-pre-fleuri/",
+  "balises": []
  }
 ]
