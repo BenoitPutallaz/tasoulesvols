@@ -1,0 +1,42 @@
+{
+ "valais": {
+  "nom": "Valais et Chablais",
+  "points": [
+   [
+    "Monthey",
+    46.254,
+    6.954
+   ],
+   [
+    "Martigny",
+    46.102,
+    7.073
+   ],
+   [
+    "Sion",
+    46.232,
+    7.36
+   ]
+  ]
+ },
+ "romandie": {
+  "nom": "Suisse romande",
+  "points": [
+   [
+    "Lausanne",
+    46.52,
+    6.633
+   ],
+   [
+    "Fribourg",
+    46.807,
+    7.162
+   ],
+   [
+    "Genève",
+    46.205,
+    6.144
+   ]
+  ]
+ }
+}
