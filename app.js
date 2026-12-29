@@ -64,7 +64,7 @@ function drawFoehn(){
  $('pressure').replaceChildren(el('b','Diagramme foehn, '+dayName(day)),s,el('span',`À ${hour} h : ${v[hour].toFixed(1)} hPa. Une valeur faible n’exclut ni foehn ni bise.`));
 }
 const WAPI='https://winds.mobi/api/2.3/stations/';
-const direct=id=>id.startsWith('holfuy-')?'https://holfuy.com/fr/data/'+encodeURIComponent(id.slice(7)):'https://winds.mobi/stations/list/'+encodeURIComponent(id);
+const direct=b=>'https://winds.mobi/map/'+encodeURIComponent(b.id)+(Number.isFinite(b.lat)?`?latitude=${b.lat}&longitude=${b.lon}&zoom=12`:'');
 const age=m=>Math.round((Date.now()/1000-m._id)/60);
 const mesure=m=>m&&[m['w-avg'],m['w-max'],m['w-dir'],m._id].every(Number.isFinite)?`${dirName(m['w-dir'])} ${Math.round(m['w-avg'])} km/h, raf. ${Math.round(m['w-max'])}`:null;
 const km=(a,b,c,d)=>Math.hypot((c-a)*111,(d-b)*77);
@@ -75,12 +75,12 @@ async function panel(b,box){
   try{const h=await get(WAPI+encodeURIComponent(b.id)+'/historic/?duration=3600');const tb=el('table');
    for(const r of[...h].sort((x,y)=>y._id-x._id).slice(0,8)){const v=mesure(r);if(!v)continue;const tr=el('tr');tr.append(el('td',new Date(r._id*1000).toLocaleTimeString('fr-CH',{hour:'2-digit',minute:'2-digit'})),el('td',v));tb.append(tr)}out.push(el('small','Dernière heure'),tb)}catch{}
  }catch(e){out.push(el('p',`Lecture directe impossible (${e.message}).`))}
- const p=el('p',null,'links');p.append(link('Page de cette balise',direct(b.id)));out.push(p);box.replaceChildren(...out);
+ const p=el('p',null,'links');p.append(link('Page de cette balise',direct(b)));out.push(p);box.replaceChildren(...out);
 }
 async function balises(site,box){
  box.replaceChildren(el('p','Recherche des balises proches…'));let list=[];
  try{const d=await get(`${WAPI}?near-lat=${site.lat}&near-lon=${site.lon}&near-distance=12000&limit=4`);
-  list=d.map(x=>({id:x._id,name:x.short||x.name||x._id,alt:x.alt,last:x.last,dist:x.loc?km(site.lat,site.lon,x.loc.coordinates[1],x.loc.coordinates[0]):null}))}catch{}
+  list=d.map(x=>({id:x._id,name:x.short||x.name||x._id,alt:x.alt,last:x.last,lat:x.loc?.coordinates[1],lon:x.loc?.coordinates[0],dist:x.loc?km(site.lat,site.lon,x.loc.coordinates[1],x.loc.coordinates[0]):null}))}catch{}
  if(!list.length)list=site.balises;
  if(!list.length){box.replaceChildren(el('p','Aucune balise trouvée près de ce déco.'));return}
  box.replaceChildren(...list.map(b=>{const d=el('details',null,'balise'),s=el('summary'),inner=el('div'),v=mesure(b.last);
