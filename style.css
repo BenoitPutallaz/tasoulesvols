@@ -40,3 +40,4 @@ a{color:var(--blue)}.links{display:flex;flex-wrap:wrap;gap:8px 18px}
 label{font-size:.85rem}label input{display:block;width:100%}
 .rose path.o{fill:#9aa3b2;opacity:.9}
 .legend::after{content:"Sur la rose : vert = bonne orientation, gris = orientation limite.";flex-basis:100%}
+.balise{border:1px solid var(--n);border-radius:14px;padding:0 10px;margin:6px 0}.balise small{display:block}.big{display:block;font-size:1.5rem;color:var(--blue)}

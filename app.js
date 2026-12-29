@@ -31,13 +31,6 @@ function rose(site,w){
  return s;
 }
 const link=(text,href)=>{const a=el('a',text);a.href=href;a.target='_blank';a.rel='noopener noreferrer';return a};
-async function beacon(b,cell){
- try{const m=(await get('https://winds.mobi/api/2.3/stations/'+encodeURIComponent(b.id)+'/')).last;
-  const age=Math.round((Date.now()/1000-m._id)/60);
-  if(![m['w-avg'],m['w-max'],m['w-dir'],age].every(Number.isFinite))throw 0;
-  cell.textContent=age>30?`Mesure trop ancienne (${age} min)`:`${dirName(m['w-dir'])} ${Math.round(m['w-avg'])} km/h, max ${Math.round(m['w-max'])}, il y a ${age} min`;
- }catch{cell.textContent='Voir sur Winds.mobi'}
-}
 function altitude(x,i){
  const t=el('table',null,'alt');
  for(const[l,m]of[[600,4200],[700,3000],[800,2000],[850,1500]]){
@@ -70,16 +63,40 @@ function drawFoehn(){
  for(const h of[6,12,18])s.append(sv('text',{x:X(h)-8,y:82},h+' h'));
  $('pressure').replaceChildren(el('b','Diagramme foehn, '+dayName(day)),s,el('span',`À ${hour} h : ${v[hour].toFixed(1)} hPa. Une valeur faible n’exclut ni foehn ni bise.`));
 }
+const WAPI='https://winds.mobi/api/2.3/stations/';
+const direct=id=>id.startsWith('holfuy-')?'https://holfuy.com/fr/data/'+encodeURIComponent(id.slice(7)):'https://winds.mobi/stations/list/'+encodeURIComponent(id);
+const age=m=>Math.round((Date.now()/1000-m._id)/60);
+const mesure=m=>m&&[m['w-avg'],m['w-max'],m['w-dir'],m._id].every(Number.isFinite)?`${dirName(m['w-dir'])} ${Math.round(m['w-avg'])} km/h, raf. ${Math.round(m['w-max'])}`:null;
+const km=(a,b,c,d)=>Math.hypot((c-a)*111,(d-b)*77);
+async function panel(b,box){
+ box.replaceChildren(el('p','Lecture de la balise…'));const out=[];
+ try{const m=(await get(WAPI+encodeURIComponent(b.id)+'/')).last,txt=mesure(m);if(!txt)throw Error('aucune mesure');
+  out.push(el('b',txt,'big'),el('small',age(m)>30?`⚠️ Mesure ancienne : ${age(m)} min`:`Il y a ${age(m)} min`));
+  try{const h=await get(WAPI+encodeURIComponent(b.id)+'/historic/?duration=3600');const tb=el('table');
+   for(const r of[...h].sort((x,y)=>y._id-x._id).slice(0,8)){const v=mesure(r);if(!v)continue;const tr=el('tr');tr.append(el('td',new Date(r._id*1000).toLocaleTimeString('fr-CH',{hour:'2-digit',minute:'2-digit'})),el('td',v));tb.append(tr)}out.push(el('small','Dernière heure'),tb)}catch{}
+ }catch(e){out.push(el('p',`Lecture directe impossible (${e.message}).`))}
+ const p=el('p',null,'links');p.append(link('Page de cette balise',direct(b.id)));out.push(p);box.replaceChildren(...out);
+}
+async function balises(site,box){
+ box.replaceChildren(el('p','Recherche des balises proches…'));let list=[];
+ try{const d=await get(`${WAPI}?near-lat=${site.lat}&near-lon=${site.lon}&near-distance=12000&limit=4`);
+  list=d.map(x=>({id:x._id,name:x.short||x.name||x._id,alt:x.alt,last:x.last,dist:x.loc?km(site.lat,site.lon,x.loc.coordinates[1],x.loc.coordinates[0]):null}))}catch{}
+ if(!list.length)list=site.balises;
+ if(!list.length){box.replaceChildren(el('p','Aucune balise trouvée près de ce déco.'));return}
+ box.replaceChildren(...list.map(b=>{const d=el('details',null,'balise'),s=el('summary'),inner=el('div'),v=mesure(b.last);
+  s.append(el('b',b.name),el('small',[b.alt&&Math.round(b.alt)+' m',b.dist!=null&&b.dist.toFixed(1)+' km',v&&age(b.last)<=30&&v].filter(Boolean).join(' · ')));
+  d.append(s,inner);d.ontoggle=()=>{if(d.open)panel(b,inner)};return d}));
+}
 function detail(site,n){
  const box=el('div'),bar=el('div',null,'sub'),body=el('div');const x=wx?.[n]?.hourly,i=day*24+hour,w=rate(n,day,hour);
  const lines=rows=>{const tb=el('table');for(const[k,v]of rows){if(!v)continue;const tr=el('tr'),td=el('td');td.append(v);tr.append(el('td',k),td);tb.append(tr)}return tb};
  const links=(...a)=>{const p=el('p',null,'links');p.append(...a.map(([k,u])=>link(k,u)));return p};
  const pages={
   'Météo':()=>x?[strip(x,day,[8,10,12,14,16,18,20]),lines([['Nuages',x.cloud_cover[i]+' %'],['Risque de pluie',x.precipitation_probability[i]+' %'],['Vent à 10 m',w.s!=null&&`${dirName(w.dir)} ${Math.round(w.s)} km/h`],['Rafales',w.gu!=null&&Math.round(w.gu)+' km/h']]),...(site.webcam?[links(['📷 Webcams du secteur',site.webcam])]:[])]:[el('p','Prévision indisponible.')],
-  'Vent':()=>{const bt=el('table');for(const b of site.balises){const tr=el('tr'),a=el('td'),c=el('td','Lecture…');a.append(link(b.name,'https://winds.mobi/stations/'+encodeURIComponent(b.id)));tr.append(a,c);bt.append(tr);beacon(b,c)}return[x?altitude(x,i):el('p','Indisponible.'),el('b',site.balises.length?'Balises en direct':'Aucune balise associée'),bt]},
+  'Vent':()=>{const box=el('div');balises(site,box);return[x?altitude(x,i):el('p','Indisponible.'),el('b','Balises proches'),box]},
   'Thermiques':()=>[lines([['Couche convective (modèle)',Number.isFinite(x?.boundary_layer_height[i])&&Math.round(x.boundary_layer_height[i])+' m au-dessus du sol'],['Énergie orageuse (CAPE)',Number.isFinite(x?.cape[i])&&Math.round(x.cape[i])+' J/kg']]),el('small','Indication du modèle, ce n’est pas un plafond garanti.'),links(['Meteo-Parapente',`https://meteo-parapente.com/v5/#/${site.lat},${site.lon},12`],['Carte thermique kk7','https://thermal.kk7.ch/'],['SoaringMeteo','https://soaringmeteo.org/'])],
   'Dangers':()=>[lines([['Sur ce site',site.danger||'Aucune remarque relevée : cela ne veut pas dire sans danger.'],['Pluie',w.rain>0.1&&'Prévue à cette heure'],['Vent en altitude',w.up>30&&`${Math.round(w.up)} km/h vers 2000 m`]]),el('small','Câbles, foehn et espace aérien : à contrôler avant chaque vol.'),links(['DABS','https://www.skybriefing.com/'],['BlueLift','https://bluelift.ch/'])],
-  'Infos':()=>{const out=[lines([['Altitude',site.alt&&site.alt+' m'],['Orientation',site.orientation],['Vérification',site.verif],['Coordonnées',`${site.lat}, ${site.lon}`],['Accès',site.access],['Difficulté',site.difficulty],['Saison',site.period],['Source',site.source&&link('Fiche d’origine',site.source)]]),links(['Y aller',`https://www.google.com/maps/dir/?api=1&destination=${site.lat},${site.lon}`])];if(site.infos)out.push(links(['Descriptif Paragliding Map',site.infos]));const rb=el('button','Signaler une erreur');rb.onclick=()=>report(site);out.push(rb);if(site.mine){const b=el('button','Supprimer ce déco');b.onclick=()=>{saveMine(mine().filter(m=>m.name!==site.name));location.reload()};out.push(b)}return out},
+  'Infos':()=>{const out=[lines([['Altitude',site.alt&&site.alt+' m'],['Orientation',site.orientation],['Coordonnées',`${site.lat}, ${site.lon}`],['Accès',site.access],['Difficulté',site.difficulty],['Saison',site.period],['Source',site.source&&link('Fiche d’origine',site.source)]]),links(['Y aller',`https://www.google.com/maps/dir/?api=1&destination=${site.lat},${site.lon}`])];if(site.infos)out.push(links(['Descriptif Paragliding Map',site.infos]));const rb=el('button','Signaler une erreur');rb.onclick=()=>report(site);out.push(rb);if(site.mine){const b=el('button','Supprimer ce déco');b.onclick=()=>{saveMine(mine().filter(m=>m.name!==site.name));location.reload()};out.push(b)}return out},
   'Clubs':()=>[el('b','Club du secteur'),site.clubs?.length?links(...site.clubs):el('p','Pas de club identifié pour ce décollage.'),el('b','Écoles'),site.ecoles?.length?links(...site.ecoles):el('p','Aucune école identifiée.')],
   'Cross':()=>[el('p',site.cross||'Pas encore de parcours établi à partir de vols réels pour ce décollage.'),links(['Vols XContest autour de ce déco',`https://www.xcontest.org/world/en/flights-search/?list%5Bsort%5D=pts&filter%5Bpoint%5D=${site.lon}+${site.lat}&filter%5Bradius%5D=500`])]
  };

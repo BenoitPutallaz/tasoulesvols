@@ -37,7 +37,6 @@
   "alt": null,
   "danger": "À confirmer : le panneau FSVL indique Ouest.",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-val-dilliez-les-crosets-champoussin",
   "ecoles": [
    [
@@ -103,7 +102,6 @@
   "alt": 1930,
   "danger": "Orientation selon la FSVL (Sud). Paragliding365 indique plutôt Sud-Ouest.",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-champery",
   "ecoles": [
    [
@@ -168,7 +166,6 @@
   ],
   "alt": null,
   "danger": "",
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-champery",
   "ecoles": [
    [
@@ -234,7 +231,6 @@
   "alt": 2040,
   "danger": "Câble de télésiège (à confirmer sur place). Le panneau FSVL indiquait S-SSO seulement.",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Confirmé par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-champery",
   "ecoles": [
    [
@@ -291,7 +287,6 @@
   "alt": 2045,
   "danger": "Le panneau FSVL indique Sud à Sud-Sud-Ouest.",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-val-dilliez-les-crosets-champoussin",
   "ecoles": [
    [
@@ -351,7 +346,6 @@
   ],
   "alt": 2045,
   "danger": "",
-  "verif": "Confirmé par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-val-dilliez-les-crosets-champoussin",
   "ecoles": [
    [
@@ -412,7 +406,6 @@
   "alt": 1700,
   "danger": "",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "ecoles": [
    [
     "Le Gypaète",
@@ -464,7 +457,6 @@
   "alt": 1500,
   "danger": "",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau).",
   "ecoles": [
    [
     "Le Gypaète",
@@ -494,7 +486,6 @@
   "difficulty": "Non renseignée",
   "period": "À vérifier",
   "danger": "Position et altitude approximatives (celles de l’auberge).",
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "source": "http://www.refuges.info/point/4047/gite-d-etape/auberge-de-Chindonne/",
   "balises": [
    {
@@ -564,7 +555,6 @@
   "alt": 1180,
   "danger": "",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf",
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "ecoles": [
    [
     "Le Gypaète",
@@ -637,7 +627,6 @@
   "alt": 1150,
   "danger": "Turbulences si vent de vallée. Peu de pente, arbres.",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf",
-  "verif": "Une seule source (voir Infos), à confirmer sur place.",
   "webcam": "https://www.alpesvaudoises.ch/en/Z48",
   "ecoles": [
    [
@@ -703,7 +692,6 @@
   "alt": 2000,
   "danger": "Le club signale des barrières au milieu du décollage : vérifier sur place. Exposé aux vents météo.",
   "source": "https://chablais-vl.ch/deco-myrtilles/",
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://www.alpesvaudoises.ch/en/Z48",
   "ecoles": [
    [
@@ -769,7 +757,6 @@
   "alt": 1900,
   "danger": "Beaucoup de pente. Autorisation requise pour l’accès en véhicule.",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf",
-  "verif": "Une seule source (voir Infos), à confirmer sur place.",
   "webcam": "https://www.alpesvaudoises.ch/en/Z48",
   "ecoles": [
    [
@@ -831,7 +818,6 @@
   "alt": 1750,
   "danger": "Peu de pente.",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf",
-  "verif": "Une seule source (voir Infos), à confirmer sur place.",
   "webcam": "https://www.alpesvaudoises.ch/en/Z48",
   "ecoles": [
    [
@@ -871,8 +857,23 @@
   "period": "Toute l’année",
   "danger": "Turbulences par vent d’ouest.",
   "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
-  "balises": [],
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
+  "balises": [
+   {
+    "name": "Signal de Soi",
+    "id": "pioupiou-1562",
+    "alt": 2050
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   },
+   {
+    "name": "Les Pétis",
+    "id": "pioupiou-1375",
+    "alt": 1503
+   }
+  ],
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-torgon",
   "ecoles": [
    [
@@ -903,8 +904,23 @@
   "period": "Toute l’année",
   "danger": "Danger par vent de N et NO, ou vent fort. Interdit avec du bétail. Terrain privé de l’école le Cormoran. S’il y a du bétail, utiliser le terrain voisin.",
   "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
-  "balises": [],
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
+  "balises": [
+   {
+    "name": "Signal de Soi",
+    "id": "pioupiou-1562",
+    "alt": 2050
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   },
+   {
+    "name": "Les Pétis",
+    "id": "pioupiou-1375",
+    "alt": 1503
+   }
+  ],
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-torgon",
   "ecoles": [
    [
@@ -936,8 +952,23 @@
   "period": "Toute l’année",
   "danger": "Vent d’est de plus de 20 km/h, vent d’ouest, thermiques forts.",
   "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
-  "balises": [],
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
+  "balises": [
+   {
+    "name": "Signal de Soi",
+    "id": "pioupiou-1562",
+    "alt": 2050
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   },
+   {
+    "name": "Les Pétis",
+    "id": "pioupiou-1375",
+    "alt": 1503
+   }
+  ],
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-torgon",
   "ecoles": [
    [
@@ -968,8 +999,23 @@
   "period": "Hiver",
   "danger": "Accès à vérifier avec l’école le Cormoran. À confirmer : l’école Le Cormoran indique Nord-Est.",
   "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
-  "balises": [],
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
+  "balises": [
+   {
+    "name": "Signal de Soi",
+    "id": "pioupiou-1562",
+    "alt": 2050
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   },
+   {
+    "name": "Les Pétis",
+    "id": "pioupiou-1375",
+    "alt": 1503
+   }
+  ],
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-torgon",
   "ecoles": [
    [
@@ -1000,8 +1046,13 @@
   "period": "À vérifier",
   "danger": "Remettre la clôture électrique au bas du décollage. Atterrissages possibles au Bouveret.",
   "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "balises": [],
-  "verif": "Décollage nord décrit par Paragliding Map.",
+  "balises": [
+   {
+    "name": "Sonchaux",
+    "id": "holfuy-690",
+    "alt": 1400
+   }
+  ],
   "ecoles": [
    [
     "Le Cormoran",
@@ -1028,8 +1079,13 @@
   "period": "À vérifier",
   "danger": "Ne pas être dans le rouleau du nord. Ne pas confondre un vent de face avec l’air froid du Grammont en fin de journée ou le foehn. Saluer les exploitants et se renseigner sur les règles de l’alpage.",
   "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "balises": [],
-  "verif": "Décollage sud décrit par Paragliding Map.",
+  "balises": [
+   {
+    "name": "Sonchaux",
+    "id": "holfuy-690",
+    "alt": 1400
+   }
+  ],
   "ecoles": [
    [
     "Le Cormoran",
@@ -1044,7 +1100,6 @@
   "name": "Alamon",
   "alt": 1848,
   "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "verif": "Non établie.",
   "ecoles": [],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
   "note": "Ne pas décoller par foehn.",
@@ -1054,7 +1109,6 @@
   "name": "Prafandaz",
   "alt": 1673,
   "source": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "verif": "Non établie.",
   "ecoles": [],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
   "note": "Orientation S à O. Décollage non officiel, chalet dans l’axe.",
@@ -1083,7 +1137,6 @@
     "alt": 1400
    }
   ],
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "ecoles": [
    [
     "Fly Riviera",
@@ -1126,7 +1179,6 @@
     "alt": 1400
    }
   ],
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "ecoles": [
    [
     "Fly Riviera",
@@ -1168,8 +1220,13 @@
   "period": "À vérifier",
   "danger": "Turbulences en survolant la crête ; virer à droite après le décollage de la terrasse. Matin calme ou sud faible ; difficile par vent de nord ou d’ouest.",
   "source": "https://www.paragliding365.com/index-p-flightarea_print_6157.html",
-  "balises": [],
-  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "balises": [
+   {
+    "name": "Col de Jaman",
+    "id": "holfuy-474",
+    "alt": 1758
+   }
+  ],
   "ecoles": [
    [
     "Fly Riviera",
@@ -1208,7 +1265,6 @@
     "alt": 2030
    }
   ],
-  "verif": "Une seule source (voir Infos), à confirmer sur place.",
   "webcam": "https://www.alpesvaudoises.ch/en/Z48",
   "ecoles": [
    [
@@ -1243,7 +1299,6 @@
     "alt": 2276
    }
   ],
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-val-dilliez-les-crosets-champoussin",
   "ecoles": [
    [
@@ -1287,8 +1342,28 @@
   "period": "À vérifier",
   "danger": "",
   "source": "https://www.paragliding365.com/index-p-flightarea_print_6514.html",
-  "balises": [],
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
+  "balises": [
+   {
+    "name": "Les Pétis",
+    "id": "pioupiou-1375",
+    "alt": 1503
+   },
+   {
+    "name": "Planachaux",
+    "id": "windspots-CHVS02",
+    "alt": 1943
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   },
+   {
+    "name": "Pointe des Mossettes",
+    "id": "slf-ILI1",
+    "alt": 2276
+   }
+  ],
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-val-dilliez-les-crosets-champoussin",
   "ecoles": [
    [
@@ -1332,8 +1407,28 @@
   "period": "Voir le club",
   "danger": "Site de montagne : évaluer la météo du jour. Position approximative (carte du club).",
   "source": "https://chablais-vl.ch/deco-myrtilles/",
-  "balises": [],
-  "verif": "Secteur, limite comprise, donné par un pilote local.",
+  "balises": [
+   {
+    "name": "CVL - Chamossaire",
+    "id": "holfuy-716",
+    "alt": 2113
+   },
+   {
+    "name": "Col de Bretaye",
+    "id": "slf-CHA3",
+    "alt": 1780
+   },
+   {
+    "name": "CVL Leysin Kuklos",
+    "id": "holfuy-1978",
+    "alt": 2030
+   },
+   {
+    "name": "Curnaux",
+    "id": "windball-wb-17",
+    "alt": 1154
+   }
+  ],
   "cross": "Défi local du club : le « tour du bocal » (Meillerets, Culan, Miroir d’Argentine), prolongeable vers Bex puis Ollon. Distance non vérifiée.",
   "webcam": "https://www.alpesvaudoises.ch/en/Z48",
   "ecoles": [
@@ -1378,8 +1473,23 @@
   "period": "Voir le club",
   "danger": "Rando-vol. Position approximative (carte du club).",
   "source": "https://chablais-vl.ch/deco-croix-de-javerne/",
-  "balises": [],
-  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "balises": [
+   {
+    "name": "Col de Bretaye",
+    "id": "slf-CHA3",
+    "alt": 1780
+   },
+   {
+    "name": "CVL Leysin Kuklos",
+    "id": "holfuy-1978",
+    "alt": 2030
+   },
+   {
+    "name": "Curnaux",
+    "id": "windball-wb-17",
+    "alt": 1154
+   }
+  ],
   "ecoles": [
    [
     "Airlibre",
@@ -1418,8 +1528,23 @@
   "period": "Voir le club",
   "danger": "Aérologie de haute montagne. Position approximative (carte du club).",
   "source": "https://chablais-vl.ch/deco-pre-fleuri/",
-  "balises": [],
-  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "balises": [
+   {
+    "name": "Col de Bretaye",
+    "id": "slf-CHA3",
+    "alt": 1780
+   },
+   {
+    "name": "CVL Leysin Kuklos",
+    "id": "holfuy-1978",
+    "alt": 2030
+   },
+   {
+    "name": "Curnaux",
+    "id": "windball-wb-17",
+    "alt": 1154
+   }
+  ],
   "ecoles": [
    [
     "Airlibre",
@@ -1457,9 +1582,14 @@
   "difficulty": "Non renseignée",
   "period": "À vérifier",
   "danger": "Position approximative : celle du sommet, pas du décollage.",
-  "verif": "Orientation validée par un pilote local.",
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "balises": [],
+  "balises": [
+   {
+    "name": "Col de Jaman",
+    "id": "holfuy-474",
+    "alt": 1758
+   }
+  ],
   "ecoles": [],
   "clubs": [],
   "photo": "photo-le-folly.jpg"
@@ -1479,9 +1609,14 @@
   "difficulty": "Non renseignée",
   "period": "À vérifier",
   "danger": "Raide pente herbeuse. Décollage de rando-vol.",
-  "verif": "Donné par un pilote local.",
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "balises": [],
+  "balises": [
+   {
+    "name": "Sonchaux",
+    "id": "holfuy-690",
+    "alt": 1400
+   }
+  ],
   "ecoles": [],
   "clubs": [],
   "photo": "photo-grammont.jpg",
@@ -1500,7 +1635,23 @@
   "difficulty": "Non renseignée",
   "period": "À vérifier",
   "danger": "Position approximative : celle du sommet.",
-  "balises": [],
+  "balises": [
+   {
+    "name": "Signal de Soi",
+    "id": "pioupiou-1562",
+    "alt": 2050
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   },
+   {
+    "name": "Les Pétis",
+    "id": "pioupiou-1375",
+    "alt": 1503
+   }
+  ],
   "ecoles": [],
   "clubs": [],
   "photo": "photo-dent-de-valerette.jpg",
@@ -1512,8 +1663,7 @@
   "limite": [
    315,
    360
-  ],
-  "verif": "Secteur, limite comprise, donné par un pilote local."
+  ]
  },
  {
   "name": "Pointe de Bellevue",
@@ -1525,7 +1675,23 @@
   "difficulty": "Non renseignée",
   "period": "À vérifier",
   "danger": "Position approximative : celle du sommet.",
-  "balises": [],
+  "balises": [
+   {
+    "name": "Signal de Soi",
+    "id": "pioupiou-1562",
+    "alt": 2050
+   },
+   {
+    "name": "Les Collines",
+    "id": "slf-ILI2",
+    "alt": 2022
+   },
+   {
+    "name": "Les Pétis",
+    "id": "pioupiou-1375",
+    "alt": 1503
+   }
+  ],
   "ecoles": [],
   "clubs": [],
   "photo": "photo-pointe-de-bellevue.jpg",
@@ -1537,8 +1703,7 @@
   "limite": [
    135,
    225
-  ],
-  "verif": "Secteur, limite comprise, donné par un pilote local."
+  ]
  },
  {
   "name": "Col de Jaman",
@@ -1579,7 +1744,6 @@
   "limite": [
    180,
    315
-  ],
-  "verif": "Secteur, limite comprise, donné par un pilote local."
+  ]
  }
 ]
