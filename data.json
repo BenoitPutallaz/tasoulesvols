@@ -62,7 +62,8 @@
   "limite": [
    45,
    180
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Planachaux, Croix de Culet",
@@ -127,7 +128,8 @@
   "limite": [
    180,
    270
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Planachaux, Marcheuson",
@@ -191,7 +193,8 @@
   "limite": [
    0,
    45
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Aig. d.Champeys",
@@ -252,7 +255,8 @@
     "https://dmvl.ch/"
    ]
   ],
-  "photo": "photo-aig-d-champeys.jpg"
+  "photo": "photo-aig-d-champeys.jpg",
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Signal de Soi, Sud",
@@ -312,7 +316,8 @@
   "limite": [
    225,
    315
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Signal de Soi, Nord",
@@ -371,7 +376,8 @@
   "limite": [
    337,
    383
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Chanso",
@@ -422,7 +428,8 @@
   "limite": [
    135,
    225
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Des Giettes",
@@ -469,7 +476,8 @@
     "https://volibremonthey.ch/mot-du-president"
    ]
   ],
-  "photo": "photo-des-giettes.jpg"
+  "photo": "photo-des-giettes.jpg",
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Chindonne",
@@ -520,7 +528,8 @@
   "limite": [
    0,
    45
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Les Verneys",
@@ -587,7 +596,8 @@
   "limite": [
    225,
    270
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Les Curnaux",
@@ -652,7 +662,8 @@
     "https://chablais-vl.ch/sites-de-vol/"
    ]
   ],
-  "photo": "photo-les-curnaux.jpg"
+  "photo": "photo-les-curnaux.jpg",
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Grand Chamossaire",
@@ -717,7 +728,8 @@
   "limite": [
    135,
    225
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Col des Bouquetins",
@@ -778,7 +790,8 @@
     "https://chablais-vl.ch/sites-de-vol/"
    ]
   ],
-  "photo": "photo-col-des-bouquetins.jpg"
+  "photo": "photo-col-des-bouquetins.jpg",
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Les Chaux",
@@ -839,7 +852,8 @@
     "https://chablais-vl.ch/sites-de-vol/"
    ]
   ],
-  "photo": "photo-les-chaux.jpg"
+  "photo": "photo-les-chaux.jpg",
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Torgon Mayen",
@@ -886,7 +900,8 @@
   "limite": [
    135,
    225
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Torgon Virage",
@@ -934,7 +949,8 @@
   "limite": [
    135,
    225
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Torgon Frassette",
@@ -981,7 +997,8 @@
   "limite": [
    135,
    225
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Torgon La Jorette",
@@ -1028,7 +1045,8 @@
   "limite": [
    135,
    225
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Chalavornaire Nord",
@@ -1061,7 +1079,8 @@
   ],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
   "clubs": [],
-  "photo": "photo-chalavornaire-nord.jpg"
+  "photo": "photo-chalavornaire-nord.jpg",
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Chalavornaire Sud",
@@ -1094,7 +1113,8 @@
   ],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
   "clubs": [],
-  "photo": "photo-chalavornaire-sud.jpg"
+  "photo": "photo-chalavornaire-sud.jpg",
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Alamon",
@@ -1103,7 +1123,8 @@
   "ecoles": [],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
   "note": "Ne pas décoller par foehn.",
-  "clubs": []
+  "clubs": [],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Prafandaz",
@@ -1112,7 +1133,8 @@
   "ecoles": [],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
   "note": "Orientation S à O. Décollage non officiel, chalet dans l’axe.",
-  "clubs": []
+  "clubs": [],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Sonchaux SO",
@@ -1154,7 +1176,8 @@
   "limite": [
    180,
    270
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Sonchaux Nord",
@@ -1196,7 +1219,8 @@
   "limite": [
    270,
    360
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Rochers de Naye",
@@ -1240,7 +1264,8 @@
     "https://www.rnvl.ch/sites-de-vol/decollage-de-sonchaux"
    ]
   ],
-  "photo": "photo-rochers-de-naye.jpg"
+  "photo": "photo-rochers-de-naye.jpg",
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "La Berneuse",
@@ -1274,7 +1299,8 @@
   ],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
   "clubs": [],
-  "photo": "photo-la-berneuse.jpg"
+  "photo": "photo-la-berneuse.jpg",
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Pointe des Mossettes",
@@ -1324,7 +1350,8 @@
   "limite": [
    225,
    315
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Croix de l’Aiguille",
@@ -1389,7 +1416,8 @@
   "limite": [
    45,
    180
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Les Myrtilles",
@@ -1455,7 +1483,8 @@
   "limite": [
    135,
    270
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "La Croix de Javerne",
@@ -1510,7 +1539,8 @@
     "https://chablais-vl.ch/sites-de-vol/"
    ]
   ],
-  "photo": "photo-la-croix-de-javerne.jpg"
+  "photo": "photo-la-croix-de-javerne.jpg",
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Pré-Fleuri",
@@ -1565,7 +1595,8 @@
     "https://chablais-vl.ch/sites-de-vol/"
    ]
   ],
-  "photo": "photo-pre-fleuri.jpg"
+  "photo": "photo-pre-fleuri.jpg",
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Le Folly",
@@ -1592,7 +1623,8 @@
   ],
   "ecoles": [],
   "clubs": [],
-  "photo": "photo-le-folly.jpg"
+  "photo": "photo-le-folly.jpg",
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Grammont",
@@ -1623,7 +1655,8 @@
   "limite": [
    0,
    359
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Dent de Valerette",
@@ -1663,7 +1696,8 @@
   "limite": [
    315,
    360
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Pointe de Bellevue",
@@ -1703,7 +1737,8 @@
   "limite": [
    135,
    225
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
  },
  {
   "name": "Col de Jaman",
@@ -1744,6 +1779,483 @@
   "limite": [
    180,
    315
-  ]
+  ],
+  "region": "Bas-Valais et Chablais"
+ },
+ {
+  "name": "La Croix de Cœur",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.1212,
+  "lon": 7.2331,
+  "alt": 2164,
+  "orientation": "SE à SO",
+  "secteur": [
+   135,
+   225
+  ],
+  "difficulty": "Moyen",
+  "access": "Parking du restaurant, ou 20 min à pied depuis Savoleyres",
+  "danger": "Respecter les priorités. Pas de décollage devant le restaurant.",
+  "period": "À vérifier",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/ValDeBagnes.pdf",
+  "balises": [],
+  "ecoles": [
+   [
+    "Flyverbier",
+    "https://www.flyverbier.ch/"
+   ]
+  ],
+  "clubs": [],
+  "photo": "photo-la-croix-de-cur.jpg"
+ },
+ {
+  "name": "Baby déco (Verbier)",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.1204,
+  "lon": 7.2295,
+  "alt": 2137,
+  "orientation": "SE à SO",
+  "secteur": [
+   135,
+   225
+  ],
+  "difficulty": "Facile",
+  "access": "150 m avant le col de la Croix de Cœur",
+  "danger": "Très fréquenté par les écoles.",
+  "period": "À vérifier",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/ValDeBagnes.pdf",
+  "balises": [],
+  "ecoles": [
+   [
+    "Flyverbier",
+    "https://www.flyverbier.ch/"
+   ]
+  ],
+  "clubs": [],
+  "photo": "photo-baby-deco-verbier.jpg"
+ },
+ {
+  "name": "Col de la Marlène",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.1197,
+  "lon": 7.2099,
+  "alt": 2359,
+  "orientation": "S",
+  "secteur": [
+   180,
+   180
+  ],
+  "difficulty": "Facile",
+  "access": "15 min à pied depuis Savoleyres",
+  "danger": "Sous le vent par vent d’ouest. Ligne à haute tension.",
+  "period": "À vérifier",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/ValDeBagnes.pdf",
+  "balises": [],
+  "ecoles": [
+   [
+    "Flyverbier",
+    "https://www.flyverbier.ch/"
+   ]
+  ],
+  "clubs": [],
+  "photo": "photo-col-de-la-marlene.jpg"
+ },
+ {
+  "name": "Les Ruinettes",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.0901,
+  "lon": 7.2516,
+  "alt": 2164,
+  "orientation": "O",
+  "secteur": [
+   270,
+   270
+  ],
+  "difficulty": "Facile",
+  "access": "Télécabine des Ruinettes ou navette",
+  "danger": "Câbles des remontées. Pas de décollage sur la piste de ski ouverte.",
+  "period": "À vérifier",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/ValDeBagnes.pdf",
+  "balises": [],
+  "ecoles": [
+   [
+    "Flyverbier",
+    "https://www.flyverbier.ch/"
+   ]
+  ],
+  "clubs": [],
+  "photo": "photo-les-ruinettes.jpg"
+ },
+ {
+  "name": "Les Attelas",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.1014,
+  "lon": 7.2669,
+  "alt": 2673,
+  "orientation": "O",
+  "secteur": [
+   270,
+   270
+  ],
+  "difficulty": "Difficile",
+  "access": "Télécabine des Attelas",
+  "danger": "Accès alpin. Pas de décollage sur la piste de ski ouverte.",
+  "period": "À vérifier",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/ValDeBagnes.pdf",
+  "balises": [],
+  "ecoles": [
+   [
+    "Flyverbier",
+    "https://www.flyverbier.ch/"
+   ]
+  ],
+  "clubs": [],
+  "photo": "photo-les-attelas.jpg"
+ },
+ {
+  "name": "Mayens de Sarreyer",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.0663,
+  "lon": 7.2583,
+  "alt": 1598,
+  "orientation": "S",
+  "secteur": [
+   180,
+   180
+  ],
+  "difficulty": "Moyen",
+  "access": "À pied ou en voiture",
+  "danger": "Sous le vent du vent de vallée. Respecter les cultures.",
+  "period": "À vérifier",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/ValDeBagnes.pdf",
+  "balises": [],
+  "ecoles": [
+   [
+    "Flyverbier",
+    "https://www.flyverbier.ch/"
+   ]
+  ],
+  "clubs": [],
+  "photo": "photo-mayens-de-sarreyer.jpg"
+ },
+ {
+  "name": "La Breya 1",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.0204,
+  "lon": 7.1021,
+  "alt": 2192,
+  "orientation": "E",
+  "secteur": [
+   90,
+   90
+  ],
+  "difficulty": "Difficile",
+  "access": "Télésiège de La Breya",
+  "danger": "Filets paravalanches. Sous le vent de vallée, soumis au foehn.",
+  "period": "À vérifier",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/ValDeBagnes.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-la-breya-1.jpg"
+ },
+ {
+  "name": "La Breya 2",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.0212,
+  "lon": 7.1027,
+  "alt": 2189,
+  "orientation": "NO",
+  "secteur": [
+   315,
+   315
+  ],
+  "difficulty": "Difficile",
+  "access": "Télésiège de La Breya",
+  "danger": "Filets paravalanches. Sous le vent de vallée, soumis au foehn.",
+  "period": "À vérifier",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/ValDeBagnes.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-la-breya-2.jpg"
+ },
+ {
+  "name": "Ovronnaz, Loutze",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.2132,
+  "lon": 7.1655,
+  "alt": 1755,
+  "orientation": "SE",
+  "secteur": [
+   135,
+   135
+  ],
+  "difficulty": "Facile, thermique",
+  "access": "Voiture, arrêt obligatoire à la buvette",
+  "danger": "Sous le vent par fort vent d’ouest ou de nord.",
+  "period": "À vérifier",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Ovronnaz_Saillon.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-ovronnaz-loutze.jpg"
+ },
+ {
+  "name": "Ovronnaz, Chou",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.1918,
+  "lon": 7.1605,
+  "alt": 1455,
+  "orientation": "SE",
+  "secteur": [
+   135,
+   135
+  ],
+  "difficulty": "Facile",
+  "access": "Voiture",
+  "danger": "Respecter la zone de protection de la faune et de la flore.",
+  "period": "À vérifier",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Ovronnaz_Saillon.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-ovronnaz-chou.jpg"
+ },
+ {
+  "name": "Vercorin, Crêt du Midi",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.2297,
+  "lon": 7.5293,
+  "alt": 2336,
+  "orientation": "N, E ou O",
+  "secteur": [
+   [
+    0,
+    0
+   ],
+   [
+    90,
+    90
+   ],
+   [
+    270,
+    270
+   ]
+  ],
+  "difficulty": "Thermiques puissants l’après-midi en été",
+  "access": "Téléphérique de Chalais puis télécabine",
+  "danger": "Foehn à surveiller. Vérifier la TMA de Sion. Position approximative (gare d’arrivée).",
+  "period": "À vérifier",
+  "source": "https://parapente-club-vercorin.ch/sites-de-vol",
+  "balises": [],
+  "ecoles": [
+   [
+    "Twistair",
+    "https://twistair.ch/ecole-parapente/48-site-de-vol-vercoin"
+   ]
+  ],
+  "clubs": [
+   [
+    "Parapente Club Vercorin",
+    "https://parapente-club-vercorin.ch/sites-de-vol"
+   ]
+  ],
+  "photo": "photo-vercorin-cret-du-midi.jpg"
+ },
+ {
+  "name": "Vercorin village",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.2542,
+  "lon": 7.5335,
+  "alt": 1350,
+  "orientation": "O",
+  "secteur": [
+   270,
+   270
+  ],
+  "difficulty": "Pente raide",
+  "access": "Téléphérique de Chalais",
+  "danger": "Brise de vallée à l’atterrissage de Chalais. Vérifier la TMA de Sion. Position approximative.",
+  "period": "À vérifier",
+  "source": "https://parapente-club-vercorin.ch/sites-de-vol",
+  "balises": [],
+  "ecoles": [
+   [
+    "Twistair",
+    "https://twistair.ch/ecole-parapente/48-site-de-vol-vercoin"
+   ]
+  ],
+  "clubs": [
+   [
+    "Parapente Club Vercorin",
+    "https://parapente-club-vercorin.ch/sites-de-vol"
+   ]
+  ],
+  "photo": "photo-vercorin-village.jpg"
+ },
+ {
+  "name": "Anzère, Pas de Maimbré",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.31208,
+  "lon": 7.38531,
+  "alt": 2362,
+  "orientation": "S, E ou O",
+  "secteur": [
+   [
+    90,
+    90
+   ],
+   [
+    180,
+    180
+   ],
+   [
+    270,
+    270
+   ]
+  ],
+  "difficulty": "Moyen",
+  "access": "Télécabine d’Anzère",
+  "danger": "Turbulences possibles par vent du nord. Câbles, CTR et TMA de Sion. Zone de tranquillité à proximité. Position : arrivée de la télécabine.",
+  "period": "À vérifier",
+  "source": "https://www.parapenteanzere.ch/site-de-vol/",
+  "balises": [],
+  "ecoles": [
+   [
+    "Parapente Anzère",
+    "https://www.parapenteanzere.ch/site-de-vol/"
+   ]
+  ],
+  "clubs": [],
+  "photo": "photo-anzere-pas-de-maimbre.jpg"
+ },
+ {
+  "name": "Nendaz, Tracouet",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.16162,
+  "lon": 7.28393,
+  "alt": 2190,
+  "orientation": "NE",
+  "secteur": [
+   45,
+   45
+  ],
+  "difficulty": "Moyen",
+  "access": "Télécabine de Tracouet",
+  "danger": "Vérifier la CTR de Sion. Source ancienne.",
+  "period": "À vérifier",
+  "source": "https://www.paragliding365.com/index-p-flightarea_details_6456.html",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-nendaz-tracouet.jpg"
+ },
+ {
+  "name": "Dent de Nendaz",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.15519,
+  "lon": 7.29139,
+  "alt": 2430,
+  "orientation": "SE ou SO",
+  "secteur": [
+   [
+    135,
+    135
+   ],
+   [
+    225,
+    225
+   ]
+  ],
+  "difficulty": "Moyen",
+  "access": "Environ 40 min à pied depuis Tracouet",
+  "danger": "Vérifier la CTR de Sion. Source ancienne.",
+  "period": "À vérifier",
+  "source": "https://www.paragliding365.com/index-p-flightarea_details_6456.html",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-dent-de-nendaz.jpg"
+ },
+ {
+  "name": "Mayens de Veysonnaz",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.187261,
+  "lon": 7.346314,
+  "alt": 1615,
+  "orientation": "SO à O",
+  "secteur": [
+   225,
+   270
+  ],
+  "difficulty": "Moyen",
+  "access": "Au-dessus de Veysonnaz",
+  "danger": "Vérifier la CTR de Sion. Source ancienne.",
+  "period": "À vérifier",
+  "source": "https://www.paragliding365.com/index-p-flightarea_details_6454.html",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-mayens-de-veysonnaz.jpg"
+ },
+ {
+  "name": "Crans-Montana, Cry d’Er",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.3312,
+  "lon": 7.482,
+  "alt": 2230,
+  "orientation": "Non renseignée",
+  "secteur": null,
+  "difficulty": "Non renseignée",
+  "access": "Télécabine puis à pied",
+  "danger": "Orientation inconnue. Position approximative. Vérifier la TMA de Sion.",
+  "period": "À vérifier",
+  "source": "https://www.paraglidingmap.com/zones-de-vol/crans-montana",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-crans-montana-cry-der.jpg"
+ },
+ {
+  "name": "Anzère, Les Luys",
+  "alt": 2000,
+  "source": "https://www.parapenteanzere.ch/site-de-vol/",
+  "note": "Orienté Sud."
+ },
+ {
+  "name": "Anzère, Les Masques",
+  "alt": 1740,
+  "source": "https://www.parapenteanzere.ch/site-de-vol/",
+  "note": "Orienté Sud."
+ },
+ {
+  "name": "Crans-Montana, Bella Lui",
+  "alt": 2500,
+  "source": "https://www.paraglidingmap.com/zones-de-vol/crans-montana",
+  "note": ""
+ },
+ {
+  "name": "Fully, Chiboz",
+  "alt": 1050,
+  "source": "https://www.paraglidingmap.com/regions/verbier",
+  "note": "Câbles près du village."
  }
 ]

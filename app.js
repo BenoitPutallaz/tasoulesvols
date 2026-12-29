@@ -63,37 +63,13 @@ function drawFoehn(){
  for(const h of[6,12,18])s.append(sv('text',{x:X(h)-8,y:82},h+' h'));
  $('pressure').replaceChildren(el('b','Diagramme foehn, '+dayName(day)),s,el('span',`À ${hour} h : ${v[hour].toFixed(1)} hPa. Une valeur faible n’exclut ni foehn ni bise.`));
 }
-const WAPI='https://winds.mobi/api/2.3/stations/';
-const direct=b=>'https://winds.mobi/map/'+encodeURIComponent(b.id)+(Number.isFinite(b.lat)?`?latitude=${b.lat}&longitude=${b.lon}&zoom=12`:'');
-const age=m=>Math.round((Date.now()/1000-m._id)/60);
-const mesure=m=>m&&[m['w-avg'],m['w-max'],m['w-dir'],m._id].every(Number.isFinite)?`${dirName(m['w-dir'])} ${Math.round(m['w-avg'])} km/h, raf. ${Math.round(m['w-max'])}`:null;
-const km=(a,b,c,d)=>Math.hypot((c-a)*111,(d-b)*77);
-async function panel(b,box){
- box.replaceChildren(el('p','Lecture de la balise…'));const out=[];
- try{const m=(await get(WAPI+encodeURIComponent(b.id)+'/')).last,txt=mesure(m);if(!txt)throw Error('aucune mesure');
-  out.push(el('b',txt,'big'),el('small',age(m)>30?`⚠️ Mesure ancienne : ${age(m)} min`:`Il y a ${age(m)} min`));
-  try{const h=await get(WAPI+encodeURIComponent(b.id)+'/historic/?duration=3600');const tb=el('table');
-   for(const r of[...h].sort((x,y)=>y._id-x._id).slice(0,8)){const v=mesure(r);if(!v)continue;const tr=el('tr');tr.append(el('td',new Date(r._id*1000).toLocaleTimeString('fr-CH',{hour:'2-digit',minute:'2-digit'})),el('td',v));tb.append(tr)}out.push(el('small','Dernière heure'),tb)}catch{}
- }catch(e){out.push(el('p',`Lecture directe impossible (${e.message}).`))}
- const p=el('p',null,'links');p.append(link('Page de cette balise',direct(b)));out.push(p);box.replaceChildren(...out);
-}
-async function balises(site,box){
- box.replaceChildren(el('p','Recherche des balises proches…'));let list=[];
- try{const d=await get(`${WAPI}?near-lat=${site.lat}&near-lon=${site.lon}&near-distance=12000&limit=4`);
-  list=d.map(x=>({id:x._id,name:x.short||x.name||x._id,alt:x.alt,last:x.last,lat:x.loc?.coordinates[1],lon:x.loc?.coordinates[0],dist:x.loc?km(site.lat,site.lon,x.loc.coordinates[1],x.loc.coordinates[0]):null}))}catch{}
- if(!list.length)list=site.balises;
- if(!list.length){box.replaceChildren(el('p','Aucune balise trouvée près de ce déco.'));return}
- box.replaceChildren(...list.map(b=>{const d=el('details',null,'balise'),s=el('summary'),inner=el('div'),v=mesure(b.last);
-  s.append(el('b',b.name),el('small',[b.alt&&Math.round(b.alt)+' m',b.dist!=null&&b.dist.toFixed(1)+' km',v&&age(b.last)<=30&&v].filter(Boolean).join(' · ')));
-  d.append(s,inner);d.ontoggle=()=>{if(d.open)panel(b,inner)};return d}));
-}
 function detail(site,n){
  const box=el('div'),bar=el('div',null,'sub'),body=el('div');const x=wx?.[n]?.hourly,i=day*24+hour,w=rate(n,day,hour);
  const lines=rows=>{const tb=el('table');for(const[k,v]of rows){if(!v)continue;const tr=el('tr'),td=el('td');td.append(v);tr.append(el('td',k),td);tb.append(tr)}return tb};
  const links=(...a)=>{const p=el('p',null,'links');p.append(...a.map(([k,u])=>link(k,u)));return p};
  const pages={
   'Météo':()=>x?[strip(x,day,[8,10,12,14,16,18,20]),lines([['Nuages',x.cloud_cover[i]+' %'],['Risque de pluie',x.precipitation_probability[i]+' %'],['Vent à 10 m',w.s!=null&&`${dirName(w.dir)} ${Math.round(w.s)} km/h`],['Rafales',w.gu!=null&&Math.round(w.gu)+' km/h']]),...(site.webcam?[links(['📷 Webcams du secteur',site.webcam])]:[])]:[el('p','Prévision indisponible.')],
-  'Vent':()=>{const box=el('div');balises(site,box);return[x?altitude(x,i):el('p','Indisponible.'),el('b','Balises proches'),box]},
+  'Vent':()=>[x?altitude(x,i):el('p','Indisponible.'),links(['Balises de la région sur winds.mobi',`https://winds.mobi/map?latitude=${site.lat}&longitude=${site.lon}&zoom=11`])],
   'Thermiques':()=>[lines([['Couche convective (modèle)',Number.isFinite(x?.boundary_layer_height[i])&&Math.round(x.boundary_layer_height[i])+' m au-dessus du sol'],['Énergie orageuse (CAPE)',Number.isFinite(x?.cape[i])&&Math.round(x.cape[i])+' J/kg']]),el('small','Indication du modèle, ce n’est pas un plafond garanti.'),links(['Meteo-Parapente',`https://meteo-parapente.com/v5/#/${site.lat},${site.lon},12`],['Carte thermique kk7',`https://thermal.kk7.ch/#${site.lat},${site.lon},13z`],['SoaringMeteo','https://soaringmeteo.org/'])],
   'Dangers':()=>[lines([['Sur ce site',site.danger||'Aucune remarque relevée : cela ne veut pas dire sans danger.'],['Pluie',w.rain>0.1&&'Prévue à cette heure'],['Vent en altitude',w.up>30&&`${Math.round(w.up)} km/h vers 2000 m`]]),el('small','Câbles, foehn et espace aérien : à contrôler avant chaque vol.'),links(['DABS','https://www.skybriefing.com/'],['BlueLift','https://bluelift.ch/'])],
   'Infos':()=>{const out=[lines([['Altitude',site.alt&&site.alt+' m'],['Orientation',site.orientation],['Coordonnées',`${site.lat}, ${site.lon}`],['Accès',site.access],['Difficulté',site.difficulty],['Saison',site.period],['Source',site.source&&link('Fiche d’origine',site.source)]]),links(['Y aller',`https://www.google.com/maps/dir/?api=1&destination=${site.lat},${site.lon}`])];if(site.infos)out.push(links(['Descriptif Paragliding Map',site.infos]));const rb=el('button','Signaler une erreur');rb.onclick=()=>report(site);out.push(rb);if(site.mine){const b=el('button','Supprimer ce déco');b.onclick=()=>{saveMine(mine().filter(m=>m.name!==site.name));location.reload()};out.push(b)}return out},
@@ -111,12 +87,12 @@ const tiles=new Map(),pts=new Map();
 let lands=[],showLands=true;
 function drawMap(rows){
  mapRows=rows;const svg=$('map');
- if(!view){const[x,y]=merc(46.27,6.97);view={x,y,w:520}}
+ if(!view){const[lat,lon,w]=VUES[$('region').value],[x,y]=merc(lat,lon);view={x,y,w}}
  const h=view.w*1.25,x0=view.x-view.w/2,y0=view.y-h/2,z=Math.max(8,Math.min(17,Math.round(11+Math.log2((svg.clientWidth||360)*1.4/view.w)))),size=256*2**(11-z),nodes=[];
  for(let i=Math.floor(x0/size);i<=(x0+view.w)/size;i++)for(let j=Math.floor(y0/size);j<=(y0+h)/size;j++){
   const k=`${base}/${z}/${i}/${j}`;if(!tiles.has(k))tiles.set(k,sv('image',{href:`https://wmts.geo.admin.ch/1.0.0/${base}/default/current/3857/${z}/${i}/${j}.jpeg`,x:i*size,y:j*size,width:size*1.004,height:size*1.004}));nodes.push(tiles.get(k))}
  const u=view.w/(svg.clientWidth||360),seen={},groups=[];
- if(showLands)for(const a of lands){const[x,y]=merc(a.lat,a.lon),g=sv('g',{class:'land',transform:`translate(${x} ${y}) scale(${u})`});g.append(sv('rect',{x:-10,y:-10,width:20,height:20,rx:5}),sv('text',{y:4},'A'));g.onclick=()=>{if(moved<8){const c=$('pick'),d=el('div');picked=null;d.append(el('b','Atterrissage : '+a.name),el('small',(a.note+' Certains terrains demandent une autorisation.').trim()+' '),link('Panneau FSVL','https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf'));c.className='box pick n';c.hidden=false;c.replaceChildren(d)}};nodes.push(g)}
+ if(showLands)for(const a of lands){const[x,y]=merc(a.lat,a.lon),g=sv('g',{class:'land',transform:`translate(${x} ${y}) scale(${u})`});g.append(sv('rect',{x:-10,y:-10,width:20,height:20,rx:5}),sv('text',{y:4},'A'));g.onclick=()=>{if(moved<8){const c=$('pick'),d=el('div');picked=null;d.append(el('b','Atterrissage : '+a.name),el('small',(a.note+' Certains terrains demandent une autorisation.').trim()+' '),link('Source',a.source||'https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf'));c.className='box pick n';c.hidden=false;c.replaceChildren(d)}};nodes.push(g)}
  for(const r of rows){let[x,y]=merc(r.s.lat,r.s.lon);const key=r.s.lat+','+r.s.lon,k=seen[key]=(seen[key]||0)+1;x+=(k-1)*30*u;const g=groups.find(g=>Math.hypot(g.x-x,g.y-y)<28*u);if(g)g.list.push(r);else groups.push({x,y,list:[r]})}
  for(const{x,y,list}of groups){if(list.length>1){const c=list.reduce((a,r)=>RANK[r.w.c]<RANK[a]?r.w.c:a,'r'),g=sv('g',{class:'pin '+c,transform:`translate(${x} ${y}) scale(${u})`});g.append(sv('circle',{r:17}),sv('text',{y:5},list.length));g.onclick=()=>{if(moved<8){view.x=x;view.y=y;zoom(.5)}};nodes.push(g);continue}
   const{s,n,w}=list[0];
@@ -147,7 +123,7 @@ function extras(rows){
  $('podium').replaceChildren(el('b','Où voler '+dayName(day)+' ?'),...(best.length?best.slice(0,3).map((r,i)=>{const b=el('button',`${['🥇','🥈','🥉'][i]} ${r.s.name} · ${r.from===r.to?r.from+' h':r.from+' à '+r.to+' h'}${r.t!=null?' · '+Math.round(r.t)+' min':''}`);b.onclick=()=>{hour=r.from;open=r.n;sub='Météo';show('vols');render();$('s'+r.n).scrollIntoView()};return b}):[el('p',wx?'Aucun créneau vert sur ces sites.':'Prévisions indisponibles.')]));
  const chips=[],chip=(text,bad)=>chips.push(el('span',text,bad?'chip bad':'chip'));
  if(press){const v=press.slice(day*24+9,day*24+20);chip(Math.min(...v)<=-4?'⚠️ Foehn possible':'Foehn : pas de signal',Math.min(...v)<=-4);chip(Math.max(...v)>=4?'⚠️ Bise / nord':'Bise : pas de signal',Math.max(...v)>=4)}else chip('Foehn et bise non évalués',true);
- if(wx){const hs=wx.flatMap(x=>[...Array(11).keys()].map(k=>[x.hourly,day*24+9+k])),gust=Math.round(Math.max(...hs.map(([x,i])=>x.wind_gusts_10m[i]||0))),storm=hs.some(([x,i])=>x.weather_code[i]>=95||x.cape[i]>800);chip(`${gust>=lim.rr?'⚠️ ':''}Rafales max ${gust} km/h`,gust>=lim.rr);chip(storm?'⚠️ Risque d’orage':'Orage : pas de signal',storm)}
+ if(wx){const hs=rows.map(r=>wx[r.n]).filter(Boolean).flatMap(x=>[...Array(11).keys()].map(k=>[x.hourly,day*24+9+k])),gust=Math.round(Math.max(...hs.map(([x,i])=>x.wind_gusts_10m[i]||0))),storm=hs.some(([x,i])=>x.weather_code[i]>=95||x.cape[i]>800);chip(`${gust>=lim.rr?'⚠️ ':''}Rafales max ${gust} km/h`,gust>=lim.rr);chip(storm?'⚠️ Risque d’orage':'Orage : pas de signal',storm)}
  $('flags').replaceChildren(...chips);
 }
 function report(site){navigator.clipboard?.writeText(site.name).catch(()=>{});window.open('https://docs.google.com/forms/d/e/1FAIpQLScduIg-ETAESc3Kwr-l3sdwAioIXwE57GRptwopPKmcl2sm1w/viewform','_blank','noopener')}
@@ -160,12 +136,17 @@ function showLimits(){
 $('lSave').onclick=()=>{const l=Object.fromEntries(Object.keys(DEF).map(k=>[k,Number($(k).value)]));if(!valid(l)){$('lMsg').textContent='Valeurs entre 5 et 60, et l’orange doit être plus bas que le rouge.';return}lim=l;store.set('limites',JSON.stringify(l));showLimits();render();$('lMsg').textContent='Limites enregistrées sur ce téléphone.'};
 $('lReset').onclick=()=>{lim={...DEF};store.set('limites',JSON.stringify(lim));showLimits();render();$('lMsg').textContent='Limites d’origine rétablies.'};
 showLimits();
+const VUES={'':[46.23,7.18,1300],'Bas-Valais et Chablais':[46.27,6.97,520],'Valais central':[46.18,7.28,950]},METEO={'Bas-Valais et Chablais':'valais','Valais central':'central'};
+function choisirRegion(){const r=$('region').value,[lat,lon,w]=VUES[r],[x,y]=merc(lat,lon);store.set('region',r);view={x,y,w};picked=null;
+ const m=METEO[r];if(m&&AREAS[m]&&$('area').value!==m){$('area').value=m;loadRegion()}render()}
+{const r=store.get('region');if(r in VUES)$('region').value=r}
+$('region').onchange=choisirRegion;
 function render(){
  showRegion();
  $('hour').value=hour;$('hourOut').textContent=hour+' h';
  $('days').replaceChildren(...[0,1,2].map(d=>{const b=el('button',dayName(d),d===day?'on':'');b.onclick=()=>{day=d;render()};return b}));
  const max=+$('max').value,c=$('canton').value;
- const rows=sites.map((s,n)=>({s,n,w:rate(n,day,hour),t:times?.[n]})).filter(r=>(!c||r.s.canton===c)&&(!max||!times||r.t<=max)).sort((a,b)=>RANK[a.w.c]-RANK[b.w.c]||(a.t??0)-(b.t??0)||a.s.name.localeCompare(b.s.name,'fr'));
+ const rows=sites.map((s,n)=>({s,n,w:rate(n,day,hour),t:times?.[n]})).filter(r=>(!c||r.s.canton===c)&&(!$('region').value||!r.s.region||r.s.region===$('region').value)&&(!max||!times||r.t<=max)).sort((a,b)=>RANK[a.w.c]-RANK[b.w.c]||(a.t??0)-(b.t??0)||a.s.name.localeCompare(b.s.name,'fr'));
  $('list').replaceChildren(...rows.map(({s,n,w,t})=>{
   const card=el('details',null,'site '+w.c),head=el('summary'),txt=el('div');card.id='s'+n;
   txt.append(el('b',s.name),el('span',WORD[w.c],'verdict'),el('small',(w.s!=null?` ${dirName(w.dir)} ${Math.round(w.s)} km/h`:'')+(t!=null?`, ${Math.round(t)} min de route`:'')));
@@ -218,6 +199,6 @@ $('go').onclick=()=>route();
 $('gps').onclick=()=>navigator.geolocation.getCurrentPosition(p=>route([p.coords.longitude,p.coords.latitude]),()=>$('routeMsg').textContent='Position refusée. Saisis une ville.');
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-loaded>18e5){load();if(AREAS[$('area').value])loadRegion()}});
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
-get('regions.json').then(a=>{AREAS=a;$('area').replaceChildren(...Object.entries(a).map(([k,r])=>{const o=el('option',r.nom);o.value=k;return o}));loadRegion()}).catch(()=>$('regional').textContent='Météo générale indisponible.');
+get('regions.json').then(a=>{AREAS=a;$('area').replaceChildren(...Object.entries(a).map(([k,r])=>{const o=el('option',r.nom);o.value=k;return o}));const m=METEO[$('region').value];if(m)$('area').value=m;loadRegion()}).catch(()=>$('regional').textContent='Météo générale indisponible.');
 get('atterros.json').then(a=>{lands=a;if(view)drawMap(mapRows)}).catch(()=>{});
 get('data.json').then(d=>{sites=d.filter(s=>s.lat).concat(mine());$('pending').replaceChildren(...d.filter(s=>!s.lat).map(s=>{const p=el('p',s.name+(s.alt?`, ${s.alt} m `:' ')+(s.note?`. ${s.note} `:''));p.append(link('voir la source',s.source));return p}));render();load()}).catch(()=>$('status').textContent='Fichier data.json illisible.');

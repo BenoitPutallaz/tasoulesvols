@@ -1,12 +1,27 @@
 {
  "valais": {
-  "nom": "Valais et Chablais",
+  "nom": "Bas-Valais et Chablais",
   "points": [
    [
     "Monthey",
     46.254,
     6.954
    ],
+   [
+    "Aigle",
+    46.318,
+    6.965
+   ],
+   [
+    "Saint-Maurice",
+    46.218,
+    7.003
+   ]
+  ]
+ },
+ "central": {
+  "nom": "Valais central",
+  "points": [
    [
     "Martigny",
     46.102,
@@ -16,6 +31,16 @@
     "Sion",
     46.232,
     7.36
+   ],
+   [
+    "Sierre",
+    46.292,
+    7.535
+   ],
+   [
+    "Le Châble",
+    46.08,
+    7.214
    ]
   ]
  },

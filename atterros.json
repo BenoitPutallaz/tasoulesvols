@@ -34,5 +34,61 @@
   "lat": 46.274722,
   "lon": 6.999444,
   "note": ""
+ },
+ {
+  "name": "Champsec",
+  "lat": 46.0593,
+  "lon": 7.2363,
+  "note": "Sous le vent de la ferme.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/ValDeBagnes.pdf"
+ },
+ {
+  "name": "Versegères",
+  "lat": 46.0627,
+  "lon": 7.2324,
+  "note": "Turbulent par vent de vallée.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/ValDeBagnes.pdf"
+ },
+ {
+  "name": "Montagnier",
+  "lat": 46.072,
+  "lon": 7.2264,
+  "note": "Turbulent par vent de vallée.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/ValDeBagnes.pdf"
+ },
+ {
+  "name": "Le Châble",
+  "lat": 46.0797,
+  "lon": 7.2196,
+  "note": "Uniquement du 1.12 au 15.4, interdit en été.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/ValDeBagnes.pdf"
+ },
+ {
+  "name": "Som La Proz",
+  "lat": 46.0209,
+  "lon": 7.1368,
+  "note": "Fort vent de vallée en été.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/ValDeBagnes.pdf"
+ },
+ {
+  "name": "Saillon",
+  "lat": 46.1699,
+  "lon": 7.197,
+  "note": "Vent de vallée. Vols déconseillés par foehn.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Ovronnaz_Saillon.pdf"
+ },
+ {
+  "name": "Haute-Nendaz, Les Écluses",
+  "lat": 46.181208,
+  "lon": 7.288747,
+  "note": "Source ancienne : à vérifier.",
+  "source": "https://www.paragliding365.com/index-p-flightarea_details_6456.html"
+ },
+ {
+  "name": "Basse-Nendaz, Péteré",
+  "lat": 46.187519,
+  "lon": 7.315386,
+  "note": "Source ancienne : à vérifier.",
+  "source": "https://www.paragliding365.com/index-p-flightarea_details_6456.html"
  }
 ]

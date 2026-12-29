@@ -34,3 +34,20 @@
 - Dent de Valerette : `photo-dent-de-valerette.jpg`
 - Pointe de Bellevue : `photo-pointe-de-bellevue.jpg`
 - Col de Jaman : `photo-col-de-jaman.jpg`
+- La Croix de Cœur : `photo-la-croix-de-cur.jpg`
+- Baby déco (Verbier) : `photo-baby-deco-verbier.jpg`
+- Col de la Marlène : `photo-col-de-la-marlene.jpg`
+- Les Ruinettes : `photo-les-ruinettes.jpg`
+- Les Attelas : `photo-les-attelas.jpg`
+- Mayens de Sarreyer : `photo-mayens-de-sarreyer.jpg`
+- La Breya 1 : `photo-la-breya-1.jpg`
+- La Breya 2 : `photo-la-breya-2.jpg`
+- Ovronnaz, Loutze : `photo-ovronnaz-loutze.jpg`
+- Ovronnaz, Chou : `photo-ovronnaz-chou.jpg`
+- Vercorin, Crêt du Midi : `photo-vercorin-cret-du-midi.jpg`
+- Vercorin village : `photo-vercorin-village.jpg`
+- Anzère, Pas de Maimbré : `photo-anzere-pas-de-maimbre.jpg`
+- Nendaz, Tracouet : `photo-nendaz-tracouet.jpg`
+- Dent de Nendaz : `photo-dent-de-nendaz.jpg`
+- Mayens de Veysonnaz : `photo-mayens-de-veysonnaz.jpg`
+- Crans-Montana, Cry d’Er : `photo-crans-montana-cry-der.jpg`
