@@ -4,13 +4,13 @@
   "canton": "Valais",
   "lat": 46.195,
   "lon": 6.869722,
-  "orientation": "O",
+  "orientation": "NE à S (par l’est)",
   "access": "Route de Champoussin",
   "difficulty": "Facile",
   "period": "Annuel",
   "secteur": [
-   270,
-   270
+   79,
+   146
   ],
   "balises": [
    {
@@ -35,9 +35,9 @@
    }
   ],
   "alt": null,
-  "danger": "",
+  "danger": "À confirmer : le panneau FSVL indique Ouest.",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau).",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-val-dilliez-les-crosets-champoussin",
   "ecoles": [
    [
@@ -59,20 +59,24 @@
     "https://dmvl.ch/"
    ]
   ],
-  "photo": "photo-les-petis.jpg"
+  "photo": "photo-les-petis.jpg",
+  "limite": [
+   45,
+   180
+  ]
  },
  {
   "name": "Planachaux, Croix de Culet",
   "canton": "Valais",
   "lat": 46.176389,
   "lon": 6.84,
-  "orientation": "S",
+  "orientation": "S à O",
   "access": "Téléphérique ou route",
   "difficulty": "Facile à moyen",
   "period": "Annuel",
   "secteur": [
-   180,
-   180
+   214,
+   236
   ],
   "balises": [
    {
@@ -99,7 +103,7 @@
   "alt": 1930,
   "danger": "Orientation selon la FSVL (Sud). Paragliding365 indique plutôt Sud-Ouest.",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau).",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-champery",
   "ecoles": [
    [
@@ -121,20 +125,24 @@
     "https://dmvl.ch/"
    ]
   ],
-  "photo": "photo-planachaux-croix-de-culet.jpg"
+  "photo": "photo-planachaux-croix-de-culet.jpg",
+  "limite": [
+   180,
+   270
+  ]
  },
  {
   "name": "Planachaux, Marcheuson",
   "canton": "Valais",
   "lat": 46.176389,
   "lon": 6.84,
-  "orientation": "N",
+  "orientation": "N à NE",
   "access": "Depuis Planachaux",
   "difficulty": "À évaluer",
   "period": "À vérifier",
   "secteur": [
-   0,
-   0
+   22,
+   23
   ],
   "balises": [
    {
@@ -160,7 +168,7 @@
   ],
   "alt": null,
   "danger": "",
-  "verif": "Confirmé par un pilote local.",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-champery",
   "ecoles": [
    [
@@ -182,7 +190,11 @@
     "https://dmvl.ch/"
    ]
   ],
-  "photo": "photo-planachaux-marcheuson.jpg"
+  "photo": "photo-planachaux-marcheuson.jpg",
+  "limite": [
+   0,
+   45
+  ]
  },
  {
   "name": "Aig. d.Champeys",
@@ -251,13 +263,13 @@
   "canton": "Valais",
   "lat": 46.186944,
   "lon": 6.916389,
-  "orientation": "S-SSO",
+  "orientation": "SO à NO",
   "access": "Route de Soi",
   "difficulty": "Facile",
   "period": "Été-automne",
   "secteur": [
-   180,
-   202
+   259,
+   281
   ],
   "balises": [
    {
@@ -277,9 +289,9 @@
    }
   ],
   "alt": 2045,
-  "danger": "",
+  "danger": "Le panneau FSVL indique Sud à Sud-Sud-Ouest.",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Confirmé par un pilote local.",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-val-dilliez-les-crosets-champoussin",
   "ecoles": [
    [
@@ -301,7 +313,11 @@
     "https://dmvl.ch/"
    ]
   ],
-  "photo": "photo-signal-de-soi-sud.jpg"
+  "photo": "photo-signal-de-soi-sud.jpg",
+  "limite": [
+   225,
+   315
+  ]
  },
  {
   "name": "Signal de Soi, Nord",
@@ -357,20 +373,24 @@
     "https://dmvl.ch/"
    ]
   ],
-  "photo": "photo-signal-de-soi-nord.jpg"
+  "photo": "photo-signal-de-soi-nord.jpg",
+  "limite": [
+   337,
+   383
+  ]
  },
  {
   "name": "Chanso",
   "canton": "Valais",
   "lat": 46.249722,
   "lon": 6.903889,
-  "orientation": "E à SO",
+  "orientation": "SE à SO",
   "access": "Route de Chanso",
   "difficulty": "Moyen",
   "period": "Printemps-automne",
   "secteur": [
-   90,
-   225
+   169,
+   191
   ],
   "balises": [
    {
@@ -392,7 +412,7 @@
   "alt": 1700,
   "danger": "",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/DentsDuMidi_A4.pdf",
-  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau).",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "ecoles": [
    [
     "Le Gypaète",
@@ -405,7 +425,11 @@
     "https://dmvl.ch/"
    ]
   ],
-  "photo": "photo-chanso.jpg"
+  "photo": "photo-chanso.jpg",
+  "limite": [
+   135,
+   225
+  ]
  },
  {
   "name": "Des Giettes",
@@ -463,14 +487,14 @@
   "alt": 1600,
   "orientation": "N à NE",
   "secteur": [
-   0,
-   45
+   22,
+   23
   ],
   "access": "Secteur de l’auberge de Chindonne, au-dessus des Giettes",
   "difficulty": "Non renseignée",
   "period": "À vérifier",
   "danger": "Position et altitude approximatives (celles de l’auberge).",
-  "verif": "Orientation confirmée par un pilote local.",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "source": "http://www.refuges.info/point/4047/gite-d-etape/auberge-de-Chindonne/",
   "balises": [
    {
@@ -501,20 +525,24 @@
     "https://volibremonthey.ch/mot-du-president"
    ]
   ],
-  "photo": "photo-chindonne.jpg"
+  "photo": "photo-chindonne.jpg",
+  "limite": [
+   0,
+   45
+  ]
  },
  {
   "name": "Les Verneys",
   "canton": "Vaud",
   "lat": 46.246944,
   "lon": 7.046667,
-  "orientation": "O",
+  "orientation": "SO à O",
   "access": "Route des Verneys",
   "difficulty": "Facile",
   "period": "Annuel",
   "secteur": [
-   270,
-   270
+   247,
+   248
   ],
   "balises": [
    {
@@ -536,7 +564,7 @@
   "alt": 1180,
   "danger": "",
   "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/OllonsVillarsGryon.pdf",
-  "verif": "Relue sur le panneau FSVL Dents du Midi (ancien panneau).",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "ecoles": [
    [
     "Le Gypaète",
@@ -565,7 +593,11 @@
     "https://chablais-vl.ch/sites-de-vol/"
    ]
   ],
-  "photo": "photo-les-verneys.jpg"
+  "photo": "photo-les-verneys.jpg",
+  "limite": [
+   225,
+   270
+  ]
  },
  {
   "name": "Les Curnaux",
@@ -638,13 +670,13 @@
   "canton": "Vaud",
   "lat": 46.323889,
   "lon": 7.064444,
-  "orientation": "S-SE",
+  "orientation": "SE à SO",
   "access": "Télécabine du Roc d’Orsay",
   "difficulty": "Moyen",
   "period": "Ouverture télécabine",
   "secteur": [
-   135,
-   180
+   169,
+   191
   ],
   "balises": [
    {
@@ -671,7 +703,7 @@
   "alt": 2000,
   "danger": "Le club signale des barrières au milieu du décollage : vérifier sur place. Exposé aux vents météo.",
   "source": "https://chablais-vl.ch/deco-myrtilles/",
-  "verif": "Orientation FSVL ; décollage non abandonné selon un pilote local.",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://www.alpesvaudoises.ch/en/Z48",
   "ecoles": [
    [
@@ -693,7 +725,11 @@
     "https://chablais-vl.ch/sites-de-vol/"
    ]
   ],
-  "photo": "photo-grand-chamossaire.jpg"
+  "photo": "photo-grand-chamossaire.jpg",
+  "limite": [
+   135,
+   225
+  ]
  },
  {
   "name": "Col des Bouquetins",
@@ -825,10 +861,10 @@
   "lat": 46.314183,
   "lon": 6.882892,
   "alt": 880,
-  "orientation": "SE",
+  "orientation": "SE à SO",
   "secteur": [
-   135,
-   135
+   169,
+   191
   ],
   "access": "Sous le hameau de Mayen, parcage interdit au hameau",
   "difficulty": "Forte pente, bon dégagement",
@@ -836,7 +872,7 @@
   "danger": "Turbulences par vent d’ouest.",
   "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
   "balises": [],
-  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-torgon",
   "ecoles": [
    [
@@ -845,7 +881,11 @@
    ]
   ],
   "clubs": [],
-  "photo": "photo-torgon-mayen.jpg"
+  "photo": "photo-torgon-mayen.jpg",
+  "limite": [
+   135,
+   225
+  ]
  },
  {
   "name": "Torgon Virage",
@@ -853,10 +893,10 @@
   "lat": 46.319504,
   "lon": 6.879823,
   "alt": 1020,
-  "orientation": "E à SE",
+  "orientation": "SE à SO",
   "secteur": [
-   90,
-   135
+   169,
+   191
   ],
   "access": "Au bord de la route cantonale",
   "difficulty": "Forte pente, couloir court avec arbres",
@@ -864,7 +904,7 @@
   "danger": "Danger par vent de N et NO, ou vent fort. Interdit avec du bétail. Terrain privé de l’école le Cormoran. S’il y a du bétail, utiliser le terrain voisin.",
   "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
   "balises": [],
-  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-torgon",
   "ecoles": [
    [
@@ -874,7 +914,11 @@
   ],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
   "clubs": [],
-  "photo": "photo-torgon-virage.jpg"
+  "photo": "photo-torgon-virage.jpg",
+  "limite": [
+   135,
+   225
+  ]
  },
  {
   "name": "Torgon Frassette",
@@ -882,10 +926,10 @@
   "lat": 46.320645,
   "lon": 6.867828,
   "alt": 1325,
-  "orientation": "E à SE",
+  "orientation": "SE à SO",
   "secteur": [
-   90,
-   135
+   169,
+   191
   ],
   "access": "Uniquement par la navette de l’école le Cormoran",
   "difficulty": "Bonne pente",
@@ -893,7 +937,7 @@
   "danger": "Vent d’est de plus de 20 km/h, vent d’ouest, thermiques forts.",
   "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
   "balises": [],
-  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-torgon",
   "ecoles": [
    [
@@ -902,7 +946,11 @@
    ]
   ],
   "clubs": [],
-  "photo": "photo-torgon-frassette.jpg"
+  "photo": "photo-torgon-frassette.jpg",
+  "limite": [
+   135,
+   225
+  ]
  },
  {
   "name": "Torgon La Jorette",
@@ -910,18 +958,18 @@
   "lat": 46.314213,
   "lon": 6.867871,
   "alt": 1630,
-  "orientation": "NE",
+  "orientation": "SE à SO",
   "secteur": [
-   45,
-   45
+   169,
+   191
   ],
   "access": "À pied ; le télésiège ne fonctionnerait plus",
   "difficulty": "Forte pente, déconseillé aux débutants",
   "period": "Hiver",
-  "danger": "Accès à vérifier avec l’école le Cormoran.",
+  "danger": "Accès à vérifier avec l’école le Cormoran. À confirmer : l’école Le Cormoran indique Nord-Est.",
   "source": "http://www.cormoran.ch/sites_de_vol/sitesvols.html",
   "balises": [],
-  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-torgon",
   "ecoles": [
    [
@@ -930,7 +978,11 @@
    ]
   ],
   "clubs": [],
-  "photo": "photo-torgon-la-jorette.jpg"
+  "photo": "photo-torgon-la-jorette.jpg",
+  "limite": [
+   135,
+   225
+  ]
  },
  {
   "name": "Chalavornaire Nord",
@@ -1005,7 +1057,7 @@
   "verif": "Non établie.",
   "ecoles": [],
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
-  "note": "Décollage sud-ouest non officiel, à utiliser avec précaution (chalet dans l’axe).",
+  "note": "Orientation S à O. Décollage non officiel, chalet dans l’axe.",
   "clubs": []
  },
  {
@@ -1014,10 +1066,10 @@
   "lat": 46.417908,
   "lon": 6.951131,
   "alt": 1394,
-  "orientation": "O à S",
+  "orientation": "S à O",
   "secteur": [
-   180,
-   270
+   214,
+   236
   ],
   "access": "Navettes depuis Rennaz (club, écoles), ou voiture jusqu’à l’auberge puis 10 min à pied",
   "difficulty": "Décollages ouest et sud faciles",
@@ -1031,7 +1083,7 @@
     "alt": 1400
    }
   ],
-  "verif": "Ouest et sud selon Paragliding Map.",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "ecoles": [
    [
     "Fly Riviera",
@@ -1045,7 +1097,11 @@
     "https://www.rnvl.ch/sites-de-vol/decollage-de-sonchaux"
    ]
   ],
-  "photo": "photo-sonchaux-so.jpg"
+  "photo": "photo-sonchaux-so.jpg",
+  "limite": [
+   180,
+   270
+  ]
  },
  {
   "name": "Sonchaux Nord",
@@ -1053,10 +1109,10 @@
   "lat": 46.413892,
   "lon": 6.948306,
   "alt": 1420,
-  "orientation": "NO à N",
+  "orientation": "O à N",
   "secteur": [
-   315,
-   360
+   304,
+   326
   ],
   "access": "Voiture ou à pied",
   "difficulty": "Pilotes confirmés",
@@ -1070,7 +1126,7 @@
     "alt": 1400
    }
   ],
-  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "ecoles": [
    [
     "Fly Riviera",
@@ -1084,7 +1140,11 @@
     "https://www.rnvl.ch/sites-de-vol/decollage-de-sonchaux"
    ]
   ],
-  "photo": "photo-sonchaux-nord.jpg"
+  "photo": "photo-sonchaux-nord.jpg",
+  "limite": [
+   270,
+   360
+  ]
  },
  {
   "name": "Rochers de Naye",
@@ -1166,10 +1226,10 @@
   "lat": 46.191044,
   "lon": 6.816244,
   "alt": 2270,
-  "orientation": "S à presque NO",
+  "orientation": "SO à NO",
   "secteur": [
-   180,
-   293
+   259,
+   281
   ],
   "access": "Remontées depuis Les Crosets",
   "difficulty": "Difficile",
@@ -1183,7 +1243,7 @@
     "alt": 2276
    }
   ],
-  "verif": "Confirmé par un pilote local.",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-val-dilliez-les-crosets-champoussin",
   "ecoles": [
    [
@@ -1205,7 +1265,11 @@
     "https://dmvl.ch/"
    ]
   ],
-  "photo": "photo-pointe-des-mossettes.jpg"
+  "photo": "photo-pointe-des-mossettes.jpg",
+  "limite": [
+   225,
+   315
+  ]
  },
  {
   "name": "Croix de l’Aiguille",
@@ -1215,8 +1279,8 @@
   "alt": 1860,
   "orientation": "NE à S (par l’est)",
   "secteur": [
-   45,
-   180
+   79,
+   146
   ],
   "access": "Depuis Les Crosets, environ 30 min à pied",
   "difficulty": "Difficile",
@@ -1224,7 +1288,7 @@
   "danger": "",
   "source": "https://www.paragliding365.com/index-p-flightarea_print_6514.html",
   "balises": [],
-  "verif": "Confirmé par un pilote local.",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "webcam": "https://en.portesdusoleil.com/webcams/webcam-val-dilliez-les-crosets-champoussin",
   "ecoles": [
    [
@@ -1246,7 +1310,11 @@
     "https://dmvl.ch/"
    ]
   ],
-  "photo": "photo-croix-de-laiguille.jpg"
+  "photo": "photo-croix-de-laiguille.jpg",
+  "limite": [
+   45,
+   180
+  ]
  },
  {
   "name": "Les Myrtilles",
@@ -1254,10 +1322,10 @@
   "lat": 46.323727,
   "lon": 7.064007,
   "alt": 1910,
-  "orientation": "S",
+  "orientation": "SE à O",
   "secteur": [
-   180,
-   180
+   169,
+   236
   ],
   "access": "Télécabine du Roc d’Orsay puis 3 à 5 min à pied",
   "difficulty": "En cours d’aménagement",
@@ -1265,7 +1333,7 @@
   "danger": "Site de montagne : évaluer la météo du jour. Position approximative (carte du club).",
   "source": "https://chablais-vl.ch/deco-myrtilles/",
   "balises": [],
-  "verif": "Une seule source (voir Infos), à confirmer sur place.",
+  "verif": "Secteur, limite comprise, donné par un pilote local.",
   "cross": "Défi local du club : le « tour du bocal » (Meillerets, Culan, Miroir d’Argentine), prolongeable vers Bex puis Ollon. Distance non vérifiée.",
   "webcam": "https://www.alpesvaudoises.ch/en/Z48",
   "ecoles": [
@@ -1288,7 +1356,11 @@
     "https://chablais-vl.ch/sites-de-vol/"
    ]
   ],
-  "photo": "photo-les-myrtilles.jpg"
+  "photo": "photo-les-myrtilles.jpg",
+  "limite": [
+   135,
+   270
+  ]
  },
  {
   "name": "La Croix de Javerne",
@@ -1398,20 +1470,116 @@
   "lat": 46.3573,
   "lon": 6.8218,
   "alt": 2165,
-  "orientation": "E à O par le sud",
+  "orientation": "Toutes",
   "secteur": [
-   90,
-   270
+   0,
+   359
   ],
   "access": "Depuis Le Flon (Vouvry) à pied, environ 2 h 30 à 3 h",
   "difficulty": "Non renseignée",
   "period": "À vérifier",
   "danger": "Raide pente herbeuse. Décollage de rando-vol.",
-  "verif": "Orientation validée par un pilote local.",
+  "verif": "Donné par un pilote local.",
   "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
   "balises": [],
   "ecoles": [],
   "clubs": [],
-  "photo": "photo-grammont.jpg"
+  "photo": "photo-grammont.jpg",
+  "limite": [
+   0,
+   359
+  ]
+ },
+ {
+  "name": "Dent de Valerette",
+  "canton": "Valais",
+  "lat": 46.2072,
+  "lon": 6.9522,
+  "alt": 2058,
+  "access": "À pied",
+  "difficulty": "Non renseignée",
+  "period": "À vérifier",
+  "danger": "Position approximative : celle du sommet.",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-dent-de-valerette.jpg",
+  "orientation": "NO à N",
+  "secteur": [
+   337,
+   338
+  ],
+  "limite": [
+   315,
+   360
+  ],
+  "verif": "Secteur, limite comprise, donné par un pilote local."
+ },
+ {
+  "name": "Pointe de Bellevue",
+  "canton": "Valais",
+  "lat": 46.2575,
+  "lon": 6.8875,
+  "alt": 2042,
+  "access": "À pied depuis les Portes de Culet, au-dessus de Morgins",
+  "difficulty": "Non renseignée",
+  "period": "À vérifier",
+  "danger": "Position approximative : celle du sommet.",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-pointe-de-bellevue.jpg",
+  "orientation": "SE à SO",
+  "secteur": [
+   169,
+   191
+  ],
+  "limite": [
+   135,
+   225
+  ],
+  "verif": "Secteur, limite comprise, donné par un pilote local."
+ },
+ {
+  "name": "Col de Jaman",
+  "canton": "Vaud",
+  "lat": 46.441889,
+  "lon": 6.976708,
+  "alt": 1758,
+  "access": "Train à crémaillère jusqu’à Jaman, puis quelques minutes à pied",
+  "difficulty": "Non renseignée",
+  "period": "À vérifier",
+  "danger": "Câbles. Vent à composante sud : turbulences sous le vent du Merdasson. Meilleures conditions l’après-midi.",
+  "balises": [
+   {
+    "name": "Col de Jaman",
+    "id": "holfuy-474",
+    "alt": 1758
+   }
+  ],
+  "ecoles": [
+   [
+    "Fly Riviera",
+    "https://flyriviera.ch/vols-tarifs/"
+   ]
+  ],
+  "clubs": [
+   [
+    "Riviera Vol Libre",
+    "http://www.clubrvl.com/"
+   ]
+  ],
+  "photo": "photo-col-de-jaman.jpg",
+  "orientation": "S à NO",
+  "secteur": [
+   214,
+   281
+  ],
+  "infos": "https://www.paraglidingmap.com/zones-de-vol/villeneuve",
+  "limite": [
+   180,
+   315
+  ],
+  "verif": "Secteur, limite comprise, donné par un pilote local."
  }
 ]

@@ -4,7 +4,7 @@ const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.te
 const sv=(tag,a={},text)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const k in a)e.setAttribute(k,a[k]);if(text)e.textContent=text;return e};
 const store={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}}};
 const COMPASS=['N','NE','E','SE','S','SO','O','NO'],dirName=d=>COMPASS[Math.round(d/45)%8];
-const WORD={g:'Idéal',l:'Faisable, orientation limite',y:'Limite de vent',r:'Ne pas voler',n:'Non évalué'},RANK={g:0,l:1,y:2,n:3,r:4};
+const WORD={g:'Idéal',l:'Faisable, orientation limite',y:'Limite de vent',r:'Décollage déconseillé',n:'Non évalué'},RANK={g:0,l:1,y:2,n:3,r:4};
 let sites=[],wx=null,day=0,hour=Math.min(20,Math.max(8,new Date().getHours())),times=null,open=null,loaded=0;
 const get=async url=>{const r=await fetch(url,{signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
 const meteo=(lat,lon,vars)=>get(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&hourly=${vars}&timezone=Europe%2FZurich&forecast_days=3`);
@@ -26,7 +26,7 @@ function rate(n,d,h){
 }
 function rose(site,w){
  const s=sv('svg',{viewBox:'0 0 100 100',class:'rose'}),p=(deg,r)=>`${50+r*Math.sin(deg*Math.PI/180)} ${50-r*Math.cos(deg*Math.PI/180)}`;
- s.append(sv('circle',{cx:50,cy:50,r:40}),...[[45,'o'],[11,'v']].flatMap(([m,cls])=>secteurs(m===45&&site.limite?site.limite:site.secteur).map(([x,y])=>{const k=m===45&&site.limite?0:m,a=x-k,b=y+k;return sv('path',{class:cls,d:`M50 50L${p(a,40)}A40 40 0 ${b-a>180?1:0} 1 ${p(b,40)}Z`})})),sv('text',{x:46,y:9},'N'));
+ s.append(sv('circle',{cx:50,cy:50,r:40}),...[[45,'o'],[11,'v']].flatMap(([m,cls])=>secteurs(m===45&&site.limite?site.limite:site.secteur).map(([x,y])=>{const k=m===45&&site.limite?0:m,a=x-k,b=Math.min(y+k,a+359.9+(y<x?-360:0));return sv('path',{class:cls,d:`M50 50L${p(a,40)}A40 40 0 ${b-a>180?1:0} 1 ${p(b,40)}Z`})})),sv('text',{x:46,y:9},'N'));
  if(w.dir!=null){const g=sv('g',{transform:`rotate(${w.dir} 50 50)`});g.append(sv('line',{x1:50,y1:12,x2:50,y2:42}),sv('polygon',{points:'50,52 43,38 57,38'}));s.append(g)}
  return s;
 }
@@ -138,7 +138,7 @@ let favOpen=true;
 function favoris(){try{const a=JSON.parse(store.get('favoris')||'[]');return Array.isArray(a)?a:[]}catch{return[]}}
 function showLimits(){
  for(const k in DEF)$(k).value=lim[k];
- $('leg-y').textContent=`Vent dès ${lim.vy} ou rafales dès ${lim.ry}`;$('leg-r').textContent=`Ne pas voler : vent dès ${lim.vr}, rafales dès ${lim.rr}`;
+ $('leg-y').textContent=`Vent dès ${lim.vy} ou rafales dès ${lim.ry}`;$('leg-r').textContent=`Décollage déconseillé : vent dès ${lim.vr}, rafales dès ${lim.rr}`;
 }
 $('lSave').onclick=()=>{const l=Object.fromEntries(Object.keys(DEF).map(k=>[k,Number($(k).value)]));if(!valid(l)){$('lMsg').textContent='Valeurs entre 5 et 60, et l’orange doit être plus bas que le rouge.';return}lim=l;store.set('limites',JSON.stringify(l));showLimits();render();$('lMsg').textContent='Limites enregistrées sur ce téléphone.'};
 $('lReset').onclick=()=>{lim={...DEF};store.set('limites',JSON.stringify(lim));showLimits();render();$('lMsg').textContent='Limites d’origine rétablies.'};

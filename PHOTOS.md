@@ -1,7 +1,5 @@
 # Noms exacts des photos
 
-JPG, en minuscules, moins de 500 Ko, à la racine du dépôt. Uniquement vos photos ou celles dont vous avez l’accord.
-
 - Les Pétis : `photo-les-petis.jpg`
 - Planachaux, Croix de Culet : `photo-planachaux-croix-de-culet.jpg`
 - Planachaux, Marcheuson : `photo-planachaux-marcheuson.jpg`
@@ -33,3 +31,6 @@ JPG, en minuscules, moins de 500 Ko, à la racine du dépôt. Uniquement vos pho
 - Pré-Fleuri : `photo-pre-fleuri.jpg`
 - Le Folly : `photo-le-folly.jpg`
 - Grammont : `photo-grammont.jpg`
+- Dent de Valerette : `photo-dent-de-valerette.jpg`
+- Pointe de Bellevue : `photo-pointe-de-bellevue.jpg`
+- Col de Jaman : `photo-col-de-jaman.jpg`
