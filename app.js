@@ -63,6 +63,12 @@ function drawFoehn(){
  for(const h of[6,12,18])s.append(sv('text',{x:X(h)-8,y:82},h+' h'));
  $('pressure').replaceChildren(el('b','Diagramme foehn, '+dayName(day)),s,el('span',`À ${hour} h : ${v[hour].toFixed(1)} hPa. Une valeur faible n’exclut ni foehn ni bise.`));
 }
+function itineraire(site){
+ const url=o=>`https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=${site.lat},${site.lon}&origin=${encodeURIComponent(o)}`;
+ const p=el('p',null,'row'),me=el('button','Y aller depuis ma position'),from=$('from').value.trim();
+ me.onclick=()=>{me.textContent='Localisation…';navigator.geolocation.getCurrentPosition(g=>{me.textContent='Y aller depuis ma position';location.href=url(`${g.coords.latitude},${g.coords.longitude}`)},()=>me.textContent='Position refusée par le téléphone',{enableHighAccuracy:true,timeout:10000,maximumAge:0})};
+ p.append(me);if(from)p.append(link(`Depuis ${from}`,url(from+', Suisse')));return p;
+}
 function detail(site,n){
  const box=el('div'),bar=el('div',null,'sub'),body=el('div');const x=wx?.[n]?.hourly,i=day*24+hour,w=rate(n,day,hour);
  const lines=rows=>{const tb=el('table');for(const[k,v]of rows){if(!v)continue;const tr=el('tr'),td=el('td');td.append(v);tr.append(el('td',k),td);tb.append(tr)}return tb};
@@ -72,7 +78,7 @@ function detail(site,n){
   'Vent':()=>[x?altitude(x,i):el('p','Indisponible.'),links(['Balises de la région sur winds.mobi',`https://winds.mobi/map?latitude=${site.lat}&longitude=${site.lon}&zoom=11`])],
   'Thermiques':()=>[lines([['Couche convective (modèle)',Number.isFinite(x?.boundary_layer_height[i])&&Math.round(x.boundary_layer_height[i])+' m au-dessus du sol'],['Énergie orageuse (CAPE)',Number.isFinite(x?.cape[i])&&Math.round(x.cape[i])+' J/kg']]),el('small','Indication du modèle, ce n’est pas un plafond garanti.'),links(['Meteo-Parapente',`https://meteo-parapente.com/v5/#/${site.lat},${site.lon},12`],['Carte thermique kk7',`https://thermal.kk7.ch/#${site.lat},${site.lon},13z`],['SoaringMeteo','https://soaringmeteo.org/'])],
   'Dangers':()=>[lines([['Sur ce site',site.danger||'Aucune remarque relevée : cela ne veut pas dire sans danger.'],['Pluie',w.rain>0.1&&'Prévue à cette heure'],['Vent en altitude',w.up>30&&`${Math.round(w.up)} km/h vers 2000 m`]]),el('small','Câbles, foehn et espace aérien : à contrôler avant chaque vol.'),links(['DABS','https://www.skybriefing.com/'],['BlueLift','https://bluelift.ch/'])],
-  'Infos':()=>{const out=[lines([['Altitude',site.alt&&site.alt+' m'],['Orientation',site.orientation],['Coordonnées',`${site.lat}, ${site.lon}`],['Accès',site.access],['Difficulté',site.difficulty],['Saison',site.period],['Source',site.source&&link('Fiche d’origine',site.source)]]),links(['Y aller',`https://www.google.com/maps/dir/?api=1&destination=${site.lat},${site.lon}`])];if(site.infos)out.push(links(['Descriptif Paragliding Map',site.infos]));const rb=el('button','Signaler une erreur');rb.onclick=()=>report(site);out.push(rb);if(site.mine){const b=el('button','Supprimer ce déco');b.onclick=()=>{saveMine(mine().filter(m=>m.name!==site.name));location.reload()};out.push(b)}return out},
+  'Infos':()=>{const out=[lines([['Altitude',site.alt&&site.alt+' m'],['Orientation',site.orientation],['Coordonnées',`${site.lat}, ${site.lon}`],['Accès',site.access],['Difficulté',site.difficulty],['Saison',site.period],['Source',site.source&&link('Fiche d’origine',site.source)]]),itineraire(site)];if(site.infos)out.push(links(['Descriptif Paragliding Map',site.infos]));const rb=el('button','Signaler une erreur');rb.onclick=()=>report(site);out.push(rb);if(site.mine){const b=el('button','Supprimer ce déco');b.onclick=()=>{saveMine(mine().filter(m=>m.name!==site.name));location.reload()};out.push(b)}return out},
   'Clubs':()=>[el('b','Club du secteur'),site.clubs?.length?links(...site.clubs):el('p','Pas de club identifié pour ce décollage.'),el('b','Écoles'),site.ecoles?.length?links(...site.ecoles):el('p','Aucune école identifiée.')],
   'Cross':()=>[el('p',site.cross||'Pas encore de parcours établi à partir de vols réels pour ce décollage.'),links(['Vols XContest autour de ce déco',`https://www.xcontest.org/world/en/flights-search/?list%5Bsort%5D=pts&filter%5Bpoint%5D=${site.lon}+${site.lat}&filter%5Bradius%5D=500`])]
  };
@@ -136,7 +142,7 @@ function showLimits(){
 $('lSave').onclick=()=>{const l=Object.fromEntries(Object.keys(DEF).map(k=>[k,Number($(k).value)]));if(!valid(l)){$('lMsg').textContent='Valeurs entre 5 et 60, et l’orange doit être plus bas que le rouge.';return}lim=l;store.set('limites',JSON.stringify(l));showLimits();render();$('lMsg').textContent='Limites enregistrées sur ce téléphone.'};
 $('lReset').onclick=()=>{lim={...DEF};store.set('limites',JSON.stringify(lim));showLimits();render();$('lMsg').textContent='Limites d’origine rétablies.'};
 showLimits();
-const VUES={'':[46.23,7.18,1300],'Bas-Valais et Chablais':[46.27,6.97,520],'Valais central':[46.18,7.28,950]},METEO={'Bas-Valais et Chablais':'valais','Valais central':'central'};
+const VUES={'':[46.24,7.5,2300],'Bas-Valais et Chablais':[46.27,6.97,520],'Valais central':[46.18,7.28,950],'Haut-Valais':[46.22,7.9,1200]},METEO={'Bas-Valais et Chablais':'valais','Valais central':'central','Haut-Valais':'haut'};
 function choisirRegion(){const r=$('region').value,[lat,lon,w]=VUES[r],[x,y]=merc(lat,lon);store.set('region',r);view={x,y,w};picked=null;
  const m=METEO[r];if(m&&AREAS[m]&&$('area').value!==m){$('area').value=m;loadRegion()}render()}
 {const r=store.get('region');if(r in VUES)$('region').value=r}
@@ -175,9 +181,10 @@ async function route(origin){
  $('routeMsg').textContent='Calcul des trajets…';
  try{
   if(!origin){const p=await get('https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=ch&q='+encodeURIComponent($('from').value.trim()));if(!p.length)throw Error();origin=[+p[0].lon,+p[0].lat]}
-  const pts=[origin,...sites.map(s=>[s.lon,s.lat])].join(';');
-  const d=await get(`https://router.project-osrm.org/table/v1/driving/${pts}?sources=0&annotations=duration`);
-  times=d.durations[0].slice(1).map(v=>v==null?null:v/60);$('routeMsg').textContent='Durées estimées, sans trafic.';
+  const all=[];
+  for(let k=0;k<sites.length;k+=90){const lot=sites.slice(k,k+90),pts=[origin,...lot.map(s=>[s.lon,s.lat])].join(';');
+   const d=await get(`https://router.project-osrm.org/table/v1/driving/${pts}?sources=0&annotations=duration`);all.push(...d.durations[0].slice(1))}
+  times=all.map(v=>v==null?null:v/60);$('routeMsg').textContent='Durées estimées, sans trafic.';
  }catch{times=null;$('routeMsg').textContent='Trajets non calculés. Vérifie la ville ou réessaie.'}
  render();
 }
@@ -195,6 +202,8 @@ function saveMine(a){store.set('mine',JSON.stringify(a))}
 $('mAdd').onclick=()=>{const num=id=>parseFloat($(id).value.replace(',','.')),name=$('mName').value.trim(),lat=num('mLat'),lon=num('mLon'),d=+$('mDir').value;
  if(!name||!(lat>45&&lat<48)||!(lon>5&&lon<11)){$('mMsg').textContent='Vérifie le nom et les coordonnées.';return}
  saveMine([...mine(),{name,lat,lon,alt:num('mAlt')||null,orientation:COMPASS[d/45],secteur:[d,d],canton:'Mes sites',access:'Non renseigné',difficulty:'Non renseignée',period:'',danger:'Déco ajouté par toi, non vérifié.',balises:[],mine:true}]);location.reload()};
+{const f=store.get('from');if(f)$('from').value=f}
+$('from').onchange=()=>{store.set('from',$('from').value.trim());render()};
 $('go').onclick=()=>route();
 $('gps').onclick=()=>navigator.geolocation.getCurrentPosition(p=>route([p.coords.longitude,p.coords.latitude]),()=>$('routeMsg').textContent='Position refusée. Saisis une ville.');
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-loaded>18e5){load();if(AREAS[$('area').value])loadRegion()}});

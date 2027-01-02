@@ -90,5 +90,89 @@
   "lon": 7.315386,
   "note": "Source ancienne : à vérifier.",
   "source": "https://www.paragliding365.com/index-p-flightarea_details_6456.html"
+ },
+ {
+  "name": "Fiesch",
+  "lat": 46.4093,
+  "lon": 8.1374,
+  "note": "Vérifier les règles sur le panneau.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Goms.pdf"
+ },
+ {
+  "name": "Gluringen",
+  "lat": 46.4609,
+  "lon": 8.2279,
+  "note": "Vérifier les règles sur le panneau.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Goms.pdf"
+ },
+ {
+  "name": "Geschinen",
+  "lat": 46.5,
+  "lon": 8.2935,
+  "note": "Vérifier les règles sur le panneau.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Goms.pdf"
+ },
+ {
+  "name": "Leukerbad",
+  "lat": 46.3821,
+  "lon": 7.633,
+  "note": "Vérifier les règles sur le panneau.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Leukerbad.pdf"
+ },
+ {
+  "name": "Susten",
+  "lat": 46.3072,
+  "lon": 7.6555,
+  "note": "Vérifier les règles sur le panneau.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Leukerbad.pdf"
+ },
+ {
+  "name": "Gampel",
+  "lat": 46.3114,
+  "lon": 7.737,
+  "note": "Vérifier les règles sur le panneau.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Leukerbad.pdf"
+ },
+ {
+  "name": "Bitsch",
+  "lat": 46.3341,
+  "lon": 8.0166,
+  "note": "Vérifier les règles sur le panneau.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Brig.pdf"
+ },
+ {
+  "name": "Baltschieder",
+  "lat": 46.3066,
+  "lon": 7.8583,
+  "note": "Vérifier les règles sur le panneau.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Brig.pdf"
+ },
+ {
+  "name": "La Fauchère",
+  "lat": 46.1062,
+  "lon": 7.5014,
+  "note": "Vérifier les règles sur le panneau.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Evolene.pdf"
+ },
+ {
+  "name": "Les Haudères",
+  "lat": 46.0863,
+  "lon": 7.5081,
+  "note": "Vérifier les règles sur le panneau.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Evolene.pdf"
+ },
+ {
+  "name": "Lannaz",
+  "lat": 46.1201,
+  "lon": 7.4766,
+  "note": "Vérifier les règles sur le panneau.",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Evolene.pdf"
+ },
+ {
+  "name": "Zermatt",
+  "lat": 46.025961,
+  "lon": 7.748694,
+  "note": "Vérifier les règles de l’héliport.",
+  "source": "https://service.dhv.de/db2/details.php?qi=glp_details&item=1705"
  }
 ]

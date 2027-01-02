@@ -2219,16 +2219,19 @@
   "name": "Crans-Montana, Cry d’Er",
   "region": "Valais central",
   "canton": "Valais",
-  "lat": 46.3312,
-  "lon": 7.482,
+  "lat": 46.333972,
+  "lon": 7.478289,
   "alt": 2230,
-  "orientation": "Non renseignée",
-  "secteur": null,
+  "orientation": "S",
+  "secteur": [
+   180,
+   180
+  ],
   "difficulty": "Non renseignée",
   "access": "Télécabine puis à pied",
-  "danger": "Orientation inconnue. Position approximative. Vérifier la TMA de Sion.",
+  "danger": "Vérifier la TMA de Sion. Données non vérifiées : contrôler sur place.",
   "period": "À vérifier",
-  "source": "https://www.paraglidingmap.com/zones-de-vol/crans-montana",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
   "balises": [],
   "ecoles": [],
   "clubs": [],
@@ -2247,15 +2250,1263 @@
   "note": "Orienté Sud."
  },
  {
-  "name": "Crans-Montana, Bella Lui",
-  "alt": 2500,
-  "source": "https://www.paraglidingmap.com/zones-de-vol/crans-montana",
-  "note": ""
- },
- {
   "name": "Fully, Chiboz",
   "alt": 1050,
   "source": "https://www.paraglidingmap.com/regions/verbier",
   "note": "Câbles près du village."
+ },
+ {
+  "name": "Bellwald, Heimatt haut",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.4162,
+  "lon": 8.1069,
+  "alt": 2241,
+  "orientation": "E à SO",
+  "secteur": [
+   90,
+   225
+  ],
+  "difficulty": "Moyen",
+  "access": "Remontées de Bellwald",
+  "danger": "Foehn du sud ou du nord : fortes turbulences à toutes les altitudes. Décoller dans la zone clôturée.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Goms.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-bellwald-heimatt-haut.jpg"
+ },
+ {
+  "name": "Bellwald, Heimatt bas",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.4143,
+  "lon": 8.1078,
+  "alt": 2150,
+  "orientation": "E à SO",
+  "secteur": [
+   90,
+   225
+  ],
+  "difficulty": "Facile",
+  "access": "Remontées de Bellwald",
+  "danger": "Foehn du sud ou du nord : fortes turbulences à toutes les altitudes.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Goms.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-bellwald-heimatt-bas.jpg"
+ },
+ {
+  "name": "Bellwald, Galvera",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.405,
+  "lon": 8.0961,
+  "alt": 2173,
+  "orientation": "E à SO",
+  "secteur": [
+   90,
+   225
+  ],
+  "difficulty": "Facile",
+  "access": "Remontées de Bellwald",
+  "danger": "Foehn du sud ou du nord : fortes turbulences à toutes les altitudes.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Goms.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-bellwald-galvera.jpg"
+ },
+ {
+  "name": "Bellwald, Steibenkreuz",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.4491,
+  "lon": 8.1627,
+  "alt": 2442,
+  "orientation": "S à O",
+  "secteur": [
+   180,
+   270
+  ],
+  "difficulty": "Moyen",
+  "access": "Remontées de Bellwald",
+  "danger": "Foehn du sud ou du nord : fortes turbulences à toutes les altitudes.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Goms.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-bellwald-steibenkreuz.jpg"
+ },
+ {
+  "name": "Leukerbad, Rinderhütte",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.3706,
+  "lon": 7.6498,
+  "alt": 2332,
+  "orientation": "SO à NO",
+  "secteur": [
+   225,
+   315
+  ],
+  "difficulty": "Facile",
+  "access": "Remontées du Torrent",
+  "danger": "Foehn du sud ou du nord : fortes turbulences à toutes les altitudes.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Leukerbad.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-leukerbad-rinderhutte.jpg"
+ },
+ {
+  "name": "Jeizinen Ouest",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.3258,
+  "lon": 7.7226,
+  "alt": 1494,
+  "orientation": "S",
+  "secteur": [
+   180,
+   180
+  ],
+  "difficulty": "Moyen",
+  "access": "Téléphérique de Gampel",
+  "danger": "Foehn du sud ou du nord : fortes turbulences à toutes les altitudes.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Leukerbad.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-jeizinen-ouest.jpg"
+ },
+ {
+  "name": "Jeizinen Milieu",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.3262,
+  "lon": 7.726,
+  "alt": 1476,
+  "orientation": "S à SO",
+  "secteur": [
+   180,
+   225
+  ],
+  "difficulty": "Moyen",
+  "access": "Téléphérique de Gampel",
+  "danger": "Foehn du sud ou du nord : fortes turbulences à toutes les altitudes.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Leukerbad.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-jeizinen-milieu.jpg"
+ },
+ {
+  "name": "Jeizinen Est",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.329,
+  "lon": 7.7296,
+  "alt": 1566,
+  "orientation": "SO à NO",
+  "secteur": [
+   225,
+   315
+  ],
+  "difficulty": "Facile",
+  "access": "Téléphérique de Gampel",
+  "danger": "Foehn du sud ou du nord : fortes turbulences à toutes les altitudes. Restrictions avant la fenaison.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Leukerbad.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-jeizinen-est.jpg"
+ },
+ {
+  "name": "Riederalp Mitte",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.3773,
+  "lon": 8.0304,
+  "alt": 1907,
+  "orientation": "E à SO",
+  "secteur": [
+   90,
+   225
+  ],
+  "difficulty": "Facile",
+  "access": "Remontées de Riederalp",
+  "danger": "Foehn du sud ou du nord : fortes turbulences à toutes les altitudes.  Vent de vallée fort et turbulent l’après-midi en été.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Brig.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-riederalp-mitte.jpg"
+ },
+ {
+  "name": "Belalp",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.3718,
+  "lon": 7.975,
+  "alt": 2088,
+  "orientation": "E à SE",
+  "secteur": [
+   90,
+   135
+  ],
+  "difficulty": "Difficile",
+  "access": "Remontées de Belalp",
+  "danger": "Foehn du sud ou du nord : fortes turbulences à toutes les altitudes.  Vent de vallée fort et turbulent l’après-midi en été.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Brig.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-belalp.jpg"
+ },
+ {
+  "name": "Belalp, Hohbiel",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.3967,
+  "lon": 7.9769,
+  "alt": 2658,
+  "orientation": "SE à SO",
+  "secteur": [
+   135,
+   225
+  ],
+  "difficulty": "Facile",
+  "access": "Remontées de Belalp, en hiver",
+  "danger": "Foehn du sud ou du nord : fortes turbulences à toutes les altitudes.  Vent de vallée fort et turbulent l’après-midi en été.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Brig.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-belalp-hohbiel.jpg"
+ },
+ {
+  "name": "Belalp, Hohstock",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.4047,
+  "lon": 7.9641,
+  "alt": 3080,
+  "orientation": "NE à S",
+  "secteur": [
+   45,
+   180
+  ],
+  "difficulty": "Moyen",
+  "access": "Remontées de Belalp, en hiver",
+  "danger": "Foehn du sud ou du nord : fortes turbulences à toutes les altitudes.  Vent de vallée fort et turbulent l’après-midi en été.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Brig.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-belalp-hohstock.jpg"
+ },
+ {
+  "name": "Rosswald Sud",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.3024,
+  "lon": 8.0374,
+  "alt": 1792,
+  "orientation": "SE à S",
+  "secteur": [
+   135,
+   180
+  ],
+  "difficulty": "Moyen",
+  "access": "Remontées de Rosswald",
+  "danger": "Foehn du sud ou du nord : fortes turbulences à toutes les altitudes.  Vent de vallée fort et turbulent l’après-midi en été.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Brig.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-rosswald-sud.jpg"
+ },
+ {
+  "name": "Rosswald NO",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.3029,
+  "lon": 8.0358,
+  "alt": 1750,
+  "orientation": "NO",
+  "secteur": [
+   315,
+   315
+  ],
+  "difficulty": "Moyen",
+  "access": "Remontées de Rosswald",
+  "danger": "Foehn du sud ou du nord : fortes turbulences à toutes les altitudes.  Vent de vallée fort et turbulent l’après-midi en été.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Brig.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-rosswald-no.jpg"
+ },
+ {
+  "name": "Evolène, Cotter",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.1175,
+  "lon": 7.5136,
+  "alt": 2132,
+  "orientation": "SSO à O",
+  "secteur": [
+   202,
+   270
+  ],
+  "difficulty": "Facile",
+  "access": "À pied ou bus",
+  "danger": "Routes d’accès privées : bus de l’école ou du club. Zones protégées interdites. Sous le vent du vent de vallée, falaises.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Evolene.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [
+   [
+    "Les Bartavelles",
+    "https://www.lesbartavelles.ch/"
+   ]
+  ],
+  "photo": "photo-evolene-cotter.jpg"
+ },
+ {
+  "name": "Evolène, Béplan",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.1223,
+  "lon": 7.5143,
+  "alt": 2393,
+  "orientation": "SSO à O",
+  "secteur": [
+   202,
+   270
+  ],
+  "difficulty": "Facile",
+  "access": "À pied ou bus",
+  "danger": "Routes d’accès privées : bus de l’école ou du club. Zones protégées interdites. Sensible au vent de vallée.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Evolene.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [
+   [
+    "Les Bartavelles",
+    "https://www.lesbartavelles.ch/"
+   ]
+  ],
+  "photo": "photo-evolene-beplan.jpg"
+ },
+ {
+  "name": "Evolène, La Vieille",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.1194,
+  "lon": 7.5259,
+  "alt": 2372,
+  "orientation": "O",
+  "secteur": [
+   270,
+   270
+  ],
+  "difficulty": "Facile",
+  "access": "À pied ou bus",
+  "danger": "Routes d’accès privées : bus de l’école ou du club. Zones protégées interdites. Attention au vent de vallée.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Evolene.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [
+   [
+    "Les Bartavelles",
+    "https://www.lesbartavelles.ch/"
+   ]
+  ],
+  "photo": "photo-evolene-la-vieille.jpg"
+ },
+ {
+  "name": "Evolène, Étoile",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.0871,
+  "lon": 7.4836,
+  "alt": 2271,
+  "orientation": "E à SE",
+  "secteur": [
+   90,
+   135
+  ],
+  "difficulty": "Facile",
+  "access": "À pied ou bus",
+  "danger": "Routes d’accès privées : bus de l’école ou du club. Zones protégées interdites. Vent de vallée en fin de matinée.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Evolene.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [
+   [
+    "Les Bartavelles",
+    "https://www.lesbartavelles.ch/"
+   ]
+  ],
+  "photo": "photo-evolene-etoile.jpg"
+ },
+ {
+  "name": "Evolène, Chemeuille",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.1188,
+  "lon": 7.4513,
+  "alt": 2232,
+  "orientation": "E à SE",
+  "secteur": [
+   90,
+   135
+  ],
+  "difficulty": "Facile",
+  "access": "Télésiège",
+  "danger": "Routes d’accès privées : bus de l’école ou du club. Zones protégées interdites. Utilisable le matin seulement, ensuite sous le vent.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Evolene.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [
+   [
+    "Les Bartavelles",
+    "https://www.lesbartavelles.ch/"
+   ]
+  ],
+  "photo": "photo-evolene-chemeuille.jpg"
+ },
+ {
+  "name": "Evolène, Servacresse",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.1222,
+  "lon": 7.4441,
+  "alt": 2505,
+  "orientation": "S",
+  "secteur": [
+   180,
+   180
+  ],
+  "difficulty": "Facile",
+  "access": "Remontées, à skis",
+  "danger": "Routes d’accès privées : bus de l’école ou du club. Zones protégées interdites. Décollage à skis, en hiver.",
+  "period": "Voir le panneau FSVL",
+  "source": "https://www.shv-fsvl.ch/fileadmin/files/redakteure/Allgemein/Sicherheit/SHVInfotafeln/Evolene.pdf",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [
+   [
+    "Les Bartavelles",
+    "https://www.lesbartavelles.ch/"
+   ]
+  ],
+  "photo": "photo-evolene-servacresse.jpg"
+ },
+ {
+  "name": "Zermatt, Riffelberg",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 45.993297,
+  "lon": 7.752453,
+  "alt": 2552,
+  "orientation": "NO",
+  "secteur": [
+   315,
+   315
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Vent de vallée parfois fort. Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/details.php?qi=glp_details&item=1705",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-zermatt-riffelberg.jpg"
+ },
+ {
+  "name": "Zermatt, Blauherd",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.017142,
+  "lon": 7.785172,
+  "alt": 2554,
+  "orientation": "O",
+  "secteur": [
+   270,
+   270
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/details.php?qi=glp_details&item=1709",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-zermatt-blauherd.jpg"
+ },
+ {
+  "name": "Zermatt, Sunnegga",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.017997,
+  "lon": 7.770958,
+  "alt": 2311,
+  "orientation": "O à N",
+  "secteur": [
+   270,
+   360
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-zermatt-sunnegga.jpg"
+ },
+ {
+  "name": "Zermatt, Unterrothorn",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.021272,
+  "lon": 7.798431,
+  "alt": 3095,
+  "orientation": "N ou S",
+  "secteur": [
+   [
+    0,
+    0
+   ],
+   [
+    180,
+    180
+   ]
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Haute montagne : aérologie et glaciers. Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/details.php?qi=glp_details&item=1710",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-zermatt-unterrothorn.jpg"
+ },
+ {
+  "name": "Zermatt, Schwarzsee",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 45.991897,
+  "lon": 7.709219,
+  "alt": 2584,
+  "orientation": "NO ou S",
+  "secteur": [
+   [
+    315,
+    315
+   ],
+   [
+    180,
+    180
+   ]
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/details.php?qi=glp_details&item=1706",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-zermatt-schwarzsee.jpg"
+ },
+ {
+  "name": "Zermatt, Petit Cervin",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 45.936656,
+  "lon": 7.72935,
+  "alt": 3806,
+  "orientation": "O",
+  "secteur": [
+   270,
+   270
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Haute montagne : aérologie et glaciers. Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/details.php?qi=glp_details&item=1707",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-zermatt-petit-cervin.jpg"
+ },
+ {
+  "name": "Saas-Fee, Mittelallalin",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.057778,
+  "lon": 7.905,
+  "alt": 3456,
+  "orientation": "NO",
+  "secteur": [
+   315,
+   315
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Haute montagne : aérologie et glaciers. Source ancienne, position approximative. Données non vérifiées : contrôler sur place.",
+  "source": "https://www.paragliding365.com/index-p-flightarea_details_299.html",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-saas-fee-mittelallalin.jpg"
+ },
+ {
+  "name": "Grächen, Seetalhorn Ouest",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.175981,
+  "lon": 7.858567,
+  "alt": 2861,
+  "orientation": "SO à NO",
+  "secteur": [
+   225,
+   315
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/details.php?qi=glp_details&item=1966",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-grachen-seetalhorn-ouest.jpg"
+ },
+ {
+  "name": "Grächen, Seetalhorn Nord",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.177736,
+  "lon": 7.859683,
+  "alt": 2839,
+  "orientation": "NO à NE",
+  "secteur": [
+   315,
+   405
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/details.php?qi=glp_details&item=1966",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-grachen-seetalhorn-nord.jpg"
+ },
+ {
+  "name": "Lauchernalp",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.410747,
+  "lon": 7.77105,
+  "alt": 1981,
+  "orientation": "SE à S",
+  "secteur": [
+   135,
+   180
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Air froid des glaciers ; vent de vallée fort en été. Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/details.php?qi=glp_details&item=1964",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-lauchernalp.jpg"
+ },
+ {
+  "name": "Hockenhorngrat",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.426667,
+  "lon": 7.748011,
+  "alt": null,
+  "orientation": "SE",
+  "secteur": [
+   135,
+   135
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Haute montagne : aérologie et glaciers. Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-hockenhorngrat.jpg"
+ },
+ {
+  "name": "Fiescheralp",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.415689,
+  "lon": 8.105875,
+  "alt": null,
+  "orientation": "SE",
+  "secteur": [
+   135,
+   135
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Foehn : fortes turbulences. Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-fiescheralp.jpg"
+ },
+ {
+  "name": "Reckingen, Bächigalen",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.487744,
+  "lon": 8.227353,
+  "alt": null,
+  "orientation": "SE",
+  "secteur": [
+   135,
+   135
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-reckingen-bachigalen.jpg"
+ },
+ {
+  "name": "Greicheralp",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.377144,
+  "lon": 8.030506,
+  "alt": null,
+  "orientation": "SE à SO",
+  "secteur": [
+   135,
+   225
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-greicheralp.jpg"
+ },
+ {
+  "name": "Baltschieder, Leiggern",
+  "region": "Haut-Valais",
+  "canton": "Valais",
+  "lat": 46.326939,
+  "lon": 7.837717,
+  "alt": null,
+  "orientation": "S à SO",
+  "secteur": [
+   180,
+   225
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-baltschieder-leiggern.jpg"
+ },
+ {
+  "name": "Grimentz, Bendolla NE",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.177811,
+  "lon": 7.555378,
+  "alt": 2250,
+  "orientation": "NE",
+  "secteur": [
+   45,
+   45
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-grimentz-bendolla-ne.jpg"
+ },
+ {
+  "name": "Grimentz, Bendolla Sud",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.184528,
+  "lon": 7.559067,
+  "alt": 2200,
+  "orientation": "SE à S",
+  "secteur": [
+   135,
+   180
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-grimentz-bendolla-sud.jpg"
+ },
+ {
+  "name": "Grimentz, Roc d’Orzival",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.194842,
+  "lon": 7.534089,
+  "alt": 2853,
+  "orientation": "N",
+  "secteur": [
+   0,
+   0
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Haute montagne : aérologie et glaciers. Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-grimentz-roc-dorzival.jpg"
+ },
+ {
+  "name": "Zinal, col de Sorebois Est",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.148092,
+  "lon": 7.586897,
+  "alt": 2820,
+  "orientation": "E",
+  "secteur": [
+   90,
+   90
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/details.php?qi=glp_details&item=1681",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-zinal-col-de-sorebois-est.jpg"
+ },
+ {
+  "name": "Zinal, col de Sorebois SO",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.150553,
+  "lon": 7.586203,
+  "alt": null,
+  "orientation": "SO",
+  "secteur": [
+   225,
+   225
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/details.php?qi=glp_details&item=1681",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-zinal-col-de-sorebois-so.jpg"
+ },
+ {
+  "name": "Zinal, Sorebois",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.145411,
+  "lon": 7.60365,
+  "alt": 2420,
+  "orientation": "NE à SE",
+  "secteur": [
+   45,
+   135
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Source ancienne. Données non vérifiées : contrôler sur place.",
+  "source": "https://www.paragliding365.com/index-p-flightarea_details_6458.html",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-zinal-sorebois.jpg"
+ },
+ {
+  "name": "Zinal, Sorebois haut",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.147222,
+  "lon": 7.596536,
+  "alt": 2600,
+  "orientation": "SE à S",
+  "secteur": [
+   135,
+   180
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Source ancienne. Données non vérifiées : contrôler sur place.",
+  "source": "https://www.paragliding365.com/index-p-flightarea_details_6458.html",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-zinal-sorebois-haut.jpg"
+ },
+ {
+  "name": "Saint-Luc, Tignousa",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.227711,
+  "lon": 7.609731,
+  "alt": 2160,
+  "orientation": "S à SO",
+  "secteur": [
+   180,
+   225
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Source ancienne. Données non vérifiées : contrôler sur place.",
+  "source": "https://www.paragliding365.com/index-p-flightarea_details_6459.html",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-saint-luc-tignousa.jpg"
+ },
+ {
+  "name": "Crans-Montana, Bella Lui",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.344289,
+  "lon": 7.48585,
+  "alt": 2500,
+  "orientation": "NE à O",
+  "secteur": [
+   45,
+   270
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-crans-montana-bella-lui.jpg"
+ },
+ {
+  "name": "Crans-Montana, Plaine Morte",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.370389,
+  "lon": 7.4872,
+  "alt": 2896,
+  "orientation": "S à SO",
+  "secteur": [
+   180,
+   225
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Haute montagne : aérologie et glaciers. Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-crans-montana-plaine-morte.jpg"
+ },
+ {
+  "name": "Petit Mont Bonvin haut",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.352778,
+  "lon": 7.521017,
+  "alt": 2380,
+  "orientation": "S à SO",
+  "secteur": [
+   180,
+   225
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-petit-mont-bonvin-haut.jpg"
+ },
+ {
+  "name": "Petit Mont Bonvin bas",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.347675,
+  "lon": 7.524272,
+  "alt": null,
+  "orientation": "S",
+  "secteur": [
+   180,
+   180
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-petit-mont-bonvin-bas.jpg"
+ },
+ {
+  "name": "Aminona",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.34105,
+  "lon": 7.536206,
+  "alt": null,
+  "orientation": "S",
+  "secteur": [
+   180,
+   180
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-aminona.jpg"
+ },
+ {
+  "name": "Verbier, La Tournelle SE",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.121736,
+  "lon": 7.212217,
+  "alt": null,
+  "orientation": "SE",
+  "secteur": [
+   135,
+   135
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-verbier-la-tournelle-se.jpg"
+ },
+ {
+  "name": "Verbier, La Tournelle Sud",
+  "region": "Valais central",
+  "canton": "Valais",
+  "lat": 46.119742,
+  "lon": 7.209922,
+  "alt": null,
+  "orientation": "S",
+  "secteur": [
+   180,
+   180
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-verbier-la-tournelle-sud.jpg"
+ },
+ {
+  "name": "Les Crosets SE",
+  "region": "Bas-Valais et Chablais",
+  "canton": "Valais",
+  "lat": 46.190806,
+  "lon": 6.827881,
+  "alt": null,
+  "orientation": "SE",
+  "secteur": [
+   135,
+   135
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-les-crosets-se.jpg"
+ },
+ {
+  "name": "Les Crosets E ou O",
+  "region": "Bas-Valais et Chablais",
+  "canton": "Valais",
+  "lat": 46.191031,
+  "lon": 6.815828,
+  "alt": null,
+  "orientation": "E ou O",
+  "secteur": [
+   [
+    90,
+    90
+   ],
+   [
+    270,
+    270
+   ]
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-les-crosets-e-ou-o.jpg"
+ },
+ {
+  "name": "La Caux d’Antème",
+  "region": "Bas-Valais et Chablais",
+  "canton": "Valais",
+  "lat": 46.165436,
+  "lon": 6.886144,
+  "alt": null,
+  "orientation": "SO à O",
+  "secteur": [
+   225,
+   270
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-la-caux-danteme.jpg"
+ },
+ {
+  "name": "Villars, La Truche",
+  "region": "Bas-Valais et Chablais",
+  "canton": "Vaud",
+  "lat": 46.306925,
+  "lon": 7.031289,
+  "alt": null,
+  "orientation": "SO à O",
+  "secteur": [
+   225,
+   270
+  ],
+  "difficulty": "Non renseignée",
+  "access": "Voir la source",
+  "period": "À vérifier",
+  "danger": "Données non vérifiées : contrôler sur place.",
+  "source": "https://service.dhv.de/db2/geosearch.php?admin=0&pposted=1&oft=0&rpp=1000&orderby=Flaechenname&scroll_x=0&scroll_y=0&ticket=cdb8783f78&stype=2&filter%5BLand%5D=CH&filter%5BEign_gs%5D=-1",
+  "balises": [],
+  "ecoles": [],
+  "clubs": [],
+  "photo": "photo-villars-la-truche.jpg"
+ },
+ {
+  "name": "Saas-Fee, Hannig",
+  "alt": 2350,
+  "source": "https://www.paragliding365.com/index-p-flightarea_details_299.html",
+  "note": "Orienté SE."
+ },
+ {
+  "name": "Saas-Grund, Kreuzboden",
+  "alt": 2400,
+  "source": "https://www.paragliding365.com/index-p-flightarea_details_299.html",
+  "note": "Orienté SO."
+ },
+ {
+  "name": "Saas-Grund, Hohsaas",
+  "alt": 3200,
+  "source": "https://www.paragliding365.com/index-p-flightarea_details_299.html",
+  "note": "Orienté SO."
  }
 ]

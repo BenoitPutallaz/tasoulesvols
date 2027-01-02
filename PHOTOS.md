@@ -51,3 +51,57 @@
 - Dent de Nendaz : `photo-dent-de-nendaz.jpg`
 - Mayens de Veysonnaz : `photo-mayens-de-veysonnaz.jpg`
 - Crans-Montana, Cry d’Er : `photo-crans-montana-cry-der.jpg`
+- Bellwald, Heimatt haut : `photo-bellwald-heimatt-haut.jpg`
+- Bellwald, Heimatt bas : `photo-bellwald-heimatt-bas.jpg`
+- Bellwald, Galvera : `photo-bellwald-galvera.jpg`
+- Bellwald, Steibenkreuz : `photo-bellwald-steibenkreuz.jpg`
+- Leukerbad, Rinderhütte : `photo-leukerbad-rinderhutte.jpg`
+- Jeizinen Ouest : `photo-jeizinen-ouest.jpg`
+- Jeizinen Milieu : `photo-jeizinen-milieu.jpg`
+- Jeizinen Est : `photo-jeizinen-est.jpg`
+- Riederalp Mitte : `photo-riederalp-mitte.jpg`
+- Belalp : `photo-belalp.jpg`
+- Belalp, Hohbiel : `photo-belalp-hohbiel.jpg`
+- Belalp, Hohstock : `photo-belalp-hohstock.jpg`
+- Rosswald Sud : `photo-rosswald-sud.jpg`
+- Rosswald NO : `photo-rosswald-no.jpg`
+- Evolène, Cotter : `photo-evolene-cotter.jpg`
+- Evolène, Béplan : `photo-evolene-beplan.jpg`
+- Evolène, La Vieille : `photo-evolene-la-vieille.jpg`
+- Evolène, Étoile : `photo-evolene-etoile.jpg`
+- Evolène, Chemeuille : `photo-evolene-chemeuille.jpg`
+- Evolène, Servacresse : `photo-evolene-servacresse.jpg`
+- Zermatt, Riffelberg : `photo-zermatt-riffelberg.jpg`
+- Zermatt, Blauherd : `photo-zermatt-blauherd.jpg`
+- Zermatt, Sunnegga : `photo-zermatt-sunnegga.jpg`
+- Zermatt, Unterrothorn : `photo-zermatt-unterrothorn.jpg`
+- Zermatt, Schwarzsee : `photo-zermatt-schwarzsee.jpg`
+- Zermatt, Petit Cervin : `photo-zermatt-petit-cervin.jpg`
+- Saas-Fee, Mittelallalin : `photo-saas-fee-mittelallalin.jpg`
+- Grächen, Seetalhorn Ouest : `photo-grachen-seetalhorn-ouest.jpg`
+- Grächen, Seetalhorn Nord : `photo-grachen-seetalhorn-nord.jpg`
+- Lauchernalp : `photo-lauchernalp.jpg`
+- Hockenhorngrat : `photo-hockenhorngrat.jpg`
+- Fiescheralp : `photo-fiescheralp.jpg`
+- Reckingen, Bächigalen : `photo-reckingen-bachigalen.jpg`
+- Greicheralp : `photo-greicheralp.jpg`
+- Baltschieder, Leiggern : `photo-baltschieder-leiggern.jpg`
+- Grimentz, Bendolla NE : `photo-grimentz-bendolla-ne.jpg`
+- Grimentz, Bendolla Sud : `photo-grimentz-bendolla-sud.jpg`
+- Grimentz, Roc d’Orzival : `photo-grimentz-roc-dorzival.jpg`
+- Zinal, col de Sorebois Est : `photo-zinal-col-de-sorebois-est.jpg`
+- Zinal, col de Sorebois SO : `photo-zinal-col-de-sorebois-so.jpg`
+- Zinal, Sorebois : `photo-zinal-sorebois.jpg`
+- Zinal, Sorebois haut : `photo-zinal-sorebois-haut.jpg`
+- Saint-Luc, Tignousa : `photo-saint-luc-tignousa.jpg`
+- Crans-Montana, Bella Lui : `photo-crans-montana-bella-lui.jpg`
+- Crans-Montana, Plaine Morte : `photo-crans-montana-plaine-morte.jpg`
+- Petit Mont Bonvin haut : `photo-petit-mont-bonvin-haut.jpg`
+- Petit Mont Bonvin bas : `photo-petit-mont-bonvin-bas.jpg`
+- Aminona : `photo-aminona.jpg`
+- Verbier, La Tournelle SE : `photo-verbier-la-tournelle-se.jpg`
+- Verbier, La Tournelle Sud : `photo-verbier-la-tournelle-sud.jpg`
+- Les Crosets SE : `photo-les-crosets-se.jpg`
+- Les Crosets E ou O : `photo-les-crosets-e-ou-o.jpg`
+- La Caux d’Antème : `photo-la-caux-danteme.jpg`
+- Villars, La Truche : `photo-villars-la-truche.jpg`
